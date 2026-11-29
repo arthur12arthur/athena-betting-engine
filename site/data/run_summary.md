@@ -1,37 +1,56 @@
-## 🏛️ ATHENA — exécution du 25/11/2026 15:49 UTC
+## 🏛️ ATHENA — exécution du 29/11/2026 23:14 UTC
 
-**Bankroll papier : 1010.81 u** (+10.81 u · ROI +3.55 %) · 67 paris réglés · 21 en cours · modèle `athena-1.0-20261125`
+**Bankroll papier : 985.54 u** (-14.46 u · ROI -4.13 %) · 82 paris réglés · 13 en cours · modèle `athena-1.0-20261129`
 
 | Indicateur | Valeur |
 |---|---|
-| Matchs analysés | 65 |
-| Value bets placés | 8 |
-| Paris réglés ce run | 0 |
-| Exposition ouverte | 58.72 u |
-| CLV moyen (cumulé) | +0.33 % |
+| Matchs analysés | 24 |
+| Value bets placés | 7 |
+| Paris réglés ce run | 15 |
+| Exposition ouverte | 35.74 u |
+| CLV moyen (cumulé) | +0.18 % |
 | Telegram | non configuré / désactivé |
+
+### ✅ Résultats réglés
+
+| Match | Score | Pari | Cote | Mise | P&L | Statut |
+|---|---|---|---|---|---|---|
+| Watford – Blackburn | **0-1** | X (nul) | 3.55 | 4.43 u | -4.43 u | ❌ lost |
+| Charlton – Lincoln | **4-0** | X (nul) | 3.25 | 4.42 u | -4.42 u | ❌ lost |
+| Middlesbrough – Swansea | **2-1** | X (nul) | 4.85 | 2.50 u | -2.50 u | ❌ lost |
+| Wolves – Derby | **3-0** | Moins de 2,5 buts | 2.47 | 5.62 u | -5.62 u | ❌ lost |
+| Middlesbrough – Swansea | **2-1** | Moins de 2,5 buts | 2.58 | 3.06 u | -3.06 u | ❌ lost |
+| Wolves – Derby | **3-0** | X (nul) | 5.60 | 2.23 u | -2.23 u | ❌ lost |
+| Portsmouth – West Ham | **1-0** | X (nul) | 3.94 | 2.41 u | -2.41 u | ❌ lost |
+| Venezia – Bologna | **0-0** | 2 (extérieur) | 2.24 | 5.66 u | -5.66 u | ❌ lost |
+| Brest – Paris FC | **1-0** | 1 (domicile) | 3.44 | 2.56 u | +6.25 u | ✅ won |
+| Bolton – West Brom | **1-3** | 1 (domicile) | 3.75 | 1.76 u | -1.76 u | ❌ lost |
+| Alanyaspor – Konyaspor | **1-2** | X (nul) | 3.26 | 2.00 u | -2.00 u | ❌ lost |
+| Frosinone – Parma | **3-0** | 2 (extérieur) | 5.66 | 1.98 u | -1.98 u | ❌ lost |
+| Dundee United – St Johnstone | **2-7** | 2 (extérieur) | 4.62 | 2.49 u | +9.01 u | ✅ won |
+| Aberdeen – Dundee | **2-0** | X (nul) | 3.88 | 2.48 u | -2.48 u | ❌ lost |
+| Excelsior – Telstar | **1-0** | 2 (extérieur) | 3.68 | 1.98 u | -1.98 u | ❌ lost |
 
 ### 🎯 Value bets du jour
 
 | Match | Coup d'envoi | Marché | Cote | Edge | Mise | Source |
 |---|---|---|---|---|---|---|
-| Frosinone – Parma | 2026-11-28 | 2 (extérieur) | **5.66** | +8.3 % | 1.98 u | sharp seul |
-| Dundee United – St Johnstone | 2026-11-28 | 2 (extérieur) | **4.62** | +8.1 % | 2.49 u | sharp seul |
-| Leeds – Coventry | 2026-11-28 | X (nul) | **4.82** | +7.9 % | 2.31 u | sharp seul |
-| Mainz – Union Berlin | 2026-11-28 | 2 (extérieur) | **6.14** | +6.5 % | 1.41 u | sharp seul |
-| Aberdeen – Dundee | 2026-11-28 | X (nul) | **3.88** | +6.4 % | 2.48 u | sharp seul |
-| Malaga – Ath Bilbao | 2026-11-28 | X (nul) | **3.90** | +6.0 % | 2.31 u | sharp seul |
-| Man United – Brentford | 2026-11-28 | 2 (extérieur) | **3.31** | +5.7 % | 2.72 u | sharp seul |
-| Excelsior – Telstar | 2026-11-28 | 2 (extérieur) | **3.68** | +4.8 % | 1.98 u | sharp seul |
+| Chelsea – Crystal Palace | 2026-12-02 | X (nul) | **4.55** | +8.2 % | 2.52 u | sharp seul |
+| Hearts – Aberdeen | 2026-12-02 | X (nul) | **4.59** | +5.5 % | 1.64 u | sharp seul |
+| Man City – Leeds | 2026-12-02 | 1 (domicile) | **1.69** | +4.8 % | 7.66 u | sharp seul |
+| St Johnstone – St Mirren | 2026-12-02 | Moins de 2,5 buts | **2.23** | +4.8 % | 4.22 u | sharp seul |
+| Kilmarnock – Hibernian | 2026-12-02 | Moins de 2,5 buts | **2.46** | +4.2 % | 3.08 u | sharp seul |
+| Newcastle – Man United | 2026-12-02 | 2 (extérieur) | **2.92** | +3.4 % | 1.92 u | sharp seul |
+| Espanol – Getafe | 2026-11-30 | X (nul) | **3.25** | +3.2 % | 1.56 u | sharp seul |
 
 ### 📈 Historique des pronostics
 
-- Pronostics résolus : **139** · réussite **56.8 %** · log loss **0.9863** · Brier **0.5864**
-  - E1 : 26 matchs, 46.2 % de bons pronostics
-  - I1 : 13 matchs, 69.2 % de bons pronostics
-  - SP1 : 12 matchs, 50.0 % de bons pronostics
-  - N1 : 11 matchs, 45.5 % de bons pronostics
-  - T1 : 11 matchs, 63.6 % de bons pronostics
-  - F1 : 11 matchs, 45.5 % de bons pronostics
+- Pronostics résolus : **172** · réussite **57.0 %** · log loss **0.9851** · Brier **0.5858**
+  - E1 : 39 matchs, 46.2 % de bons pronostics
+  - I1 : 16 matchs, 68.8 % de bons pronostics
+  - F1 : 15 matchs, 53.3 % de bons pronostics
+  - SC0 : 14 matchs, 57.1 % de bons pronostics
+  - N1 : 13 matchs, 53.8 % de bons pronostics
+  - T1 : 13 matchs, 61.5 % de bons pronostics
 
-_durée 149 s · aucune mise réelle · 18+_
+_durée 159 s · aucune mise réelle · 18+_
