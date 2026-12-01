@@ -1,10 +1,10 @@
 {
  "stats": {
-  "n": 208,
-  "hit_rate": 0.5433,
-  "logloss": 1.02565,
-  "brier": 0.61274,
-  "n_total": 237,
+  "n": 210,
+  "hit_rate": 0.5429,
+  "logloss": 1.02526,
+  "brier": 0.61248,
+  "n_total": 244,
   "by_league": [
    {
     "league": "E1",
@@ -12,14 +12,19 @@
     "hit_rate": 0.4681
    },
    {
+    "league": "I1",
+    "n": 17,
+    "hit_rate": 0.7059
+   },
+   {
     "league": "SP1",
     "n": 17,
     "hit_rate": 0.4706
    },
    {
-    "league": "I1",
+    "league": "T1",
     "n": 16,
-    "hit_rate": 0.6875
+    "hit_rate": 0.625
    },
    {
     "league": "F1",
@@ -35,11 +40,6 @@
     "league": "N1",
     "n": 15,
     "hit_rate": 0.4667
-   },
-   {
-    "league": "T1",
-    "n": 15,
-    "hit_rate": 0.6667
    },
    {
     "league": "E0",
@@ -69,11 +69,11 @@
   ]
  },
  "stats_30d": {
-  "n": 208,
-  "hit_rate": 0.5433,
-  "logloss": 1.02565,
-  "brier": 0.61274,
-  "n_total": 237,
+  "n": 209,
+  "hit_rate": 0.5455,
+  "logloss": 1.02465,
+  "brier": 0.61205,
+  "n_total": 244,
   "by_league": [
    {
     "league": "E1",
@@ -81,14 +81,19 @@
     "hit_rate": 0.4681
    },
    {
+    "league": "I1",
+    "n": 17,
+    "hit_rate": 0.7059
+   },
+   {
     "league": "SP1",
     "n": 17,
     "hit_rate": 0.4706
    },
    {
-    "league": "I1",
+    "league": "T1",
     "n": 16,
-    "hit_rate": 0.6875
+    "hit_rate": 0.625
    },
    {
     "league": "F1",
@@ -101,19 +106,14 @@
     "hit_rate": 0.5625
    },
    {
-    "league": "N1",
-    "n": 15,
-    "hit_rate": 0.4667
-   },
-   {
-    "league": "T1",
-    "n": 15,
-    "hit_rate": 0.6667
-   },
-   {
     "league": "E0",
     "n": 15,
     "hit_rate": 0.5333
+   },
+   {
+    "league": "N1",
+    "n": 14,
+    "hit_rate": 0.5
    },
    {
     "league": "B1",
@@ -138,6 +138,48 @@
   ]
  },
  "recent": [
+  {
+   "pred_id": "98e8209bfd9261",
+   "league": "T1",
+   "kickoff": "2026-11-30",
+   "home": "Besiktas",
+   "away": "Galatasaray",
+   "p": {
+    "home": 0.3338,
+    "draw": 0.3228,
+    "away": 0.3434
+   },
+   "xg": {
+    "home": 1.48,
+    "away": 1.56
+   },
+   "created_at": "2026-11-29T23:14:38+00:00",
+   "result": "1-1",
+   "outcome": "draw",
+   "hit": false,
+   "settled_at": "2026-12-01T07:48:59+00:00"
+  },
+  {
+   "pred_id": "664386cd54c110",
+   "league": "I1",
+   "kickoff": "2026-11-30",
+   "home": "Lecce",
+   "away": "Atalanta",
+   "p": {
+    "home": 0.2801,
+    "draw": 0.2875,
+    "away": 0.4324
+   },
+   "xg": {
+    "home": 0.9,
+    "away": 1.48
+   },
+   "created_at": "2026-11-29T23:14:38+00:00",
+   "result": "1-2",
+   "outcome": "away",
+   "hit": true,
+   "settled_at": "2026-12-01T07:48:59+00:00"
+  },
   {
    "pred_id": "bd3af8a99f1fb9",
    "league": "P1",
@@ -2615,48 +2657,6 @@
    "outcome": "away",
    "hit": false,
    "settled_at": "2026-11-22T22:35:01+00:00"
-  },
-  {
-   "pred_id": "c1ba4c217e9f71",
-   "league": "E1",
-   "kickoff": "2026-11-21",
-   "home": "Swansea",
-   "away": "West Brom",
-   "p": {
-    "home": 0.4135,
-    "draw": 0.2976,
-    "away": 0.2889
-   },
-   "xg": {
-    "home": 1.31,
-    "away": 1.08
-   },
-   "created_at": "2026-11-18T14:18:38+00:00",
-   "result": "2-2",
-   "outcome": "draw",
-   "hit": false,
-   "settled_at": "2026-11-24T03:23:38+00:00"
-  },
-  {
-   "pred_id": "9158cc13f89a54",
-   "league": "D1",
-   "kickoff": "2026-11-21",
-   "home": "Leverkusen",
-   "away": "Paderborn",
-   "p": {
-    "home": 0.6802,
-    "draw": 0.2319,
-    "away": 0.088
-   },
-   "xg": {
-    "home": 2.17,
-    "away": 1.17
-   },
-   "created_at": "2026-11-18T14:18:38+00:00",
-   "result": "4-0",
-   "outcome": "home",
-   "hit": true,
-   "settled_at": "2026-11-24T03:23:38+00:00"
   }
  ],
  "by_league": [
@@ -2666,14 +2666,19 @@
    "hit_rate": 0.4681
   },
   {
+   "league": "I1",
+   "n": 17,
+   "hit_rate": 0.7059
+  },
+  {
    "league": "SP1",
    "n": 17,
    "hit_rate": 0.4706
   },
   {
-   "league": "I1",
+   "league": "T1",
    "n": 16,
-   "hit_rate": 0.6875
+   "hit_rate": 0.625
   },
   {
    "league": "F1",
@@ -2689,11 +2694,6 @@
    "league": "N1",
    "n": 15,
    "hit_rate": 0.4667
-  },
-  {
-   "league": "T1",
-   "n": 15,
-   "hit_rate": 0.6667
   },
   {
    "league": "E0",
