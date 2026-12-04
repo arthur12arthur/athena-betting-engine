@@ -220,7 +220,13 @@ def predict_board(cfg: Config, ctx: ModelContext, board: FixtureBoard) -> pd.Dat
         return pd.DataFrame()
     fixtures = pd.DataFrame([{"league": r["league"], "date": r["kickoff_utc"],
                               "home": r["home"], "away": r["away"]} for r in rows])
-    fixtures["date"] = pd.to_datetime(fixtures["date"], utc=True).dt.tz_localize(None)
+    # Les horodatages OddsAPI sont ISO8601 mais pas homogènes (certains avec
+    # secondes, d'autres sans) : sans format explicite, pandas déduit le format
+    # du premier élément et lève ValueError sur les suivants
+    # ("time data ... doesn't match format %Y-%m-%dT%H:%M%z").
+    fixtures["date"] = pd.to_datetime(
+        fixtures["date"], utc=True, format="ISO8601"
+    ).dt.tz_localize(None)
     league_map = {lg.code: i for i, lg in enumerate(cfg.leagues)}
     _, tgt = prepare(ctx.history, fixtures, league_map)
     if tgt.empty:
