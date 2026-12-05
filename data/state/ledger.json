@@ -1,7 +1,7 @@
 {
  "created_at": "2026-10-31T22:34:55+00:00",
  "initial_bankroll": 1000.0,
- "bankroll": 1011.3,
+ "bankroll": 995.88,
  "bets": [
   {
    "league": "D1",
@@ -3256,8 +3256,11 @@
    "kelly_full": 0.0268,
    "bet_id": "3c7ba3e8ed49e0",
    "created_at": "2026-12-05T14:31:57+00:00",
-   "status": "open",
-   "pnl": 0.0
+   "status": "lost",
+   "pnl": -5.97,
+   "settled_at": "2026-12-05T23:19:11+00:00",
+   "bankroll_after": 1005.33,
+   "result": "1-3"
   },
   {
    "league": "E0",
@@ -3306,8 +3309,11 @@
    "kelly_full": 0.0425,
    "bet_id": "030e449a6e2ace",
    "created_at": "2026-12-05T14:31:57+00:00",
-   "status": "open",
-   "pnl": 0.0
+   "status": "lost",
+   "pnl": -9.45,
+   "settled_at": "2026-12-05T23:19:11+00:00",
+   "bankroll_after": 995.88,
+   "result": "1-0"
   },
   {
    "league": "T1",
@@ -3382,7 +3388,8 @@
    "bet_id": "1b122fafcd6c12",
    "created_at": "2026-12-05T14:31:57+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 3.56
   },
   {
    "league": "N1",
@@ -3431,6 +3438,81 @@
    "kelly_full": 0.0454,
    "bet_id": "76fcd9c5c58893",
    "created_at": "2026-12-05T14:31:57+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "N1",
+   "home": "Ajax",
+   "away": "Utrecht",
+   "kickoff": "2026-12-06",
+   "market": "1X2",
+   "selection": "draw",
+   "line": null,
+   "label": "X (nul)",
+   "price": 6.8,
+   "p_model": 0.2092,
+   "p_fair": 0.1615,
+   "p_sharp": 0.1411,
+   "edge": 0.0984,
+   "book": "Betfair",
+   "n_books": 21,
+   "multi_book": true,
+   "stake_scale": 1.0,
+   "stake": 3.71,
+   "kelly_full": 0.0169,
+   "bet_id": "f658a0207919cd",
+   "created_at": "2026-12-05T23:20:02+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "G1",
+   "home": "OFI Crete",
+   "away": "Iraklis",
+   "kickoff": "2026-12-06",
+   "market": "1X2",
+   "selection": "draw",
+   "line": null,
+   "label": "X (nul)",
+   "price": 3.59,
+   "p_model": 0.3947,
+   "p_fair": 0.303,
+   "p_sharp": 0.2637,
+   "edge": 0.0878,
+   "book": "Pinnacle",
+   "n_books": 18,
+   "multi_book": true,
+   "stake_scale": 1.0,
+   "stake": 7.42,
+   "kelly_full": 0.0339,
+   "bet_id": "6d1a96f3e5e62d",
+   "created_at": "2026-12-05T23:20:02+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "E0",
+   "home": "Newcastle",
+   "away": "Sunderland",
+   "kickoff": "2026-12-06",
+   "market": "1X2",
+   "selection": "draw",
+   "line": null,
+   "label": "X (nul)",
+   "price": 3.9,
+   "p_model": 0.3252,
+   "p_fair": 0.2788,
+   "p_sharp": 0.2589,
+   "edge": 0.0873,
+   "book": "Matchbook",
+   "n_books": 24,
+   "multi_book": true,
+   "stake_scale": 1.0,
+   "stake": 3.78,
+   "kelly_full": 0.0301,
+   "bet_id": "58dcf03f88b182",
+   "created_at": "2026-12-05T23:20:02+00:00",
    "status": "open",
    "pnl": 0.0
   }
@@ -3875,6 +3957,14 @@
   {
    "ts": "2026-12-05T14:31:08+00:00",
    "bankroll": 1011.3
+  },
+  {
+   "ts": "2026-12-05T23:19:11+00:00",
+   "bankroll": 1005.33
+  },
+  {
+   "ts": "2026-12-05T23:19:11+00:00",
+   "bankroll": 995.88
   }
  ],
  "runs": [
@@ -4234,6 +4324,14 @@
    "settled": 19,
    "telegram": false,
    "duration_s": 107.5
+  },
+  {
+   "ts": "2026-12-05T23:20:04+00:00",
+   "fixtures": 51,
+   "bets": 3,
+   "settled": 2,
+   "telegram": false,
+   "duration_s": 61.1
   }
  ]
 }
