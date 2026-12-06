@@ -1,10 +1,10 @@
 {
  "stats": {
-  "n": 246,
-  "hit_rate": 0.5244,
-  "logloss": 1.024,
-  "brier": 0.61171,
-  "n_total": 343,
+  "n": 248,
+  "hit_rate": 0.5242,
+  "logloss": 1.02468,
+  "brier": 0.6122,
+  "n_total": 348,
   "by_league": [
    {
     "league": "E1",
@@ -23,8 +23,8 @@
    },
    {
     "league": "I1",
-    "n": 20,
-    "hit_rate": 0.65
+    "n": 21,
+    "hit_rate": 0.6667
    },
    {
     "league": "SP1",
@@ -32,14 +32,14 @@
     "hit_rate": 0.5
    },
    {
+    "league": "T1",
+    "n": 18,
+    "hit_rate": 0.6111
+   },
+   {
     "league": "F1",
     "n": 18,
     "hit_rate": 0.5
-   },
-   {
-    "league": "T1",
-    "n": 17,
-    "hit_rate": 0.6471
    },
    {
     "league": "D1",
@@ -69,11 +69,11 @@
   ]
  },
  "stats_30d": {
-  "n": 185,
-  "hit_rate": 0.5135,
-  "logloss": 1.04373,
-  "brier": 0.6251,
-  "n_total": 343,
+  "n": 187,
+  "hit_rate": 0.5134,
+  "logloss": 1.04443,
+  "brier": 0.62561,
+  "n_total": 348,
   "by_league": [
    {
     "league": "E1",
@@ -101,19 +101,19 @@
     "hit_rate": 0.4
    },
    {
-    "league": "F1",
-    "n": 13,
-    "hit_rate": 0.3846
-   },
-   {
     "league": "I1",
-    "n": 13,
-    "hit_rate": 0.6923
+    "n": 14,
+    "hit_rate": 0.7143
    },
    {
     "league": "T1",
-    "n": 12,
-    "hit_rate": 0.6667
+    "n": 13,
+    "hit_rate": 0.6154
+   },
+   {
+    "league": "F1",
+    "n": 13,
+    "hit_rate": 0.3846
    },
    {
     "league": "N1",
@@ -138,6 +138,48 @@
   ]
  },
  "recent": [
+  {
+   "pred_id": "393cbc70c5aa71",
+   "league": "I1",
+   "kickoff": "2026-12-06",
+   "home": "Genoa",
+   "away": "Torino",
+   "p": {
+    "home": 0.3472,
+    "draw": 0.3583,
+    "away": 0.2945
+   },
+   "xg": {
+    "home": 1.25,
+    "away": 1.14
+   },
+   "created_at": "2026-12-05T14:31:57+00:00",
+   "result": "2-2",
+   "outcome": "draw",
+   "hit": true,
+   "settled_at": "2026-12-06T14:32:28+00:00"
+  },
+  {
+   "pred_id": "d9121533087fa3",
+   "league": "T1",
+   "kickoff": "2026-12-06",
+   "home": "Erzurum BB",
+   "away": "Kocaelispor",
+   "p": {
+    "home": 0.3606,
+    "draw": 0.3036,
+    "away": 0.3358
+   },
+   "xg": {
+    "home": 1.29,
+    "away": 0.97
+   },
+   "created_at": "2026-12-05T14:31:57+00:00",
+   "result": "2-2",
+   "outcome": "draw",
+   "hit": false,
+   "settled_at": "2026-12-06T14:32:28+00:00"
+  },
   {
    "pred_id": "e9e4dc8c11f721",
    "league": "I1",
@@ -2615,48 +2657,6 @@
    "outcome": "away",
    "hit": true,
    "settled_at": "2026-11-22T22:35:02+00:00"
-  },
-  {
-   "pred_id": "1c671b8f8ad072",
-   "league": "N1",
-   "kickoff": "2026-11-21",
-   "home": "Groningen",
-   "away": "Heerenveen",
-   "p": {
-    "home": 0.2585,
-    "draw": 0.3429,
-    "away": 0.3986
-   },
-   "xg": {
-    "home": 1.65,
-    "away": 1.36
-   },
-   "created_at": "2026-11-18T14:18:38+00:00",
-   "result": "1-3",
-   "outcome": "away",
-   "hit": true,
-   "settled_at": "2026-11-24T03:23:38+00:00"
-  },
-  {
-   "pred_id": "4c9af40e8ad3ec",
-   "league": "N1",
-   "kickoff": "2026-11-21",
-   "home": "Telstar",
-   "away": "Zwolle",
-   "p": {
-    "home": 0.3762,
-    "draw": 0.3186,
-    "away": 0.3052
-   },
-   "xg": {
-    "home": 1.81,
-    "away": 1.3
-   },
-   "created_at": "2026-11-18T14:18:38+00:00",
-   "result": "1-3",
-   "outcome": "away",
-   "hit": false,
-   "settled_at": "2026-11-24T03:23:38+00:00"
   }
  ],
  "by_league": [
@@ -2677,8 +2677,8 @@
   },
   {
    "league": "I1",
-   "n": 20,
-   "hit_rate": 0.65
+   "n": 21,
+   "hit_rate": 0.6667
   },
   {
    "league": "SP1",
@@ -2686,14 +2686,14 @@
    "hit_rate": 0.5
   },
   {
+   "league": "T1",
+   "n": 18,
+   "hit_rate": 0.6111
+  },
+  {
    "league": "F1",
    "n": 18,
    "hit_rate": 0.5
-  },
-  {
-   "league": "T1",
-   "n": 17,
-   "hit_rate": 0.6471
   },
   {
    "league": "D1",
