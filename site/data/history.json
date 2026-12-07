@@ -69,21 +69,21 @@
   ]
  },
  "stats_30d": {
-  "n": 201,
-  "hit_rate": 0.5124,
-  "logloss": 1.03182,
-  "brier": 0.61776,
+  "n": 192,
+  "hit_rate": 0.5,
+  "logloss": 1.0361,
+  "brier": 0.62052,
   "n_total": 348,
   "by_league": [
    {
     "league": "E1",
-    "n": 36,
-    "hit_rate": 0.5
+    "n": 35,
+    "hit_rate": 0.4857
    },
    {
     "league": "E0",
-    "n": 26,
-    "hit_rate": 0.4615
+    "n": 25,
+    "hit_rate": 0.44
    },
    {
     "league": "SC0",
@@ -92,43 +92,43 @@
    },
    {
     "league": "SP1",
-    "n": 17,
-    "hit_rate": 0.4118
+    "n": 16,
+    "hit_rate": 0.4375
    },
    {
     "league": "I1",
-    "n": 16,
-    "hit_rate": 0.6875
-   },
-   {
-    "league": "T1",
     "n": 15,
-    "hit_rate": 0.6
+    "hit_rate": 0.6667
    },
    {
     "league": "D1",
-    "n": 15,
-    "hit_rate": 0.5333
+    "n": 14,
+    "hit_rate": 0.5
    },
    {
     "league": "F1",
-    "n": 15,
-    "hit_rate": 0.4667
+    "n": 14,
+    "hit_rate": 0.4286
+   },
+   {
+    "league": "T1",
+    "n": 14,
+    "hit_rate": 0.5714
    },
    {
     "league": "N1",
-    "n": 11,
-    "hit_rate": 0.4545
-   },
-   {
-    "league": "P1",
     "n": 10,
-    "hit_rate": 0.3
+    "hit_rate": 0.5
    },
    {
     "league": "B1",
     "n": 9,
     "hit_rate": 0.5556
+   },
+   {
+    "league": "P1",
+    "n": 9,
+    "hit_rate": 0.2222
    },
    {
     "league": "G1",

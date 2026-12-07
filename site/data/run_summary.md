@@ -1,30 +1,28 @@
-## 🏛️ ATHENA — exécution du 06/12/2026 23:28 UTC
+## 🏛️ ATHENA — exécution du 07/12/2026 17:16 UTC
 
-**Bankroll papier : 987.44 u** (-12.56 u · ROI -2.41 %) · 115 paris réglés · 16 en cours · modèle `athena-1.0-20261206`
+**Bankroll papier : 987.44 u** (-12.56 u · ROI -2.41 %) · 115 paris réglés · 24 en cours · modèle `athena-1.0-20261207`
 
 | Indicateur | Valeur |
 |---|---|
-| Matchs analysés | 20 |
-| Value bets placés | 1 |
-| Paris réglés ce run | 4 |
-| Exposition ouverte | 105.31 u |
+| Matchs analysés | 18 |
+| Value bets placés | 8 |
+| Paris réglés ce run | 0 |
+| Exposition ouverte | 148.99 u |
 | CLV moyen (cumulé) | +0.82 % |
 | Telegram | non configuré / désactivé |
-
-### ✅ Résultats réglés
-
-| Match | Score | Pari | Cote | Mise | P&L | Statut |
-|---|---|---|---|---|---|---|
-| Osasuna – Elche | **2-0** | X (nul) | 3.62 | 7.15 u | -7.15 u | ❌ lost |
-| OFI Crete – Iraklis | **2-0** | X (nul) | 3.59 | 7.42 u | -7.42 u | ❌ lost |
-| Getafe – Valencia | **0-3** | 1 (domicile) | 2.86 | 7.33 u | -7.33 u | ❌ lost |
-| Marseille – Nice | **1-0** | 1 (domicile) | 2.14 | 11.81 u | +13.46 u | ✅ won |
 
 ### 🎯 Value bets du jour
 
 | Match | Coup d'envoi | Marché | Cote | Edge | Mise | Source |
 |---|---|---|---|---|---|---|
-| Lincoln – Stoke | 2026-12-09 | 1 (domicile) | **3.30** | +9.8 % | 5.76 u | multi-books |
+| Derby – Bristol City | 2026-12-09 | 1 (domicile) | **2.80** | +7.4 % | 8.94 u | multi-books |
+| Venezia – Sassuolo | 2026-12-07 | Moins de 2,5 buts | **2.06** | +6.0 % | 12.23 u | multi-books |
+| Blackburn – Norwich | 2026-12-08 | X (nul) | **3.80** | +5.5 % | 4.29 u | multi-books |
+| Preston – Portsmouth | 2026-12-09 | X (nul) | **3.40** | +5.4 % | 4.92 u | multi-books |
+| West Ham – Middlesbrough | 2026-12-08 | 1 (domicile) | **2.46** | +4.6 % | 6.81 u | multi-books |
+| Wrexham – Charlton | 2026-12-08 | 2 (extérieur) | **5.20** | +4.4 % | 2.28 u | multi-books |
+| West Brom – Cardiff | 2026-12-08 | X (nul) | **4.80** | +3.8 % | 2.16 u | multi-books |
+| Alverca – Moreirense | 2026-12-07 | 2 (extérieur) | **4.80** | +3.6 % | 2.05 u | multi-books |
 
 ### 📈 Historique des pronostics
 
@@ -36,4 +34,4 @@
   - SP1 : 22 matchs, 50.0 % de bons pronostics
   - T1 : 20 matchs, 60.0 % de bons pronostics
 
-_durée 39 s · aucune mise réelle · 18+_
+_durée 66 s · aucune mise réelle · 18+_
