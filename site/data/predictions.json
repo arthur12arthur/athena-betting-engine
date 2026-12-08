@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-07T17:16:36+00:00",
+ "generated_at": "2026-12-08T05:45:09+00:00",
  "model": {
-  "version": "athena-1.0-20261207",
-  "trained_at": "2026-12-07T17:15:58.063675",
-  "w_dc": 0.2,
+  "version": "athena-1.0-20261208",
+  "trained_at": "2026-12-08T05:44:37.406641",
+  "w_dc": 0.3,
   "temperature": 0.851,
   "calibration": {
-   "val_logloss_blend": 0.95678,
-   "val_logloss_calibrated": 0.95333
+   "val_logloss_blend": 0.96597,
+   "val_logloss_calibrated": 0.96296
   },
   "gbm_val": {
-   "val_logloss": 0.958040364461609,
-   "val_acc": 0.5677018633540373
+   "val_logloss": 0.9697327217293874,
+   "val_acc": 0.5548172757475083
   },
-  "n_matches_train": 41791,
+  "n_matches_train": 41889,
   "n_leagues": 12,
   "markets": [
    "1X2",
@@ -36,612 +36,79 @@
  },
  "fixtures": [
   {
-   "league": "I1",
-   "home": "Venezia",
-   "away": "Sassuolo",
-   "kickoff": "2026-12-07",
+   "league": "E1",
+   "home": "Blackburn",
+   "away": "Norwich",
+   "kickoff": "2026-12-08",
    "p": {
-    "home": 0.301,
-    "draw": 0.4306,
-    "away": 0.2683
+    "home": 0.283,
+    "draw": 0.2783,
+    "away": 0.4387
    },
    "xg": {
-    "home": 1.28,
-    "away": 1.4
+    "home": 1.37,
+    "away": 1.26
    },
    "fair": {
-    "home": 3.32,
-    "draw": 2.32,
-    "away": 3.73
+    "home": 3.53,
+    "draw": 3.59,
+    "away": 2.28
    },
    "ou25": {
-    "over": 0.4129,
-    "under": 0.5871,
-    "fair_over": 2.42,
-    "fair_under": 1.7
+    "over": 0.4661,
+    "under": 0.5339,
+    "fair_over": 2.15,
+    "fair_under": 1.87
    },
-   "btts": 0.5574,
+   "btts": 0.5209,
    "scores": [
     [
      "1-1",
-     0.2045
+     0.1323
     ],
     [
-     "0-0",
-     0.1289
+     "0-1",
+     0.1172
     ],
     [
-     "2-2",
-     0.0813
-    ]
-   ],
-   "elo": [
-    1366,
-    1417
-   ],
-   "form": [
-    0.8,
-    0.2
-   ],
-   "sharp_odds": {
-    "home": 2.29,
-    "away": 3.38,
-    "draw": 3.43
-   },
-   "sharp_totals": {
-    "over": 1.89,
-    "under": 2.02
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 1.63,
-    "away": 2.42
-   },
-   "best_odds": {
-    "away": 3.4,
-    "home": 2.4,
-    "draw": 3.5
-   },
-   "n_books": 25,
-   "ah": {
-    "line": 0.0,
-    "home": 0.5163,
-    "away": 0.4837,
-    "fair_home": 1.94,
-    "fair_away": 2.07
-   },
-   "briefing": "Ce duel de Serie A oppose deux formations cherchant à s'éloigner de la zone rouge. Le point tactique clé réside dans la prudence attendue des deux blocs, qui privilégient un jeu de transition mesuré pour limiter les espaces."
-  },
-  {
-   "league": "I1",
-   "home": "Fiorentina",
-   "away": "Cagliari",
-   "kickoff": "2026-12-07",
-   "p": {
-    "home": 0.3782,
-    "draw": 0.3678,
-    "away": 0.254
-   },
-   "xg": {
-    "home": 1.4,
-    "away": 1.11
-   },
-   "fair": {
-    "home": 2.64,
-    "draw": 2.72,
-    "away": 3.94
-   },
-   "ou25": {
-    "over": 0.4447,
-    "under": 0.5553,
-    "fair_over": 2.25,
-    "fair_under": 1.8
-   },
-   "btts": 0.5501,
-   "scores": [
-    [
-     "1-1",
-     0.1749
-    ],
-    [
-     "0-0",
-     0.1049
-    ],
-    [
-     "1-0",
+     "1-2",
      0.0947
     ]
    ],
    "elo": [
-    1452,
-    1449
+    1457,
+    1514
    ],
    "form": [
-    1.0,
-    0.6
+    2.0,
+    1.8
    ],
    "sharp_odds": {
-    "home": 1.71,
-    "away": 5.16,
-    "draw": 3.96
+    "home": 3.42,
+    "away": 2.1,
+    "draw": 3.73
    },
    "sharp_totals": {
-    "over": 1.84,
-    "under": 2.05
+    "over": 1.75,
+    "under": 2.15
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.29,
-    "away": 3.9
+    "home": 2.55,
+    "away": 1.56
    },
    "best_odds": {
-    "away": 5.4,
-    "home": 1.75,
-    "draw": 4.11
-   },
-   "n_books": 25,
-   "ah": {
-    "line": 0.0,
-    "home": 0.5621,
-    "away": 0.4379,
-    "fair_home": 1.78,
-    "fair_away": 2.28
-   }
-  },
-  {
-   "league": "SC0",
-   "home": "Hibernian",
-   "away": "Rangers",
-   "kickoff": "2026-12-07",
-   "p": {
-    "home": 0.1819,
-    "draw": 0.2005,
-    "away": 0.6176
-   },
-   "xg": {
-    "home": 1.33,
-    "away": 1.58
-   },
-   "fair": {
-    "home": 5.5,
-    "draw": 4.99,
-    "away": 1.62
-   },
-   "ou25": {
-    "over": 0.6254,
-    "under": 0.3746,
-    "fair_over": 1.6,
-    "fair_under": 2.67
-   },
-   "btts": 0.5812,
-   "scores": [
-    [
-     "1-2",
-     0.0991
-    ],
-    [
-     "1-1",
-     0.0919
-    ],
-    [
-     "0-2",
-     0.0906
-    ]
-   ],
-   "elo": [
-    1487,
-    1684
-   ],
-   "form": [
-    1.8,
-    3.0
-   ],
-   "sharp_odds": {
-    "home": 5.79,
-    "away": 1.56,
-    "draw": 4.5
-   },
-   "sharp_totals": {
-    "over": 1.68,
-    "under": 2.29
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 4.53,
-    "away": 1.23
-   },
-   "best_odds": {
-    "home": 6.0,
-    "away": 1.61,
-    "draw": 4.5
-   },
-   "n_books": 18,
-   "ah": {
-    "line": 0.0,
-    "home": 0.2821,
-    "away": 0.7179,
-    "fair_home": 3.54,
-    "fair_away": 1.39
-   }
-  },
-  {
-   "league": "SP1",
-   "home": "Sevilla",
-   "away": "Malaga",
-   "kickoff": "2026-12-07",
-   "p": {
-    "home": 0.5653,
-    "draw": 0.3167,
-    "away": 0.118
-   },
-   "xg": {
-    "home": 1.51,
-    "away": 1.04
-   },
-   "fair": {
-    "home": 1.77,
-    "draw": 3.16,
-    "away": 8.48
-   },
-   "ou25": {
-    "over": 0.515,
-    "under": 0.485,
-    "fair_over": 1.94,
-    "fair_under": 2.06
-   },
-   "btts": 0.5424,
-   "scores": [
-    [
-     "1-1",
-     0.1501
-    ],
-    [
-     "1-0",
-     0.1009
-    ],
-    [
-     "2-0",
-     0.0979
-    ]
-   ],
-   "elo": [
-    1493,
-    1332
-   ],
-   "form": [
-    1.6,
-    0.2
-   ],
-   "sharp_odds": {
-    "home": 1.43,
-    "away": 8.08,
-    "draw": 4.76
-   },
-   "sharp_totals": {
-    "over": 1.76,
-    "under": 2.16
-   },
-   "sharp_handicap": {
-    "line": -0.25,
-    "home": 1.28,
-    "away": 3.97
-   },
-   "best_odds": {
-    "away": 8.8,
-    "home": 1.46,
-    "draw": 4.9
-   },
-   "n_books": 21,
-   "ah": {
-    "line": -0.25,
-    "home": 0.6445,
-    "away": 0.3555,
-    "fair_home": 1.55,
-    "fair_away": 2.81
-   }
-  },
-  {
-   "league": "P1",
-   "home": "Alverca",
-   "away": "Moreirense",
-   "kickoff": "2026-12-07",
-   "p": {
-    "home": 0.4489,
-    "draw": 0.3134,
-    "away": 0.2377
-   },
-   "xg": {
-    "home": 1.37,
-    "away": 1.14
-   },
-   "fair": {
-    "home": 2.23,
-    "draw": 3.19,
-    "away": 4.21
-   },
-   "ou25": {
-    "over": 0.4113,
-    "under": 0.5887,
-    "fair_over": 2.43,
-    "fair_under": 1.7
-   },
-   "btts": 0.4831,
-   "scores": [
-    [
-     "1-1",
-     0.1471
-    ],
-    [
-     "1-0",
-     0.1274
-    ],
-    [
-     "0-0",
-     0.1074
-    ]
-   ],
-   "elo": [
-    1499,
-    1464
-   ],
-   "form": [
-    1.4,
-    1.2
-   ],
-   "sharp_odds": {
-    "home": 1.9,
-    "away": 4.61,
-    "draw": 3.45
-   },
-   "sharp_totals": {
-    "over": 2.25,
-    "under": 1.7
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 1.37,
-    "away": 3.33
-   },
-   "best_odds": {
-    "home": 1.94,
-    "away": 4.8,
-    "draw": 3.55
-   },
-   "n_books": 20,
-   "ah": {
-    "line": 0.0,
-    "home": 0.6056,
-    "away": 0.3944,
-    "fair_home": 1.65,
-    "fair_away": 2.54
-   }
-  },
-  {
-   "league": "E1",
-   "home": "Wrexham",
-   "away": "Charlton",
-   "kickoff": "2026-12-08",
-   "p": {
-    "home": 0.4318,
-    "draw": 0.3579,
-    "away": 0.2103
-   },
-   "xg": {
-    "home": 1.5,
-    "away": 1.06
-   },
-   "fair": {
-    "home": 2.32,
-    "draw": 2.79,
-    "away": 4.75
-   },
-   "ou25": {
-    "over": 0.4348,
-    "under": 0.5652,
-    "fair_over": 2.3,
-    "fair_under": 1.77
-   },
-   "btts": 0.5303,
-   "scores": [
-    [
-     "1-1",
-     0.17
-    ],
-    [
-     "1-0",
-     0.1089
-    ],
-    [
-     "0-0",
-     0.1083
-    ]
-   ],
-   "elo": [
-    1504,
-    1388
-   ],
-   "form": [
-    2.2,
-    1.2
-   ],
-   "sharp_odds": {
-    "home": 1.76,
-    "away": 4.69,
-    "draw": 3.72
-   },
-   "sharp_totals": {
-    "over": 2.06,
-    "under": 1.81
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 1.31,
-    "away": 3.53
-   },
-   "best_odds": {
-    "away": 5.2,
-    "home": 1.8,
-    "draw": 3.8
+    "home": 3.5,
+    "away": 2.16,
+    "draw": 3.85
    },
    "n_books": 22,
    "ah": {
     "line": 0.0,
-    "home": 0.6107,
-    "away": 0.3893,
-    "fair_home": 1.64,
-    "fair_away": 2.57
-   }
-  },
-  {
-   "league": "E1",
-   "home": "West Brom",
-   "away": "Cardiff",
-   "kickoff": "2026-12-08",
-   "p": {
-    "home": 0.6185,
-    "draw": 0.2295,
-    "away": 0.1519
-   },
-   "xg": {
-    "home": 1.48,
-    "away": 1.0
-   },
-   "fair": {
-    "home": 1.62,
-    "draw": 4.36,
-    "away": 6.58
-   },
-   "ou25": {
-    "over": 0.5654,
-    "under": 0.4346,
-    "fair_over": 1.77,
-    "fair_under": 2.3
-   },
-   "btts": 0.5339,
-   "scores": [
-    [
-     "1-1",
-     0.1079
-    ],
-    [
-     "2-0",
-     0.1022
-    ],
-    [
-     "1-0",
-     0.1015
-    ]
-   ],
-   "elo": [
-    1535,
-    1378
-   ],
-   "form": [
-    2.2,
-    0.8
-   ],
-   "sharp_odds": {
-    "home": 1.62,
-    "away": 4.87,
-    "draw": 4.37
-   },
-   "sharp_totals": {
-    "over": 1.5,
-    "under": 2.61
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 1.27,
-    "away": 3.86
-   },
-   "best_odds": {
-    "away": 5.2,
-    "home": 1.68,
-    "draw": 4.8
-   },
-   "n_books": 22,
-   "ah": {
-    "line": 0.0,
-    "home": 0.7333,
-    "away": 0.2667,
-    "fair_home": 1.36,
-    "fair_away": 3.75
-   }
-  },
-  {
-   "league": "E1",
-   "home": "Swansea",
-   "away": "Bolton",
-   "kickoff": "2026-12-08",
-   "p": {
-    "home": 0.5104,
-    "draw": 0.2859,
-    "away": 0.2037
-   },
-   "xg": {
-    "home": 1.55,
-    "away": 1.13
-   },
-   "fair": {
-    "home": 1.96,
-    "draw": 3.5,
-    "away": 4.91
-   },
-   "ou25": {
-    "over": 0.5138,
-    "under": 0.4862,
-    "fair_over": 1.95,
-    "fair_under": 2.06
-   },
-   "btts": 0.5498,
-   "scores": [
-    [
-     "1-1",
-     0.1355
-    ],
-    [
-     "1-0",
-     0.1011
-    ],
-    [
-     "2-1",
-     0.0927
-    ]
-   ],
-   "elo": [
-    1507,
-    1365
-   ],
-   "form": [
-    0.8,
-    1.4
-   ],
-   "sharp_odds": {
-    "home": 1.65,
-    "away": 4.61,
-    "draw": 4.33
-   },
-   "sharp_totals": {
-    "over": 1.62,
-    "under": 2.33
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 1.3,
-    "away": 3.64
-   },
-   "best_odds": {
-    "away": 5.0,
-    "home": 1.72,
-    "draw": 4.4
-   },
-   "n_books": 22,
-   "ah": {
-    "line": 0.0,
-    "home": 0.6533,
-    "away": 0.3467,
-    "fair_home": 1.53,
-    "fair_away": 2.88
+    "home": 0.4221,
+    "away": 0.5779,
+    "fair_home": 2.37,
+    "fair_away": 1.73
    }
   },
   {
@@ -650,150 +117,74 @@
    "away": "Sheffield United",
    "kickoff": "2026-12-08",
    "p": {
-    "home": 0.3758,
-    "draw": 0.2599,
-    "away": 0.3643
+    "home": 0.3514,
+    "draw": 0.2946,
+    "away": 0.354
    },
    "xg": {
     "home": 1.41,
     "away": 1.13
    },
    "fair": {
-    "home": 2.66,
-    "draw": 3.85,
-    "away": 2.75
+    "home": 2.85,
+    "draw": 3.39,
+    "away": 2.82
    },
    "ou25": {
-    "over": 0.4724,
-    "under": 0.5276,
+    "over": 0.472,
+    "under": 0.528,
     "fair_over": 2.12,
-    "fair_under": 1.9
+    "fair_under": 1.89
    },
-   "btts": 0.5158,
+   "btts": 0.5357,
    "scores": [
     [
      "1-1",
-     0.1236
-    ],
-    [
-     "1-0",
-     0.1074
+     0.1401
     ],
     [
      "0-1",
-     0.0925
+     0.0922
+    ],
+    [
+     "1-0",
+     0.0921
     ]
    ],
    "elo": [
-    1452,
-    1490
+    1461,
+    1489
    ],
    "form": [
-    0.0,
-    1.6
+    0.6,
+    1.2
    ],
    "sharp_odds": {
-    "home": 2.54,
-    "away": 2.83,
-    "draw": 3.34
+    "home": 2.56,
+    "away": 2.85,
+    "draw": 3.41
    },
    "sharp_totals": {
-    "over": 1.98,
-    "under": 1.87
+    "over": 1.96,
+    "under": 1.91
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.83,
+    "home": 1.85,
     "away": 2.05
    },
    "best_odds": {
-    "home": 2.68,
-    "away": 2.91,
+    "home": 2.64,
+    "away": 2.96,
     "draw": 3.5
    },
    "n_books": 22,
    "ah": {
     "line": 0.0,
-    "home": 0.5058,
-    "away": 0.4942,
-    "fair_home": 1.98,
-    "fair_away": 2.02
-   }
-  },
-  {
-   "league": "E1",
-   "home": "Blackburn",
-   "away": "Norwich",
-   "kickoff": "2026-12-08",
-   "p": {
-    "home": 0.3405,
-    "draw": 0.3377,
-    "away": 0.3218
-   },
-   "xg": {
-    "home": 1.37,
-    "away": 1.26
-   },
-   "fair": {
-    "home": 2.94,
-    "draw": 2.96,
-    "away": 3.11
-   },
-   "ou25": {
-    "over": 0.4642,
-    "under": 0.5358,
-    "fair_over": 2.15,
-    "fair_under": 1.87
-   },
-   "btts": 0.5541,
-   "scores": [
-    [
-     "1-1",
-     0.1606
-    ],
-    [
-     "0-0",
-     0.093
-    ],
-    [
-     "1-0",
-     0.0867
-    ]
-   ],
-   "elo": [
-    1474,
-    1517
-   ],
-   "form": [
-    2.0,
-    2.2
-   ],
-   "sharp_odds": {
-    "home": 3.28,
-    "away": 2.1,
-    "draw": 3.73
-   },
-   "sharp_totals": {
-    "over": 1.74,
-    "under": 2.14
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 2.47,
-    "away": 1.58
-   },
-   "best_odds": {
-    "home": 3.45,
-    "away": 2.18,
-    "draw": 3.8
-   },
-   "n_books": 22,
-   "ah": {
-    "line": 0.0,
-    "home": 0.5094,
-    "away": 0.4906,
-    "fair_home": 1.96,
-    "fair_away": 2.04
+    "home": 0.4987,
+    "away": 0.5013,
+    "fair_home": 2.01,
+    "fair_away": 1.99
    }
   },
   {
@@ -802,52 +193,52 @@
    "away": "Wolves",
    "kickoff": "2026-12-08",
    "p": {
-    "home": 0.4262,
-    "draw": 0.2876,
-    "away": 0.2862
+    "home": 0.4014,
+    "draw": 0.2601,
+    "away": 0.3385
    },
    "xg": {
     "home": 1.41,
     "away": 1.35
    },
    "fair": {
-    "home": 2.35,
-    "draw": 3.48,
-    "away": 3.49
+    "home": 2.49,
+    "draw": 3.84,
+    "away": 2.95
    },
    "ou25": {
-    "over": 0.4876,
-    "under": 0.5124,
+    "over": 0.4885,
+    "under": 0.5115,
     "fair_over": 2.05,
     "fair_under": 1.95
    },
-   "btts": 0.546,
+   "btts": 0.533,
    "scores": [
     [
      "1-1",
-     0.1366
+     0.1235
     ],
     [
      "1-0",
-     0.1035
+     0.102
     ],
     [
-     "2-1",
-     0.091
+     "0-1",
+     0.0885
     ]
    ],
    "elo": [
-    1490,
-    1500
+    1481,
+    1519
    ],
    "form": [
-    1.8,
+    1.6,
     2.2
    ],
    "sharp_odds": {
-    "home": 3.22,
-    "away": 2.24,
-    "draw": 3.44
+    "home": 3.26,
+    "away": 2.26,
+    "draw": 3.48
    },
    "sharp_totals": {
     "over": 1.93,
@@ -855,21 +246,250 @@
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 2.35,
-    "away": 1.63
+    "home": 2.36,
+    "away": 1.64
    },
    "best_odds": {
     "home": 3.45,
-    "away": 2.26,
+    "away": 2.28,
     "draw": 3.6
    },
    "n_books": 22,
    "ah": {
     "line": 0.0,
-    "home": 0.57,
-    "away": 0.43,
-    "fair_home": 1.75,
-    "fair_away": 2.33
+    "home": 0.5315,
+    "away": 0.4685,
+    "fair_home": 1.88,
+    "fair_away": 2.13
+   }
+  },
+  {
+   "league": "E1",
+   "home": "Swansea",
+   "away": "Bolton",
+   "kickoff": "2026-12-08",
+   "p": {
+    "home": 0.5375,
+    "draw": 0.2406,
+    "away": 0.2219
+   },
+   "xg": {
+    "home": 1.55,
+    "away": 1.13
+   },
+   "fair": {
+    "home": 1.86,
+    "draw": 4.16,
+    "away": 4.51
+   },
+   "ou25": {
+    "over": 0.5701,
+    "under": 0.4299,
+    "fair_over": 1.75,
+    "fair_under": 2.33
+   },
+   "btts": 0.5662,
+   "scores": [
+    [
+     "1-1",
+     0.1122
+    ],
+    [
+     "2-1",
+     0.0904
+    ],
+    [
+     "1-0",
+     0.0887
+    ]
+   ],
+   "elo": [
+    1520,
+    1382
+   ],
+   "form": [
+    1.4,
+    1.4
+   ],
+   "sharp_odds": {
+    "home": 1.67,
+    "away": 4.81,
+    "draw": 4.31
+   },
+   "sharp_totals": {
+    "over": 1.68,
+    "under": 2.25
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 1.29,
+    "away": 3.74
+   },
+   "best_odds": {
+    "away": 5.4,
+    "home": 1.69,
+    "draw": 4.5
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.6578,
+    "away": 0.3422,
+    "fair_home": 1.52,
+    "fair_away": 2.92
+   },
+   "briefing": "Ce duel de Championship oppose Swansea à Bolton dans une lutte cruciale pour s'extraire de la zone de turbulences au classement. Tactiquement, la rencontre se jouera sur la capacité des visiteurs à exploiter les espaces concédés par une défense galloise perfectible sur les transitions."
+  },
+  {
+   "league": "E1",
+   "home": "West Brom",
+   "away": "Cardiff",
+   "kickoff": "2026-12-08",
+   "p": {
+    "home": 0.6837,
+    "draw": 0.1996,
+    "away": 0.1168
+   },
+   "xg": {
+    "home": 1.48,
+    "away": 1.0
+   },
+   "fair": {
+    "home": 1.46,
+    "draw": 5.01,
+    "away": 8.56
+   },
+   "ou25": {
+    "over": 0.5468,
+    "under": 0.4532,
+    "fair_over": 1.83,
+    "fair_under": 2.21
+   },
+   "btts": 0.4802,
+   "scores": [
+    [
+     "1-0",
+     0.1228
+    ],
+    [
+     "2-0",
+     0.1218
+    ],
+    [
+     "2-1",
+     0.1013
+    ]
+   ],
+   "elo": [
+    1550,
+    1387
+   ],
+   "form": [
+    2.6,
+    1.2
+   ],
+   "sharp_odds": {
+    "home": 1.64,
+    "away": 4.88,
+    "draw": 4.42
+   },
+   "sharp_totals": {
+    "over": 1.49,
+    "under": 2.69
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 1.28,
+    "away": 3.82
+   },
+   "best_odds": {
+    "away": 5.2,
+    "home": 1.68,
+    "draw": 4.6
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.7834,
+    "away": 0.2166,
+    "fair_home": 1.28,
+    "fair_away": 4.62
+   }
+  },
+  {
+   "league": "E1",
+   "home": "Wrexham",
+   "away": "Charlton",
+   "kickoff": "2026-12-08",
+   "p": {
+    "home": 0.455,
+    "draw": 0.3466,
+    "away": 0.1984
+   },
+   "xg": {
+    "home": 1.5,
+    "away": 1.06
+   },
+   "fair": {
+    "home": 2.2,
+    "draw": 2.89,
+    "away": 5.04
+   },
+   "ou25": {
+    "over": 0.4491,
+    "under": 0.5509,
+    "fair_over": 2.23,
+    "fair_under": 1.82
+   },
+   "btts": 0.5349,
+   "scores": [
+    [
+     "1-1",
+     0.1648
+    ],
+    [
+     "1-0",
+     0.1098
+    ],
+    [
+     "0-0",
+     0.1016
+    ]
+   ],
+   "elo": [
+    1506,
+    1400
+   ],
+   "form": [
+    1.8,
+    1.8
+   ],
+   "sharp_odds": {
+    "home": 1.81,
+    "away": 4.57,
+    "draw": 3.74
+   },
+   "sharp_totals": {
+    "over": 2.05,
+    "under": 1.83
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 1.34,
+    "away": 3.4
+   },
+   "best_odds": {
+    "away": 5.1,
+    "home": 1.82,
+    "draw": 3.85
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.6283,
+    "away": 0.3717,
+    "fair_home": 1.59,
+    "fair_away": 2.69
    }
   },
   {
@@ -878,75 +498,76 @@
    "away": "Watford",
    "kickoff": "2026-12-08",
    "p": {
-    "home": 0.6332,
-    "draw": 0.2326,
-    "away": 0.1342
+    "home": 0.5691,
+    "draw": 0.2942,
+    "away": 0.1367
    },
    "xg": {
     "home": 1.44,
     "away": 1.04
    },
    "fair": {
-    "home": 1.58,
-    "draw": 4.3,
-    "away": 7.45
+    "home": 1.76,
+    "draw": 3.4,
+    "away": 7.32
    },
    "ou25": {
-    "over": 0.5444,
-    "under": 0.4556,
-    "fair_over": 1.84,
-    "fair_under": 2.2
+    "over": 0.5205,
+    "under": 0.4795,
+    "fair_over": 1.92,
+    "fair_under": 2.09
    },
-   "btts": 0.5072,
+   "btts": 0.5265,
    "scores": [
     [
      "1-1",
-     0.1103
-    ],
-    [
-     "2-0",
-     0.1102
+     0.1393
     ],
     [
      "1-0",
-     0.1098
+     0.0999
+    ],
+    [
+     "2-0",
+     0.0979
     ]
    ],
    "elo": [
-    1520,
-    1366
+    1508,
+    1357
    ],
    "form": [
-    1.8,
-    1.0
+    1.2,
+    0.4
    ],
    "sharp_odds": {
-    "home": 1.46,
-    "away": 6.55,
-    "draw": 4.59
+    "home": 1.47,
+    "away": 6.77,
+    "draw": 4.64
    },
    "sharp_totals": {
-    "over": 1.68,
-    "under": 2.24
+    "over": 1.7,
+    "under": 2.22
    },
    "sharp_handicap": {
     "line": -0.25,
-    "home": 1.31,
-    "away": 3.52
+    "home": 1.32,
+    "away": 3.56
    },
    "best_odds": {
-    "home": 1.54,
-    "away": 7.2,
+    "home": 1.5,
+    "away": 7.6,
     "draw": 4.8
    },
    "n_books": 21,
    "ah": {
     "line": -0.25,
-    "home": 0.6914,
-    "away": 0.3086,
-    "fair_home": 1.45,
-    "fair_away": 3.24
-   }
+    "home": 0.6427,
+    "away": 0.3573,
+    "fair_home": 1.56,
+    "fair_away": 2.8
+   },
+   "briefing": "Birmingham accueille Watford en Championship avec l'objectif de conforter sa dynamique à domicile face à des Hornets ambitieux. Tactiquement, la rencontre se jouera dans l'entre-jeu, où la capacité de Birmingham à contrôler le rythme répondra aux transitions rapides de Watford."
   },
   {
    "league": "E1",
@@ -954,74 +575,74 @@
    "away": "Middlesbrough",
    "kickoff": "2026-12-08",
    "p": {
-    "home": 0.4576,
-    "draw": 0.2867,
-    "away": 0.2557
+    "home": 0.4159,
+    "draw": 0.2661,
+    "away": 0.3181
    },
    "xg": {
     "home": 1.65,
     "away": 1.34
    },
    "fair": {
-    "home": 2.19,
-    "draw": 3.49,
-    "away": 3.91
+    "home": 2.4,
+    "draw": 3.76,
+    "away": 3.14
    },
    "ou25": {
-    "over": 0.5435,
-    "under": 0.4565,
+    "over": 0.543,
+    "under": 0.457,
     "fair_over": 1.84,
     "fair_under": 2.19
    },
-   "btts": 0.5937,
+   "btts": 0.583,
    "scores": [
     [
      "1-1",
-     0.134
+     0.1247
     ],
     [
      "2-1",
-     0.0953
+     0.0856
     ],
     [
      "1-0",
-     0.0908
+     0.083
     ]
    ],
    "elo": [
-    1516,
-    1557
+    1517,
+    1551
    ],
    "form": [
     1.0,
-    1.4
+    1.6
    ],
    "sharp_odds": {
-    "home": 2.34,
-    "away": 2.89,
-    "draw": 3.64
+    "home": 2.38,
+    "away": 2.9,
+    "draw": 3.68
    },
    "sharp_totals": {
-    "over": 1.63,
+    "over": 1.64,
     "under": 2.32
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.74,
-    "away": 2.16
+    "home": 1.76,
+    "away": 2.15
    },
    "best_odds": {
-    "away": 2.98,
-    "home": 2.46,
+    "away": 3.0,
+    "home": 2.48,
     "draw": 3.8
    },
    "n_books": 22,
    "ah": {
     "line": 0.0,
-    "home": 0.6009,
-    "away": 0.3991,
-    "fair_home": 1.66,
-    "fair_away": 2.51
+    "home": 0.5489,
+    "away": 0.4511,
+    "fair_home": 1.82,
+    "fair_away": 2.22
    }
   },
   {
@@ -1030,54 +651,130 @@
    "away": "Ath Bilbao",
    "kickoff": "2026-12-09",
    "p": {
-    "home": 0.434,
-    "draw": 0.3143,
-    "away": 0.2517
+    "home": 0.428,
+    "draw": 0.2913,
+    "away": 0.2808
    },
    "xg": {
     "home": 1.26,
     "away": 1.07
    },
    "fair": {
-    "home": 2.3,
-    "draw": 3.18,
-    "away": 3.97
+    "home": 2.34,
+    "draw": 3.43,
+    "away": 3.56
    },
    "ou25": {
-    "over": 0.4432,
-    "under": 0.5568,
-    "fair_over": 2.26,
-    "fair_under": 1.8
+    "over": 0.4332,
+    "under": 0.5668,
+    "fair_over": 2.31,
+    "fair_under": 1.76
    },
-   "btts": 0.5176,
+   "btts": 0.4942,
    "scores": [
     [
      "1-1",
-     0.1491
+     0.1376
     ],
     [
      "1-0",
-     0.1149
+     0.117
     ],
     [
      "0-0",
-     0.0957
+     0.0942
     ]
    ],
    "elo": [
-    1495,
-    1500
+    1502,
+    1504
    ],
    "form": [
-    1.2,
-    2.0
+    1.8,
+    1.6
    ],
    "ah": {
     "line": 0.0,
-    "home": 0.5912,
-    "away": 0.4088,
-    "fair_home": 1.69,
-    "fair_away": 2.45
+    "home": 0.5736,
+    "away": 0.4264,
+    "fair_home": 1.74,
+    "fair_away": 2.35
+   }
+  },
+  {
+   "league": "E1",
+   "home": "Preston",
+   "away": "Portsmouth",
+   "kickoff": "2026-12-09",
+   "p": {
+    "home": 0.3293,
+    "draw": 0.2596,
+    "away": 0.4111
+   },
+   "xg": {
+    "home": 1.41,
+    "away": 1.17
+   },
+   "fair": {
+    "home": 3.04,
+    "draw": 3.85,
+    "away": 2.43
+   },
+   "ou25": {
+    "over": 0.4512,
+    "under": 0.5488,
+    "fair_over": 2.22,
+    "fair_under": 1.82
+   },
+   "btts": 0.4964,
+   "scores": [
+    [
+     "1-1",
+     0.1229
+    ],
+    [
+     "0-1",
+     0.118
+    ],
+    [
+     "1-0",
+     0.0943
+    ]
+   ],
+   "elo": [
+    1389,
+    1462
+   ],
+   "form": [
+    1.8,
+    0.8
+   ],
+   "sharp_odds": {
+    "home": 2.96,
+    "away": 2.52,
+    "draw": 3.2
+   },
+   "sharp_totals": {
+    "over": 2.16,
+    "under": 1.71
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 2.1,
+    "away": 1.78
+   },
+   "best_odds": {
+    "away": 2.62,
+    "home": 3.15,
+    "draw": 3.4
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.4591,
+    "away": 0.5409,
+    "fair_home": 2.18,
+    "fair_away": 1.85
    }
   },
   {
@@ -1086,107 +783,30 @@
    "away": "Bristol City",
    "kickoff": "2026-12-09",
    "p": {
-    "home": 0.4045,
-    "draw": 0.3168,
-    "away": 0.2786
+    "home": 0.424,
+    "draw": 0.3033,
+    "away": 0.2727
    },
    "xg": {
     "home": 1.39,
     "away": 1.15
    },
    "fair": {
-    "home": 2.47,
-    "draw": 3.16,
-    "away": 3.59
+    "home": 2.36,
+    "draw": 3.3,
+    "away": 3.67
    },
    "ou25": {
-    "over": 0.4418,
-    "under": 0.5582,
-    "fair_over": 2.26,
-    "fair_under": 1.79
+    "over": 0.4508,
+    "under": 0.5492,
+    "fair_over": 2.22,
+    "fair_under": 1.82
    },
-   "btts": 0.5209,
+   "btts": 0.5195,
    "scores": [
     [
      "1-1",
-     0.1505
-    ],
-    [
-     "1-0",
-     0.1115
-    ],
-    [
-     "0-0",
-     0.0964
-    ]
-   ],
-   "elo": [
-    1382,
-    1411
-   ],
-   "form": [
-    0.8,
-    0.2
-   ],
-   "sharp_odds": {
-    "home": 2.56,
-    "away": 2.77,
-    "draw": 3.38
-   },
-   "sharp_totals": {
-    "over": 1.98,
-    "under": 1.85
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 1.85,
-    "away": 2.01
-   },
-   "best_odds": {
-    "away": 2.78,
-    "home": 2.8,
-    "draw": 3.55
-   },
-   "n_books": 22,
-   "ah": {
-    "line": 0.0,
-    "home": 0.5629,
-    "away": 0.4371,
-    "fair_home": 1.78,
-    "fair_away": 2.29
-   },
-   "briefing": "Ce duel de Championship oppose deux équipes cherchant à consolider leur position au classement à l'approche de la période hivernale. Tactiquement, la rencontre se jouera sur la capacité de Derby à concrétiser sa légère supériorité attendue dans la zone de vérité face au bloc compact de Bristol City."
-  },
-  {
-   "league": "E1",
-   "home": "Lincoln",
-   "away": "Stoke",
-   "kickoff": "2026-12-09",
-   "p": {
-    "home": 0.3931,
-    "draw": 0.313,
-    "away": 0.2939
-   },
-   "xg": {
-    "home": 1.37,
-    "away": 1.03
-   },
-   "fair": {
-    "home": 2.54,
-    "draw": 3.19,
-    "away": 3.4
-   },
-   "ou25": {
-    "over": 0.4256,
-    "under": 0.5744,
-    "fair_over": 2.35,
-    "fair_under": 1.74
-   },
-   "btts": 0.5021,
-   "scores": [
-    [
-     "1-1",
-     0.1481
+     0.1441
     ],
     [
      "1-0",
@@ -1194,12 +814,88 @@
     ],
     [
      "0-0",
-     0.1008
+     0.0914
     ]
    ],
    "elo": [
-    1406,
-    1488
+    1388,
+    1397
+   ],
+   "form": [
+    1.0,
+    0.2
+   ],
+   "sharp_odds": {
+    "home": 2.56,
+    "away": 2.76,
+    "draw": 3.41
+   },
+   "sharp_totals": {
+    "over": 1.95,
+    "under": 1.88
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 1.85,
+    "away": 2.01
+   },
+   "best_odds": {
+    "away": 2.86,
+    "home": 2.75,
+    "draw": 3.5
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5757,
+    "away": 0.4243,
+    "fair_home": 1.74,
+    "fair_away": 2.36
+   }
+  },
+  {
+   "league": "E1",
+   "home": "Lincoln",
+   "away": "Stoke",
+   "kickoff": "2026-12-09",
+   "p": {
+    "home": 0.3941,
+    "draw": 0.2915,
+    "away": 0.3144
+   },
+   "xg": {
+    "home": 1.37,
+    "away": 1.03
+   },
+   "fair": {
+    "home": 2.54,
+    "draw": 3.43,
+    "away": 3.18
+   },
+   "ou25": {
+    "over": 0.4365,
+    "under": 0.5635,
+    "fair_over": 2.29,
+    "fair_under": 1.77
+   },
+   "btts": 0.5006,
+   "scores": [
+    [
+     "1-1",
+     0.138
+    ],
+    [
+     "1-0",
+     0.1141
+    ],
+    [
+     "0-0",
+     0.0926
+    ]
+   ],
+   "elo": [
+    1397,
+    1496
    ],
    "form": [
     0.2,
@@ -1222,91 +918,15 @@
    "best_odds": {
     "home": 3.4,
     "away": 2.41,
-    "draw": 3.4
+    "draw": 3.45
    },
    "n_books": 22,
    "ah": {
     "line": 0.0,
-    "home": 0.5496,
-    "away": 0.4504,
-    "fair_home": 1.82,
-    "fair_away": 2.22
-   }
-  },
-  {
-   "league": "E1",
-   "home": "Preston",
-   "away": "Portsmouth",
-   "kickoff": "2026-12-09",
-   "p": {
-    "home": 0.3524,
-    "draw": 0.3409,
-    "away": 0.3067
-   },
-   "xg": {
-    "home": 1.41,
-    "away": 1.17
-   },
-   "fair": {
-    "home": 2.84,
-    "draw": 2.93,
-    "away": 3.26
-   },
-   "ou25": {
-    "over": 0.4215,
-    "under": 0.5785,
-    "fair_over": 2.37,
-    "fair_under": 1.73
-   },
-   "btts": 0.5151,
-   "scores": [
-    [
-     "1-1",
-     0.1613
-    ],
-    [
-     "0-0",
-     0.1085
-    ],
-    [
-     "1-0",
-     0.1009
-    ]
-   ],
-   "elo": [
-    1387,
-    1477
-   ],
-   "form": [
-    1.6,
-    1.4
-   ],
-   "sharp_odds": {
-    "home": 2.96,
-    "away": 2.52,
-    "draw": 3.2
-   },
-   "sharp_totals": {
-    "over": 2.16,
-    "under": 1.71
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 2.1,
-    "away": 1.78
-   },
-   "best_odds": {
-    "away": 2.6,
-    "home": 3.15,
-    "draw": 3.4
-   },
-   "n_books": 22,
-   "ah": {
-    "line": 0.0,
-    "home": 0.5228,
-    "away": 0.4772,
-    "fair_home": 1.91,
-    "fair_away": 2.1
+    "home": 0.5398,
+    "away": 0.4602,
+    "fair_home": 1.85,
+    "fair_away": 2.17
    }
   },
   {
@@ -1315,46 +935,46 @@
    "away": "Burnley",
    "kickoff": "2026-12-09",
    "p": {
-    "home": 0.7474,
-    "draw": 0.1549,
-    "away": 0.0977
+    "home": 0.6056,
+    "draw": 0.2651,
+    "away": 0.1293
    },
    "xg": {
     "home": 1.65,
     "away": 1.19
    },
    "fair": {
-    "home": 1.34,
-    "draw": 6.46,
-    "away": 10.23
+    "home": 1.65,
+    "draw": 3.77,
+    "away": 7.73
    },
    "ou25": {
-    "over": 0.5913,
-    "under": 0.4087,
-    "fair_over": 1.69,
-    "fair_under": 2.45
+    "over": 0.5531,
+    "under": 0.4469,
+    "fair_over": 1.81,
+    "fair_under": 2.24
    },
-   "btts": 0.4862,
+   "btts": 0.536,
    "scores": [
     [
+     "1-1",
+     0.1255
+    ],
+    [
      "2-0",
-     0.1294
+     0.1016
     ],
     [
      "1-0",
-     0.1228
-    ],
-    [
-     "2-1",
-     0.1098
+     0.0983
     ]
    ],
    "elo": [
-    1599,
-    1400
+    1580,
+    1398
    ],
    "form": [
-    1.6,
+    1.4,
     1.0
    ],
    "sharp_odds": {
@@ -1374,166 +994,582 @@
    "best_odds": {
     "away": 5.0,
     "home": 1.73,
-    "draw": 4.5
+    "draw": 4.6
    },
    "n_books": 22,
    "ah": {
     "line": 0.0,
-    "home": 0.8248,
-    "away": 0.1752,
-    "fair_home": 1.21,
-    "fair_away": 5.71
+    "home": 0.7382,
+    "away": 0.2618,
+    "fair_home": 1.35,
+    "fair_away": 3.82
+   },
+   "briefing": "Ce duel de Championship oppose deux candidats directs à la remontée en Premier League, cherchant à consolider leur place dans le haut de tableau. Tactiquement, Southampton cherchera à imposer sa maîtrise de possession face à un bloc compact de Burnley bien organisé en transition rapide."
+  },
+  {
+   "league": "T1",
+   "home": "Corum",
+   "away": "Amedspor",
+   "kickoff": "2026-12-11",
+   "p": {
+    "home": 0.3756,
+    "draw": 0.2764,
+    "away": 0.348
+   },
+   "xg": {
+    "home": 1.72,
+    "away": 1.54
+   },
+   "fair": {
+    "home": 2.66,
+    "draw": 3.62,
+    "away": 2.87
+   },
+   "ou25": {
+    "over": 0.5799,
+    "under": 0.4201,
+    "fair_over": 1.72,
+    "fair_under": 2.38
+   },
+   "btts": 0.6238,
+   "scores": [
+    [
+     "1-1",
+     0.1262
+    ],
+    [
+     "2-1",
+     0.0825
+    ],
+    [
+     "1-2",
+     0.0767
+    ]
+   ],
+   "elo": [
+    1494,
+    1545
+   ],
+   "form": [
+    0.6,
+    1.4
+   ],
+   "ah": {
+    "line": 0.0,
+    "home": 0.5138,
+    "away": 0.4862,
+    "fair_home": 1.95,
+    "fair_away": 2.06
+   }
+  },
+  {
+   "league": "D1",
+   "home": "Hamburg",
+   "away": "Schalke 04",
+   "kickoff": "2026-12-11",
+   "p": {
+    "home": 0.4324,
+    "draw": 0.2976,
+    "away": 0.2701
+   },
+   "xg": {
+    "home": 1.38,
+    "away": 1.33
+   },
+   "fair": {
+    "home": 2.31,
+    "draw": 3.36,
+    "away": 3.7
+   },
+   "ou25": {
+    "over": 0.5093,
+    "under": 0.4907,
+    "fair_over": 1.96,
+    "fair_under": 2.04
+   },
+   "btts": 0.5682,
+   "scores": [
+    [
+     "1-1",
+     0.1407
+    ],
+    [
+     "1-0",
+     0.094
+    ],
+    [
+     "2-1",
+     0.0894
+    ]
+   ],
+   "elo": [
+    1457,
+    1386
+   ],
+   "form": [
+    1.4,
+    0.2
+   ],
+   "best_odds": {
+    "away": 3.19,
+    "home": 2.38,
+    "draw": 3.72
+   },
+   "n_books": 23,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5811,
+    "away": 0.4189,
+    "fair_home": 1.72,
+    "fair_away": 2.39
+   }
+  },
+  {
+   "league": "B1",
+   "home": "Genk",
+   "away": "Oud-Heverlee Leuven",
+   "kickoff": "2026-12-11",
+   "p": {
+    "home": 0.6171,
+    "draw": 0.2278,
+    "away": 0.1552
+   },
+   "xg": {
+    "home": 1.77,
+    "away": 0.93
+   },
+   "fair": {
+    "home": 1.62,
+    "draw": 4.39,
+    "away": 6.44
+   },
+   "ou25": {
+    "over": 0.5463,
+    "under": 0.4537,
+    "fair_over": 1.83,
+    "fair_under": 2.2
+   },
+   "btts": 0.5264,
+   "scores": [
+    [
+     "1-0",
+     0.1122
+    ],
+    [
+     "1-1",
+     0.1078
+    ],
+    [
+     "2-0",
+     0.107
+    ]
+   ],
+   "elo": [
+    1562,
+    1444
+   ],
+   "form": [
+    1.4,
+    1.6
+   ],
+   "best_odds": {
+    "home": 1.57,
+    "away": 5.39,
+    "draw": 4.7
+   },
+   "n_books": 19,
+   "ah": {
+    "line": 0.0,
+    "home": 0.731,
+    "away": 0.269,
+    "fair_home": 1.37,
+    "fair_away": 3.72
+   }
+  },
+  {
+   "league": "F1",
+   "home": "Auxerre",
+   "away": "Toulouse",
+   "kickoff": "2026-12-11",
+   "p": {
+    "home": 0.3189,
+    "draw": 0.318,
+    "away": 0.3631
+   },
+   "xg": {
+    "home": 1.37,
+    "away": 1.27
+   },
+   "fair": {
+    "home": 3.14,
+    "draw": 3.14,
+    "away": 2.75
+   },
+   "ou25": {
+    "over": 0.4723,
+    "under": 0.5277,
+    "fair_over": 2.12,
+    "fair_under": 1.89
+   },
+   "btts": 0.5497,
+   "scores": [
+    [
+     "1-1",
+     0.1512
+    ],
+    [
+     "0-1",
+     0.0909
+    ],
+    [
+     "0-0",
+     0.0873
+    ]
+   ],
+   "elo": [
+    1450,
+    1520
+   ],
+   "form": [
+    0.4,
+    1.4
+   ],
+   "best_odds": {
+    "home": 4.4,
+    "away": 1.93,
+    "draw": 3.9
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.4779,
+    "away": 0.5221,
+    "fair_home": 2.09,
+    "fair_away": 1.92
+   }
+  },
+  {
+   "league": "I1",
+   "home": "Udinese",
+   "away": "Frosinone",
+   "kickoff": "2026-12-11",
+   "p": {
+    "home": 0.3483,
+    "draw": 0.3141,
+    "away": 0.3376
+   },
+   "xg": {
+    "home": 1.3,
+    "away": 1.29
+   },
+   "fair": {
+    "home": 2.87,
+    "draw": 3.18,
+    "away": 2.96
+   },
+   "ou25": {
+    "over": 0.5184,
+    "under": 0.4816,
+    "fair_over": 1.93,
+    "fair_under": 2.08
+   },
+   "btts": 0.5895,
+   "scores": [
+    [
+     "1-1",
+     0.1468
+    ],
+    [
+     "1-0",
+     0.0808
+    ],
+    [
+     "2-1",
+     0.0803
+    ]
+   ],
+   "elo": [
+    1429,
+    1505
+   ],
+   "form": [
+    0.8,
+    1.4
+   ],
+   "best_odds": {
+    "away": 2.24,
+    "home": 3.3,
+    "draw": 3.96
+   },
+   "n_books": 24,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5054,
+    "away": 0.4946,
+    "fair_home": 1.98,
+    "fair_away": 2.02
+   }
+  },
+  {
+   "league": "SP1",
+   "home": "Elche",
+   "away": "Sevilla",
+   "kickoff": "2026-12-11",
+   "p": {
+    "home": 0.3745,
+    "draw": 0.3437,
+    "away": 0.2818
+   },
+   "xg": {
+    "home": 1.6,
+    "away": 1.23
+   },
+   "fair": {
+    "home": 2.67,
+    "draw": 2.91,
+    "away": 3.55
+   },
+   "ou25": {
+    "over": 0.4396,
+    "under": 0.5604,
+    "fair_over": 2.27,
+    "fair_under": 1.78
+   },
+   "btts": 0.5317,
+   "scores": [
+    [
+     "1-1",
+     0.1623
+    ],
+    [
+     "0-0",
+     0.1056
+    ],
+    [
+     "1-0",
+     0.0982
+    ]
+   ],
+   "elo": [
+    1435,
+    1502
+   ],
+   "form": [
+    0.2,
+    1.6
+   ],
+   "best_odds": {
+    "home": 3.8,
+    "away": 2.24,
+    "draw": 3.6
+   },
+   "n_books": 21,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5464,
+    "away": 0.4536,
+    "fair_home": 1.83,
+    "fair_away": 2.2
+   }
+  },
+  {
+   "league": "E1",
+   "home": "Bolton",
+   "away": "Wrexham",
+   "kickoff": "2026-12-11",
+   "p": {
+    "home": 0.3799,
+    "draw": 0.2875,
+    "away": 0.3326
+   },
+   "xg": {
+    "home": 1.53,
+    "away": 1.31
+   },
+   "fair": {
+    "home": 2.63,
+    "draw": 3.48,
+    "away": 3.01
+   },
+   "ou25": {
+    "over": 0.5182,
+    "under": 0.4818,
+    "fair_over": 1.93,
+    "fair_under": 2.08
+   },
+   "btts": 0.575,
+   "scores": [
+    [
+     "1-1",
+     0.1356
+    ],
+    [
+     "1-0",
+     0.0865
+    ],
+    [
+     "2-1",
+     0.0845
+    ]
+   ],
+   "elo": [
+    1382,
+    1506
+   ],
+   "form": [
+    1.4,
+    1.8
+   ],
+   "best_odds": {
+    "home": 3.05,
+    "away": 2.38,
+    "draw": 3.61
+   },
+   "n_books": 17,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5237,
+    "away": 0.4763,
+    "fair_home": 1.91,
+    "fair_away": 2.1
+   }
+  },
+  {
+   "league": "P1",
+   "home": "Academico Viseu",
+   "away": "Arouca",
+   "kickoff": "2026-12-11",
+   "p": {
+    "home": 0.4149,
+    "draw": 0.2811,
+    "away": 0.304
+   },
+   "xg": {
+    "home": 1.53,
+    "away": 1.19
+   },
+   "fair": {
+    "home": 2.41,
+    "draw": 3.56,
+    "away": 3.29
+   },
+   "ou25": {
+    "over": 0.4773,
+    "under": 0.5227,
+    "fair_over": 2.1,
+    "fair_under": 1.91
+   },
+   "btts": 0.5328,
+   "scores": [
+    [
+     "1-1",
+     0.1336
+    ],
+    [
+     "1-0",
+     0.1044
+    ],
+    [
+     "2-1",
+     0.0882
+    ]
+   ],
+   "elo": [
+    1510,
+    1516
+   ],
+   "form": [
+    1.2,
+    1.4
+   ],
+   "best_odds": {
+    "home": 2.83,
+    "away": 2.64,
+    "draw": 3.36
+   },
+   "n_books": 19,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5554,
+    "away": 0.4446,
+    "fair_home": 1.8,
+    "fair_away": 2.25
    }
   }
  ],
  "bets": [
   {
    "league": "E1",
-   "home": "Derby",
-   "away": "Bristol City",
-   "kickoff": "2026-12-09",
-   "market": "1X2",
-   "selection": "home",
-   "line": null,
-   "label": "1 (domicile)",
-   "price": 2.8,
-   "p_model": 0.4045,
-   "p_fair": 0.3836,
-   "p_sharp": 0.3747,
-   "edge": 0.0741,
-   "book": "LeoVegas (SE)",
-   "n_books": 22,
-   "multi_book": true,
-   "stake_scale": 1.0,
-   "stake": 8.94,
-   "kelly_full": 0.0412,
-   "bet_id": "03aae0ae46398a",
-   "created_at": "2026-12-07T17:16:15+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "I1",
-   "home": "Venezia",
-   "away": "Sassuolo",
-   "kickoff": "2026-12-07",
-   "market": "OU25",
-   "selection": "under",
-   "line": 2.5,
-   "label": "Moins de 2,5 buts",
-   "price": 2.06,
-   "p_model": 0.5871,
-   "p_fair": 0.5144,
-   "p_sharp": 0.4832,
-   "edge": 0.0596,
-   "book": "market",
-   "n_books": 25,
-   "multi_book": true,
-   "stake_scale": 1.0,
-   "stake": 12.23,
-   "kelly_full": 0.0563,
-   "bet_id": "fccf86df41a06f",
-   "created_at": "2026-12-07T17:16:15+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "E1",
-   "home": "Blackburn",
-   "away": "Norwich",
+   "home": "Birmingham",
+   "away": "Watford",
    "kickoff": "2026-12-08",
    "market": "1X2",
    "selection": "draw",
    "line": null,
    "label": "X (nul)",
-   "price": 3.8,
-   "p_model": 0.3377,
-   "p_fair": 0.2777,
-   "p_sharp": 0.2519,
-   "edge": 0.0552,
+   "price": 4.8,
+   "p_model": 0.2942,
+   "p_fair": 0.2282,
+   "p_sharp": 0.1999,
+   "edge": 0.0952,
    "book": "Betfair",
-   "n_books": 22,
+   "n_books": 21,
    "multi_book": true,
    "stake_scale": 1.0,
-   "stake": 4.29,
-   "kelly_full": 0.0197,
-   "bet_id": "4754d2a4077419",
-   "created_at": "2026-12-07T17:16:15+00:00",
+   "stake": 5.65,
+   "kelly_full": 0.0251,
+   "bet_id": "d97130fdbb92e8",
+   "created_at": "2026-12-08T05:44:56+00:00",
    "status": "open",
    "pnl": 0.0
   },
   {
    "league": "E1",
-   "home": "Preston",
-   "away": "Portsmouth",
-   "kickoff": "2026-12-09",
-   "market": "1X2",
-   "selection": "draw",
-   "line": null,
-   "label": "X (nul)",
-   "price": 3.4,
-   "p_model": 0.3409,
-   "p_fair": 0.3101,
-   "p_sharp": 0.2969,
-   "edge": 0.0543,
-   "book": "LeoVegas (SE)",
-   "n_books": 22,
-   "multi_book": true,
-   "stake_scale": 1.0,
-   "stake": 4.92,
-   "kelly_full": 0.0226,
-   "bet_id": "0cfa1f6f36bcc9",
-   "created_at": "2026-12-07T17:16:15+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "E1",
-   "home": "West Ham",
-   "away": "Middlesbrough",
-   "kickoff": "2026-12-08",
-   "market": "1X2",
-   "selection": "home",
-   "line": null,
-   "label": "1 (domicile)",
-   "price": 2.46,
-   "p_model": 0.4576,
-   "p_fair": 0.4251,
-   "p_sharp": 0.4112,
-   "edge": 0.0457,
-   "book": "Matchbook",
-   "n_books": 22,
-   "multi_book": true,
-   "stake_scale": 1.0,
-   "stake": 6.81,
-   "kelly_full": 0.0313,
-   "bet_id": "e134a22a7edb69",
-   "created_at": "2026-12-07T17:16:15+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "E1",
-   "home": "Wrexham",
-   "away": "Charlton",
+   "home": "Swansea",
+   "away": "Bolton",
    "kickoff": "2026-12-08",
    "market": "1X2",
    "selection": "away",
    "line": null,
    "label": "2 (extérieur)",
-   "price": 5.2,
-   "p_model": 0.2103,
-   "p_fair": 0.2008,
-   "p_sharp": 0.1966,
-   "edge": 0.0439,
+   "price": 5.4,
+   "p_model": 0.2219,
+   "p_fair": 0.2028,
+   "p_sharp": 0.1946,
+   "edge": 0.0951,
    "book": "Betfair",
    "n_books": 22,
    "multi_book": true,
    "stake_scale": 1.0,
-   "stake": 2.28,
-   "kelly_full": 0.0105,
-   "bet_id": "c4662da4a27616",
-   "created_at": "2026-12-07T17:16:15+00:00",
+   "stake": 4.86,
+   "kelly_full": 0.0216,
+   "bet_id": "4d03aaaf093da9",
+   "created_at": "2026-12-08T05:44:56+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "E1",
+   "home": "Southampton",
+   "away": "Burnley",
+   "kickoff": "2026-12-09",
+   "market": "1X2",
+   "selection": "draw",
+   "line": null,
+   "label": "X (nul)",
+   "price": 4.6,
+   "p_model": 0.2651,
+   "p_fair": 0.2288,
+   "p_sharp": 0.2132,
+   "edge": 0.0523,
+   "book": "Betfair",
+   "n_books": 22,
+   "multi_book": true,
+   "stake_scale": 1.0,
+   "stake": 3.28,
+   "kelly_full": 0.0146,
+   "bet_id": "7c3d09930f0fae",
+   "created_at": "2026-12-08T05:44:56+00:00",
    "status": "open",
    "pnl": 0.0
   },
@@ -1543,47 +1579,22 @@
    "away": "Cardiff",
    "kickoff": "2026-12-08",
    "market": "1X2",
-   "selection": "draw",
+   "selection": "home",
    "line": null,
-   "label": "X (nul)",
-   "price": 4.8,
-   "p_model": 0.2295,
-   "p_fair": 0.2162,
-   "p_sharp": 0.2105,
-   "edge": 0.0378,
-   "book": "Matchbook",
+   "label": "1 (domicile)",
+   "price": 1.68,
+   "p_model": 0.6837,
+   "p_fair": 0.6226,
+   "p_sharp": 0.5965,
+   "edge": 0.046,
+   "book": "LeoVegas (SE)",
    "n_books": 22,
    "multi_book": true,
    "stake_scale": 1.0,
-   "stake": 2.16,
-   "kelly_full": 0.0099,
-   "bet_id": "e116a90f4ae622",
-   "created_at": "2026-12-07T17:16:15+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "P1",
-   "home": "Alverca",
-   "away": "Moreirense",
-   "kickoff": "2026-12-07",
-   "market": "1X2",
-   "selection": "away",
-   "line": null,
-   "label": "2 (extérieur)",
-   "price": 4.8,
-   "p_model": 0.2377,
-   "p_fair": 0.2158,
-   "p_sharp": 0.2064,
-   "edge": 0.0358,
-   "book": "Betfair",
-   "n_books": 20,
-   "multi_book": true,
-   "stake_scale": 1.0,
-   "stake": 2.05,
-   "kelly_full": 0.0094,
-   "bet_id": "76958bf8d421ee",
-   "created_at": "2026-12-07T17:16:15+00:00",
+   "stake": 15.21,
+   "kelly_full": 0.0676,
+   "bet_id": "c5058b25e4abcc",
+   "created_at": "2026-12-08T05:44:56+00:00",
    "status": "open",
    "pnl": 0.0
   }
