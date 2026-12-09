@@ -4,7 +4,7 @@
   "hit_rate": 0.5242,
   "logloss": 1.01858,
   "brier": 0.6082,
-  "n_total": 356,
+  "n_total": 406,
   "by_league": [
    {
     "league": "E1",
@@ -73,7 +73,7 @@
   "hit_rate": 0.5077,
   "logloss": 1.03406,
   "brier": 0.61861,
-  "n_total": 356,
+  "n_total": 406,
   "by_league": [
    {
     "league": "E1",

@@ -1,13 +1,13 @@
-## 🏛️ ATHENA — exécution du 08/12/2026 22:30 UTC
+## 🏛️ ATHENA — exécution du 09/12/2026 19:09 UTC
 
-**Bankroll papier : 1022.75 u** (+22.75 u · ROI +3.64 %) · 130 paris réglés · 19 en cours · modèle `athena-1.0-20261208`
+**Bankroll papier : 1022.75 u** (+22.75 u · ROI +3.64 %) · 130 paris réglés · 27 en cours · modèle `athena-1.0-20261209`
 
 | Indicateur | Valeur |
 |---|---|
-| Matchs analysés | 13 |
-| Value bets placés | 6 |
+| Matchs analysés | 62 |
+| Value bets placés | 8 |
 | Paris réglés ce run | 0 |
-| Exposition ouverte | 112.56 u |
+| Exposition ouverte | 167.65 u |
 | CLV moyen (cumulé) | +0.99 % |
 | Telegram | non configuré / désactivé |
 
@@ -15,12 +15,14 @@
 
 | Match | Coup d'envoi | Marché | Cote | Edge | Mise | Source |
 |---|---|---|---|---|---|---|
-| Bolton – Wrexham | 2026-12-11 | 1 (domicile) | **2.95** | +8.6 % | 9.98 u | multi-books |
-| Elche – Sevilla | 2026-12-11 | X (nul) | **3.65** | +7.4 % | 6.30 u | multi-books |
-| Udinese – Frosinone | 2026-12-11 | X (nul) | **4.00** | +6.4 % | 4.77 u | multi-books |
-| Auxerre – Toulouse | 2026-12-11 | X (nul) | **3.90** | +6.3 % | 4.87 u | multi-books |
-| Hamburg – Schalke 04 | 2026-12-11 | X (nul) | **3.72** | +3.1 % | 2.61 u | multi-books |
-| Southampton – Burnley | 2026-12-09 | 1 (domicile) | **1.68** | +3.1 % | 10.15 u | multi-books |
+| Dundee United – St Mirren | 2026-12-12 | X (nul) | **4.50** | +9.0 % | 5.78 u | multi-books |
+| FC Koln – RB Leipzig | 2026-12-12 | 1 (domicile) | **4.20** | +8.4 % | 5.94 u | multi-books |
+| Lecce – Sassuolo | 2026-12-12 | X (nul) | **3.65** | +8.4 % | 7.14 u | multi-books |
+| Malaga – Barcelona | 2026-12-12 | Moins de 3 buts | **3.64** | +8.4 % | 7.16 u | multi-books |
+| Udinese – Frosinone | 2026-12-11 | 1 (domicile) | **3.40** | +8.1 % | 7.61 u | multi-books |
+| QPR – Watford | 2026-12-12 | X (nul) | **4.42** | +7.9 % | 5.22 u | multi-books |
+| Estoril – Santa Clara | 2026-12-12 | 2 (extérieur) | **2.54** | +7.7 % | 11.24 u | multi-books |
+| Cardiff – Southampton | 2026-12-12 | X (nul) | **4.10** | +6.9 % | 5.00 u | multi-books |
 
 ### 📈 Historique des pronostics
 
@@ -32,4 +34,4 @@
   - I1 : 27 matchs, 63.0 % de bons pronostics
   - SC0 : 26 matchs, 53.8 % de bons pronostics
 
-_durée 112 s · aucune mise réelle · 18+_
+_durée 133 s · aucune mise réelle · 18+_
