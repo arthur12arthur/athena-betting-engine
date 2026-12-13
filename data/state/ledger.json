@@ -1,7 +1,7 @@
 {
  "created_at": "2026-10-31T22:34:55+00:00",
  "initial_bankroll": 1000.0,
- "bankroll": 1033.49,
+ "bankroll": 1027.18,
  "bets": [
   {
    "league": "D1",
@@ -4821,7 +4821,7 @@
    "created_at": "2026-12-11T22:08:41+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.79
+   "closing_price": 4.06
   },
   {
    "league": "N1",
@@ -5025,8 +5025,11 @@
    "kelly_full": 0.0277,
    "bet_id": "e9a29fed90512e",
    "created_at": "2026-12-12T20:54:11+00:00",
-   "status": "open",
-   "pnl": 0.0
+   "status": "lost",
+   "pnl": -6.31,
+   "settled_at": "2026-12-13T20:05:04+00:00",
+   "bankroll_after": 1027.18,
+   "result": "1-0"
   },
   {
    "league": "P1",
@@ -5150,6 +5153,56 @@
    "kelly_full": 0.0778,
    "bet_id": "8ef7d9e9772ab5",
    "created_at": "2026-12-12T20:54:11+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "T1",
+   "home": "Gaziantep",
+   "away": "Besiktas",
+   "kickoff": "2026-12-14",
+   "market": "1X2",
+   "selection": "home",
+   "line": null,
+   "label": "1 (domicile)",
+   "price": 6.0,
+   "p_model": 0.1938,
+   "p_fair": 0.1788,
+   "p_sharp": 0.1724,
+   "edge": 0.0728,
+   "book": "Betfair",
+   "n_books": 22,
+   "multi_book": true,
+   "stake_scale": 1.0,
+   "stake": 3.29,
+   "kelly_full": 0.0146,
+   "bet_id": "c7c041c838789d",
+   "created_at": "2026-12-13T20:05:44+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "G1",
+   "home": "Atromitos",
+   "away": "AEK",
+   "kickoff": "2026-12-16",
+   "market": "1X2",
+   "selection": "away",
+   "line": null,
+   "label": "2 (extérieur)",
+   "price": 1.53,
+   "p_model": 0.7624,
+   "p_fair": 0.677,
+   "p_sharp": 0.6404,
+   "edge": 0.0358,
+   "book": "1xBet",
+   "n_books": 18,
+   "multi_book": true,
+   "stake_scale": 1.0,
+   "stake": 1.76,
+   "kelly_full": 0.0676,
+   "bet_id": "fcc0ecf3fe8229",
+   "created_at": "2026-12-13T20:05:44+00:00",
    "status": "open",
    "pnl": 0.0
   }
@@ -5766,6 +5819,10 @@
   {
    "ts": "2026-12-12T20:53:41+00:00",
    "bankroll": 1033.49
+  },
+  {
+   "ts": "2026-12-13T20:05:04+00:00",
+   "bankroll": 1027.18
   }
  ],
  "runs": [
@@ -6205,6 +6262,14 @@
    "settled": 6,
    "telegram": false,
    "duration_s": 76.4
+  },
+  {
+   "ts": "2026-12-13T20:05:46+00:00",
+   "fixtures": 9,
+   "bets": 2,
+   "settled": 1,
+   "telegram": false,
+   "duration_s": 99.9
   }
  ]
 }
