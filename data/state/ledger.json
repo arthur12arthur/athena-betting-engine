@@ -1,7 +1,7 @@
 {
  "created_at": "2026-10-31T22:34:55+00:00",
  "initial_bankroll": 1000.0,
- "bankroll": 1027.18,
+ "bankroll": 1018.68,
  "bets": [
   {
    "league": "D1",
@@ -4819,9 +4819,13 @@
    "kelly_full": 0.0356,
    "bet_id": "92e34954f88db0",
    "created_at": "2026-12-11T22:08:41+00:00",
-   "status": "open",
-   "pnl": 0.0,
-   "closing_price": 4.06
+   "status": "lost",
+   "pnl": -8.5,
+   "closing_price": 4.06,
+   "settled_at": "2026-12-14T22:57:18+00:00",
+   "bankroll_after": 1018.68,
+   "result": "2-2",
+   "clv": -0.12808
   },
   {
    "league": "N1",
@@ -5204,7 +5208,8 @@
    "bet_id": "fcc0ecf3fe8229",
    "created_at": "2026-12-13T20:05:44+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 1.532
   }
  ],
  "equity": [
@@ -5823,6 +5828,10 @@
   {
    "ts": "2026-12-13T20:05:04+00:00",
    "bankroll": 1027.18
+  },
+  {
+   "ts": "2026-12-14T22:57:18+00:00",
+   "bankroll": 1018.68
   }
  ],
  "runs": [
@@ -6270,6 +6279,14 @@
    "settled": 1,
    "telegram": false,
    "duration_s": 99.9
+  },
+  {
+   "ts": "2026-12-14T22:57:54+00:00",
+   "fixtures": 1,
+   "bets": 0,
+   "settled": 1,
+   "telegram": false,
+   "duration_s": 50.3
   }
  ]
 }

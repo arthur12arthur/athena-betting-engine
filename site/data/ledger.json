@@ -1,21 +1,21 @@
 {
  "stats": {
-  "bankroll": 1027.18,
+  "bankroll": 1018.68,
   "initial_bankroll": 1000.0,
-  "pnl_total": 27.18,
+  "pnl_total": 18.68,
   "n_bets": 182,
-  "n_open": 29,
-  "n_settled": 153,
+  "n_open": 28,
+  "n_settled": 154,
   "n_won": 43,
-  "win_rate": 0.281,
-  "staked": 782.32,
-  "roi": 0.0348,
-  "pnl_realized": 27.19,
+  "win_rate": 0.2792,
+  "staked": 790.82,
+  "roi": 0.0236,
+  "pnl_realized": 18.69,
   "avg_odds": 3.654,
-  "avg_edge": 0.0646,
-  "clv_avg": 0.0149,
+  "avg_edge": 0.0648,
+  "clv_avg": 0.0135,
   "max_drawdown": 0.0803,
-  "exposure": 205.44
+  "exposure": 196.94
  },
  "bets": [
   {
@@ -4834,9 +4834,13 @@
    "kelly_full": 0.0356,
    "bet_id": "92e34954f88db0",
    "created_at": "2026-12-11T22:08:41+00:00",
-   "status": "open",
-   "pnl": 0.0,
-   "closing_price": 4.06
+   "status": "lost",
+   "pnl": -8.5,
+   "closing_price": 4.06,
+   "settled_at": "2026-12-14T22:57:18+00:00",
+   "bankroll_after": 1018.68,
+   "result": "2-2",
+   "clv": -0.12808
   },
   {
    "league": "N1",
@@ -5219,7 +5223,8 @@
    "bet_id": "fcc0ecf3fe8229",
    "created_at": "2026-12-13T20:05:44+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 1.532
   }
  ],
  "equity": [
@@ -5838,6 +5843,10 @@
   {
    "ts": "2026-12-13T20:05:04+00:00",
    "bankroll": 1027.18
+  },
+  {
+   "ts": "2026-12-14T22:57:18+00:00",
+   "bankroll": 1018.68
   }
  ]
 }
