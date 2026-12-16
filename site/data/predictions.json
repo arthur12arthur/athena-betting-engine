@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-14T22:57:54+00:00",
+ "generated_at": "2026-12-16T01:23:43+00:00",
  "model": {
-  "version": "athena-1.0-20261214",
-  "trained_at": "2026-12-14T22:57:34.481399",
+  "version": "athena-1.0-20261216",
+  "trained_at": "2026-12-16T01:23:25.760146",
   "w_dc": 0.25,
-  "temperature": 0.874,
+  "temperature": 0.885,
   "calibration": {
-   "val_logloss_blend": 0.96927,
-   "val_logloss_calibrated": 0.9675
+   "val_logloss_blend": 0.97005,
+   "val_logloss_calibrated": 0.96856
   },
   "gbm_val": {
-   "val_logloss": 0.972190968682833,
-   "val_acc": 0.545774647887324
+   "val_logloss": 0.9722934467665406,
+   "val_acc": 0.5427302996670367
   },
-  "n_matches_train": 41902,
+  "n_matches_train": 42008,
   "n_leagues": 12,
   "markets": [
    "1X2",
@@ -41,76 +41,3559 @@
    "away": "AEK",
    "kickoff": "2026-12-16",
    "p": {
-    "home": 0.0865,
-    "draw": 0.1512,
-    "away": 0.7624
+    "home": 0.0848,
+    "draw": 0.2349,
+    "away": 0.6803
    },
    "xg": {
-    "home": 0.93,
-    "away": 1.56
+    "home": 0.94,
+    "away": 1.55
    },
    "fair": {
-    "home": 11.56,
-    "draw": 6.62,
-    "away": 1.31
+    "home": 11.8,
+    "draw": 4.26,
+    "away": 1.47
    },
    "ou25": {
-    "over": 0.5717,
-    "under": 0.4283,
-    "fair_over": 1.75,
-    "fair_under": 2.33
+    "over": 0.5059,
+    "under": 0.4941,
+    "fair_over": 1.98,
+    "fair_under": 2.02
    },
-   "btts": 0.4634,
+   "btts": 0.4471,
    "scores": [
     [
      "0-2",
-     0.1365
+     0.1316
     ],
     [
      "0-1",
-     0.1339
+     0.1307
     ],
     [
-     "1-2",
-     0.1111
+     "1-1",
+     0.1109
     ]
    ],
    "elo": [
-    1456,
-    1691
+    1451,
+    1694
    ],
    "form": [
-    1.0,
+    0.4,
     2.4
    ],
    "sharp_odds": {
-    "home": 5.84,
-    "away": 1.53,
-    "draw": 4.25
+    "home": 6.7,
+    "away": 1.47,
+    "draw": 4.56
    },
    "sharp_totals": {
-    "over": 1.79,
-    "under": 2.03
+    "over": 1.71,
+    "under": 2.19
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 4.58,
-    "away": 1.2
+    "home": 5.31,
+    "away": 1.17
    },
    "best_odds": {
-    "away": 1.55,
-    "home": 6.6,
-    "draw": 4.3
+    "away": 1.5,
+    "home": 7.2,
+    "draw": 4.6
    },
    "n_books": 19,
    "ah": {
     "line": 0.0,
-    "home": 0.1621,
-    "away": 0.8379,
-    "fair_home": 6.17,
-    "fair_away": 1.19
+    "home": 0.2022,
+    "away": 0.7978,
+    "fair_home": 4.95,
+    "fair_away": 1.25
+   }
+  },
+  {
+   "league": "T1",
+   "home": "Amedspor",
+   "away": "Goztep",
+   "kickoff": "2026-12-18",
+   "p": {
+    "home": 0.4195,
+    "draw": 0.2945,
+    "away": 0.286
+   },
+   "xg": {
+    "home": 1.78,
+    "away": 1.29
+   },
+   "fair": {
+    "home": 2.38,
+    "draw": 3.4,
+    "away": 3.5
+   },
+   "ou25": {
+    "over": 0.5765,
+    "under": 0.4235,
+    "fair_over": 1.73,
+    "fair_under": 2.36
+   },
+   "btts": 0.6258,
+   "scores": [
+    [
+     "1-1",
+     0.1344
+    ],
+    [
+     "2-1",
+     0.0836
+    ],
+    [
+     "2-2",
+     0.0788
+    ]
+   ],
+   "elo": [
+    1564,
+    1562
+   ],
+   "form": [
+    1.4,
+    1.4
+   ],
+   "sharp_odds": {
+    "home": 2.25,
+    "away": 3.1,
+    "draw": 3.56
+   },
+   "sharp_totals": {
+    "over": 1.82,
+    "under": 2.03
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 1.65,
+    "away": 2.28
+   },
+   "ah": {
+    "line": 0.0,
+    "home": 0.5667,
+    "away": 0.4333,
+    "fair_home": 1.76,
+    "fair_away": 2.31
+   }
+  },
+  {
+   "league": "T1",
+   "home": "Kasimpasa",
+   "away": "Fenerbahce",
+   "kickoff": "2026-12-18",
+   "p": {
+    "home": 0.1629,
+    "draw": 0.2197,
+    "away": 0.6174
+   },
+   "xg": {
+    "home": 1.26,
+    "away": 1.96
+   },
+   "fair": {
+    "home": 6.14,
+    "draw": 4.55,
+    "away": 1.62
+   },
+   "ou25": {
+    "over": 0.6434,
+    "under": 0.3566,
+    "fair_over": 1.55,
+    "fair_under": 2.8
+   },
+   "btts": 0.6097,
+   "scores": [
+    [
+     "1-1",
+     0.0984
+    ],
+    [
+     "1-2",
+     0.0984
+    ],
+    [
+     "0-2",
+     0.0859
+    ]
+   ],
+   "elo": [
+    1541,
+    1694
+   ],
+   "form": [
+    2.0,
+    2.2
+   ],
+   "sharp_odds": {
+    "home": 6.29,
+    "away": 1.46,
+    "draw": 4.76
+   },
+   "sharp_totals": {
+    "over": 1.53,
+    "under": 2.52
+   },
+   "sharp_handicap": {
+    "line": 0.25,
+    "home": 3.48,
+    "away": 1.31
+   },
+   "best_odds": {
+    "away": 1.5,
+    "home": 7.0,
+    "draw": 4.84
+   },
+   "n_books": 21,
+   "ah": {
+    "line": 0.25,
+    "home": 0.3276,
+    "away": 0.6724,
+    "fair_home": 3.05,
+    "fair_away": 1.49
+   },
+   "briefing": "Fenerbahçe se déplace à Kasımpaşa avec l'ambition de conforter sa position de leader en Süper Lig face à un adversaire accrocheur à domicile. Tactiquement, les visiteurs devront imposer leur pressing haut pour contrer les transitions rapides de Kasımpaşa."
+  },
+  {
+   "league": "I1",
+   "home": "Frosinone",
+   "away": "Lazio",
+   "kickoff": "2026-12-18",
+   "p": {
+    "home": 0.2454,
+    "draw": 0.2029,
+    "away": 0.5516
+   },
+   "xg": {
+    "home": 1.2,
+    "away": 1.29
+   },
+   "fair": {
+    "home": 4.07,
+    "draw": 4.93,
+    "away": 1.81
+   },
+   "ou25": {
+    "over": 0.5483,
+    "under": 0.4517,
+    "fair_over": 1.82,
+    "fair_under": 2.21
+   },
+   "btts": 0.535,
+   "scores": [
+    [
+     "0-1",
+     0.1075
+    ],
+    [
+     "1-2",
+     0.1014
+    ],
+    [
+     "1-1",
+     0.0957
+    ]
+   ],
+   "elo": [
+    1514,
+    1641
+   ],
+   "form": [
+    1.4,
+    2.2
+   ],
+   "sharp_odds": {
+    "home": 2.94,
+    "away": 2.29,
+    "draw": 3.94
+   },
+   "sharp_totals": {
+    "over": 1.37,
+    "under": 3.16
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 2.22,
+    "away": 1.72
+   },
+   "best_odds": {
+    "home": 3.04,
+    "away": 2.33,
+    "draw": 4.1
+   },
+   "n_books": 25,
+   "ah": {
+    "line": 0.0,
+    "home": 0.3469,
+    "away": 0.6531,
+    "fair_home": 2.88,
+    "fair_away": 1.53
+   },
+   "briefing": "Ce duel de Serie A oppose Frosinone à la Lazio dans une rencontre cruciale pour la dynamique de fin d'année au classement. Tactiquement, la clé résistera dans la capacité de la Lazio à imposer son bloc médian pour contrer les transitions rapides de Frosinone."
+  },
+  {
+   "league": "N1",
+   "home": "Telstar",
+   "away": "Willem II",
+   "kickoff": "2026-12-18",
+   "p": {
+    "home": 0.4659,
+    "draw": 0.4132,
+    "away": 0.1209
+   },
+   "xg": {
+    "home": 1.83,
+    "away": 1.16
+   },
+   "fair": {
+    "home": 2.15,
+    "draw": 2.42,
+    "away": 8.27
+   },
+   "ou25": {
+    "over": 0.4881,
+    "under": 0.5119,
+    "fair_over": 2.05,
+    "fair_under": 1.95
+   },
+   "btts": 0.5896,
+   "scores": [
+    [
+     "1-1",
+     0.1955
+    ],
+    [
+     "0-0",
+     0.1046
+    ],
+    [
+     "2-2",
+     0.0915
+    ]
+   ],
+   "elo": [
+    1432,
+    1335
+   ],
+   "form": [
+    0.4,
+    1.2
+   ],
+   "sharp_odds": {
+    "home": 1.71,
+    "away": 4.3,
+    "draw": 4.24
+   },
+   "sharp_totals": {
+    "over": 1.6,
+    "under": 2.36
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 1.33,
+    "away": 3.35
+   },
+   "best_odds": {
+    "home": 1.73,
+    "away": 4.75,
+    "draw": 4.24
+   },
+   "n_books": 21,
+   "ah": {
+    "line": 0.0,
+    "home": 0.6725,
+    "away": 0.3275,
+    "fair_home": 1.49,
+    "fair_away": 3.05
+   }
+  },
+  {
+   "league": "D1",
+   "home": "Bayern Munich",
+   "away": "Werder Bremen",
+   "kickoff": "2026-12-18",
+   "p": {
+    "home": 0.8116,
+    "draw": 0.1177,
+    "away": 0.0707
+   },
+   "xg": {
+    "home": 3.23,
+    "away": 0.99
+   },
+   "fair": {
+    "home": 1.23,
+    "draw": 8.5,
+    "away": 14.14
+   },
+   "ou25": {
+    "over": 0.7263,
+    "under": 0.2737,
+    "fair_over": 1.38,
+    "fair_under": 3.65
+   },
+   "btts": 0.5741,
+   "scores": [
+    [
+     "2-1",
+     0.103
+    ],
+    [
+     "2-0",
+     0.101
+    ],
+    [
+     "3-1",
+     0.0895
+    ]
+   ],
+   "elo": [
+    1719,
+    1477
+   ],
+   "form": [
+    1.6,
+    0.8
+   ],
+   "sharp_odds": {
+    "home": 1.33,
+    "away": 8.05,
+    "draw": 6.29
+   },
+   "sharp_handicap": {
+    "line": -0.5,
+    "home": 1.32,
+    "away": 3.6
+   },
+   "best_odds": {
+    "home": 1.36,
+    "away": 8.8,
+    "draw": 6.6
+   },
+   "n_books": 22,
+   "ah": {
+    "line": -0.5,
+    "home": 0.8116,
+    "away": 0.1884,
+    "fair_home": 1.23,
+    "fair_away": 5.31
+   }
+  },
+  {
+   "league": "B1",
+   "home": "Antwerp",
+   "away": "Oud-Heverlee Leuven",
+   "kickoff": "2026-12-18",
+   "p": {
+    "home": 0.4117,
+    "draw": 0.2666,
+    "away": 0.3217
+   },
+   "xg": {
+    "home": 1.5,
+    "away": 1.0
+   },
+   "fair": {
+    "home": 2.43,
+    "draw": 3.75,
+    "away": 3.11
+   },
+   "ou25": {
+    "over": 0.5086,
+    "under": 0.4914,
+    "fair_over": 1.97,
+    "fair_under": 2.04
+   },
+   "btts": 0.5519,
+   "scores": [
+    [
+     "1-1",
+     0.1258
+    ],
+    [
+     "1-0",
+     0.0961
+    ],
+    [
+     "2-1",
+     0.0871
+    ]
+   ],
+   "elo": [
+    1467,
+    1467
+   ],
+   "form": [
+    0.6,
+    2.0
+   ],
+   "sharp_odds": {
+    "home": 2.39,
+    "away": 2.76,
+    "draw": 3.76
+   },
+   "sharp_totals": {
+    "over": 1.66,
+    "under": 2.25
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 1.79,
+    "away": 2.08
+   },
+   "best_odds": {
+    "away": 2.88,
+    "home": 2.44,
+    "draw": 3.76
+   },
+   "n_books": 21,
+   "ah": {
+    "line": 0.0,
+    "home": 0.545,
+    "away": 0.455,
+    "fair_home": 1.83,
+    "fair_away": 2.2
+   }
+  },
+  {
+   "league": "E1",
+   "home": "West Brom",
+   "away": "Sheffield United",
+   "kickoff": "2026-12-18",
+   "p": {
+    "home": 0.5136,
+    "draw": 0.2665,
+    "away": 0.22
+   },
+   "xg": {
+    "home": 1.32,
+    "away": 1.14
+   },
+   "fair": {
+    "home": 1.95,
+    "draw": 3.75,
+    "away": 4.55
+   },
+   "ou25": {
+    "over": 0.5105,
+    "under": 0.4895,
+    "fair_over": 1.96,
+    "fair_under": 2.04
+   },
+   "btts": 0.5443,
+   "scores": [
+    [
+     "1-1",
+     0.1259
+    ],
+    [
+     "1-0",
+     0.1106
+    ],
+    [
+     "2-1",
+     0.1004
+    ]
+   ],
+   "elo": [
+    1534,
+    1501
+   ],
+   "form": [
+    2.0,
+    1.4
+   ],
+   "sharp_odds": {
+    "home": 1.91,
+    "away": 4.18,
+    "draw": 3.49
+   },
+   "sharp_totals": {
+    "over": 2.07,
+    "under": 1.78
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 1.39,
+    "away": 3.07
+   },
+   "best_odds": {
+    "away": 4.3,
+    "home": 2.0,
+    "draw": 3.75
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.6468,
+    "away": 0.3532,
+    "fair_home": 1.55,
+    "fair_away": 2.83
+   }
+  },
+  {
+   "league": "T1",
+   "home": "Konyaspor",
+   "away": "Eyupspor",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.6187,
+    "draw": 0.2576,
+    "away": 0.1237
+   },
+   "xg": {
+    "home": 1.5,
+    "away": 1.0
+   },
+   "fair": {
+    "home": 1.62,
+    "draw": 3.88,
+    "away": 8.08
+   },
+   "ou25": {
+    "over": 0.4543,
+    "under": 0.5457,
+    "fair_over": 2.2,
+    "fair_under": 1.83
+   },
+   "btts": 0.4612,
+   "scores": [
+    [
+     "1-0",
+     0.1509
+    ],
+    [
+     "2-0",
+     0.1232
+    ],
+    [
+     "1-1",
+     0.1211
+    ]
+   ],
+   "elo": [
+    1461,
+    1360
+   ],
+   "form": [
+    1.2,
+    0.2
+   ],
+   "best_odds": {
+    "away": 11.5,
+    "home": 1.35,
+    "draw": 5.5
+   },
+   "n_books": 21,
+   "ah": {
+    "line": 0.0,
+    "home": 0.7475,
+    "away": 0.2525,
+    "fair_home": 1.34,
+    "fair_away": 3.96
+   }
+  },
+  {
+   "league": "E1",
+   "home": "Watford",
+   "away": "Bolton",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.4452,
+    "draw": 0.2743,
+    "away": 0.2805
+   },
+   "xg": {
+    "home": 1.4,
+    "away": 1.3
+   },
+   "fair": {
+    "home": 2.25,
+    "draw": 3.65,
+    "away": 3.57
+   },
+   "ou25": {
+    "over": 0.47,
+    "under": 0.53,
+    "fair_over": 2.13,
+    "fair_under": 1.89
+   },
+   "btts": 0.5227,
+   "scores": [
+    [
+     "1-1",
+     0.1303
+    ],
+    [
+     "1-0",
+     0.1169
+    ],
+    [
+     "2-1",
+     0.0954
+    ]
+   ],
+   "elo": [
+    1357,
+    1408
+   ],
+   "form": [
+    0.4,
+    2.4
+   ],
+   "best_odds": {
+    "away": 2.98,
+    "home": 2.5,
+    "draw": 3.7
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5824,
+    "away": 0.4176,
+    "fair_home": 1.72,
+    "fair_away": 2.39
+   }
+  },
+  {
+   "league": "E1",
+   "home": "Swansea",
+   "away": "Preston",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.5816,
+    "draw": 0.2308,
+    "away": 0.1876
+   },
+   "xg": {
+    "home": 1.57,
+    "away": 1.01
+   },
+   "fair": {
+    "home": 1.72,
+    "draw": 4.33,
+    "away": 5.33
+   },
+   "ou25": {
+    "over": 0.5287,
+    "under": 0.4713,
+    "fair_over": 1.89,
+    "fair_under": 2.12
+   },
+   "btts": 0.5136,
+   "scores": [
+    [
+     "1-0",
+     0.11
+    ],
+    [
+     "1-1",
+     0.1096
+    ],
+    [
+     "2-0",
+     0.1032
+    ]
+   ],
+   "elo": [
+    1504,
+    1370
+   ],
+   "form": [
+    1.4,
+    1.0
+   ],
+   "best_odds": {
+    "away": 5.9,
+    "home": 1.6,
+    "draw": 4.5
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.697,
+    "away": 0.303,
+    "fair_home": 1.43,
+    "fair_away": 3.3
+   }
+  },
+  {
+   "league": "E1",
+   "home": "Millwall",
+   "away": "Charlton",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.4502,
+    "draw": 0.3048,
+    "away": 0.245
+   },
+   "xg": {
+    "home": 1.42,
+    "away": 0.95
+   },
+   "fair": {
+    "home": 2.22,
+    "draw": 3.28,
+    "away": 4.08
+   },
+   "ou25": {
+    "over": 0.486,
+    "under": 0.514,
+    "fair_over": 2.06,
+    "fair_under": 1.95
+   },
+   "btts": 0.5467,
+   "scores": [
+    [
+     "1-1",
+     0.1438
+    ],
+    [
+     "1-0",
+     0.1019
+    ],
+    [
+     "2-1",
+     0.0878
+    ]
+   ],
+   "elo": [
+    1464,
+    1394
+   ],
+   "form": [
+    1.0,
+    1.4
+   ],
+   "best_odds": {
+    "away": 4.6,
+    "home": 1.85,
+    "draw": 3.78
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.6026,
+    "away": 0.3974,
+    "fair_home": 1.66,
+    "fair_away": 2.52
+   }
+  },
+  {
+   "league": "E1",
+   "home": "Bristol City",
+   "away": "Cardiff",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.4728,
+    "draw": 0.2404,
+    "away": 0.2868
+   },
+   "xg": {
+    "home": 1.52,
+    "away": 1.12
+   },
+   "fair": {
+    "home": 2.11,
+    "draw": 4.16,
+    "away": 3.49
+   },
+   "ou25": {
+    "over": 0.483,
+    "under": 0.517,
+    "fair_over": 2.07,
+    "fair_under": 1.93
+   },
+   "btts": 0.5131,
+   "scores": [
+    [
+     "1-0",
+     0.1192
+    ],
+    [
+     "1-1",
+     0.1143
+    ],
+    [
+     "2-1",
+     0.0977
+    ]
+   ],
+   "elo": [
+    1375,
+    1416
+   ],
+   "form": [
+    0.2,
+    1.4
+   ],
+   "best_odds": {
+    "home": 2.7,
+    "away": 2.6,
+    "draw": 3.85
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.593,
+    "away": 0.407,
+    "fair_home": 1.69,
+    "fair_away": 2.46
+   }
+  },
+  {
+   "league": "E1",
+   "home": "Birmingham",
+   "away": "West Ham",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.3868,
+    "draw": 0.2551,
+    "away": 0.3581
+   },
+   "xg": {
+    "home": 1.42,
+    "away": 1.43
+   },
+   "fair": {
+    "home": 2.59,
+    "draw": 3.92,
+    "away": 2.79
+   },
+   "ou25": {
+    "over": 0.566,
+    "under": 0.434,
+    "fair_over": 1.77,
+    "fair_under": 2.3
+   },
+   "btts": 0.6,
+   "scores": [
+    [
+     "1-1",
+     0.118
+    ],
+    [
+     "2-1",
+     0.0836
+    ],
+    [
+     "1-2",
+     0.0816
+    ]
+   ],
+   "elo": [
+    1513,
+    1509
+   ],
+   "form": [
+    1.4,
+    1.4
+   ],
+   "best_odds": {
+    "home": 2.86,
+    "away": 2.48,
+    "draw": 3.65
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5144,
+    "away": 0.4856,
+    "fair_home": 1.94,
+    "fair_away": 2.06
+   }
+  },
+  {
+   "league": "E0",
+   "home": "Brentford",
+   "away": "Newcastle",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.4477,
+    "draw": 0.2802,
+    "away": 0.2721
+   },
+   "xg": {
+    "home": 1.71,
+    "away": 1.4
+   },
+   "fair": {
+    "home": 2.23,
+    "draw": 3.57,
+    "away": 3.68
+   },
+   "ou25": {
+    "over": 0.5315,
+    "under": 0.4685,
+    "fair_over": 1.88,
+    "fair_under": 2.13
+   },
+   "btts": 0.5764,
+   "scores": [
+    [
+     "1-1",
+     0.1316
+    ],
+    [
+     "1-0",
+     0.0893
+    ],
+    [
+     "2-1",
+     0.0889
+    ]
+   ],
+   "elo": [
+    1623,
+    1563
+   ],
+   "form": [
+    2.2,
+    2.0
+   ],
+   "best_odds": {
+    "home": 2.04,
+    "away": 3.87,
+    "draw": 4.05
+   },
+   "n_books": 25,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5878,
+    "away": 0.4122,
+    "fair_home": 1.7,
+    "fair_away": 2.43
+   }
+  },
+  {
+   "league": "SP1",
+   "home": "Sevilla",
+   "away": "Santander",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.4726,
+    "draw": 0.2427,
+    "away": 0.2847
+   },
+   "xg": {
+    "home": 1.89,
+    "away": 1.27
+   },
+   "fair": {
+    "home": 2.12,
+    "draw": 4.12,
+    "away": 3.51
+   },
+   "ou25": {
+    "over": 0.5533,
+    "under": 0.4467,
+    "fair_over": 1.81,
+    "fair_under": 2.24
+   },
+   "btts": 0.5696,
+   "scores": [
+    [
+     "1-1",
+     0.1137
+    ],
+    [
+     "2-1",
+     0.0875
+    ],
+    [
+     "1-0",
+     0.086
+    ]
+   ],
+   "elo": [
+    1502,
+    1485
+   ],
+   "form": [
+    1.8,
+    2.0
+   ],
+   "best_odds": {
+    "away": 6.1,
+    "home": 1.58,
+    "draw": 4.9
+   },
+   "n_books": 21,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5939,
+    "away": 0.4061,
+    "fair_home": 1.68,
+    "fair_away": 2.46
+   }
+  },
+  {
+   "league": "T1",
+   "home": "Buyuksehyr",
+   "away": "Erzurum BB",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.6777,
+    "draw": 0.1391,
+    "away": 0.1832
+   },
+   "xg": {
+    "home": 1.77,
+    "away": 1.11
+   },
+   "fair": {
+    "home": 1.48,
+    "draw": 7.19,
+    "away": 5.46
+   },
+   "ou25": {
+    "over": 0.6213,
+    "under": 0.3787,
+    "fair_over": 1.61,
+    "fair_under": 2.64
+   },
+   "btts": 0.535,
+   "scores": [
+    [
+     "2-1",
+     0.1071
+    ],
+    [
+     "2-0",
+     0.1071
+    ],
+    [
+     "1-0",
+     0.1023
+    ]
+   ],
+   "elo": [
+    1587,
+    1434
+   ],
+   "form": [
+    2.0,
+    1.2
+   ],
+   "best_odds": {
+    "home": 1.63,
+    "away": 5.5,
+    "draw": 4.38
+   },
+   "n_books": 21,
+   "ah": {
+    "line": 0.0,
+    "home": 0.7473,
+    "away": 0.2527,
+    "fair_home": 1.34,
+    "fair_away": 3.96
+   }
+  },
+  {
+   "league": "I1",
+   "home": "Sassuolo",
+   "away": "Parma",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.4386,
+    "draw": 0.2776,
+    "away": 0.2838
+   },
+   "xg": {
+    "home": 1.37,
+    "away": 1.06
+   },
+   "fair": {
+    "home": 2.28,
+    "draw": 3.6,
+    "away": 3.52
+   },
+   "ou25": {
+    "over": 0.47,
+    "under": 0.53,
+    "fair_over": 2.13,
+    "fair_under": 1.89
+   },
+   "btts": 0.5234,
+   "scores": [
+    [
+     "1-1",
+     0.1318
+    ],
+    [
+     "1-0",
+     0.1125
+    ],
+    [
+     "2-1",
+     0.0921
+    ]
+   ],
+   "elo": [
+    1419,
+    1420
+   ],
+   "form": [
+    0.8,
+    0.6
+   ],
+   "best_odds": {
+    "away": 4.53,
+    "home": 1.92,
+    "draw": 3.93
+   },
+   "n_books": 25,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5774,
+    "away": 0.4226,
+    "fair_home": 1.73,
+    "fair_away": 2.37
+   }
+  },
+  {
+   "league": "D1",
+   "home": "Mainz",
+   "away": "FC Koln",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.4384,
+    "draw": 0.2525,
+    "away": 0.3091
+   },
+   "xg": {
+    "home": 1.89,
+    "away": 1.21
+   },
+   "fair": {
+    "home": 2.28,
+    "draw": 3.96,
+    "away": 3.24
+   },
+   "ou25": {
+    "over": 0.6364,
+    "under": 0.3636,
+    "fair_over": 1.57,
+    "fair_under": 2.75
+   },
+   "btts": 0.6558,
+   "scores": [
+    [
+     "1-1",
+     0.1095
+    ],
+    [
+     "2-1",
+     0.0905
+    ],
+    [
+     "2-2",
+     0.0751
+    ]
+   ],
+   "elo": [
+    1485,
+    1462
+   ],
+   "form": [
+    1.2,
+    1.4
+   ],
+   "best_odds": {
+    "away": 3.9,
+    "home": 1.96,
+    "draw": 4.1
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5647,
+    "away": 0.4353,
+    "fair_home": 1.77,
+    "fair_away": 2.3
+   }
+  },
+  {
+   "league": "D1",
+   "home": "Elversberg",
+   "away": "Hamburg",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.5906,
+    "draw": 0.2057,
+    "away": 0.2037
+   },
+   "xg": {
+    "home": 1.89,
+    "away": 1.17
+   },
+   "fair": {
+    "home": 1.69,
+    "draw": 4.86,
+    "away": 4.91
+   },
+   "ou25": {
+    "over": 0.6218,
+    "under": 0.3782,
+    "fair_over": 1.61,
+    "fair_under": 2.64
+   },
+   "btts": 0.5987,
+   "scores": [
+    [
+     "2-1",
+     0.1042
+    ],
+    [
+     "1-1",
+     0.0935
+    ],
+    [
+     "1-0",
+     0.0875
+    ]
+   ],
+   "elo": [
+    1515,
+    1437
+   ],
+   "form": [
+    1.2,
+    1.4
+   ],
+   "best_odds": {
+    "home": 1.88,
+    "away": 4.2,
+    "draw": 4.2
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.6934,
+    "away": 0.3066,
+    "fair_home": 1.44,
+    "fair_away": 3.26
+   }
+  },
+  {
+   "league": "D1",
+   "home": "Augsburg",
+   "away": "Paderborn",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.5999,
+    "draw": 0.1913,
+    "away": 0.2088
+   },
+   "xg": {
+    "home": 1.57,
+    "away": 1.22
+   },
+   "fair": {
+    "home": 1.67,
+    "draw": 5.23,
+    "away": 4.79
+   },
+   "ou25": {
+    "over": 0.6196,
+    "under": 0.3804,
+    "fair_over": 1.61,
+    "fair_under": 2.63
+   },
+   "btts": 0.5774,
+   "scores": [
+    [
+     "2-1",
+     0.0985
+    ],
+    [
+     "2-0",
+     0.0888
+    ],
+    [
+     "1-1",
+     0.0879
+    ]
+   ],
+   "elo": [
+    1519,
+    1406
+   ],
+   "form": [
+    1.8,
+    0.8
+   ],
+   "best_odds": {
+    "home": 1.7,
+    "away": 4.9,
+    "draw": 4.8
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.6956,
+    "away": 0.3044,
+    "fair_home": 1.44,
+    "fair_away": 3.28
+   }
+  },
+  {
+   "league": "D1",
+   "home": "Leverkusen",
+   "away": "Ein Frankfurt",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.7432,
+    "draw": 0.1631,
+    "away": 0.0937
+   },
+   "xg": {
+    "home": 2.44,
+    "away": 1.32
+   },
+   "fair": {
+    "home": 1.35,
+    "draw": 6.13,
+    "away": 10.67
+   },
+   "ou25": {
+    "over": 0.6909,
+    "under": 0.3091,
+    "fair_over": 1.45,
+    "fair_under": 3.24
+   },
+   "btts": 0.5968,
+   "scores": [
+    [
+     "2-1",
+     0.1079
+    ],
+    [
+     "2-0",
+     0.0985
+    ],
+    [
+     "3-1",
+     0.0858
+    ]
+   ],
+   "elo": [
+    1628,
+    1523
+   ],
+   "form": [
+    3.0,
+    1.8
+   ],
+   "best_odds": {
+    "home": 1.51,
+    "away": 6.0,
+    "draw": 5.9
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.8247,
+    "away": 0.1753,
+    "fair_home": 1.21,
+    "fair_away": 5.71
+   }
+  },
+  {
+   "league": "SC0",
+   "home": "Hibernian",
+   "away": "St Johnstone",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.4575,
+    "draw": 0.2464,
+    "away": 0.2961
+   },
+   "xg": {
+    "home": 1.7,
+    "away": 0.95
+   },
+   "fair": {
+    "home": 2.19,
+    "draw": 4.06,
+    "away": 3.38
+   },
+   "ou25": {
+    "over": 0.5364,
+    "under": 0.4636,
+    "fair_over": 1.86,
+    "fair_under": 2.16
+   },
+   "btts": 0.5604,
+   "scores": [
+    [
+     "1-1",
+     0.1158
+    ],
+    [
+     "1-0",
+     0.0943
+    ],
+    [
+     "2-1",
+     0.0904
+    ]
+   ],
+   "elo": [
+    1481,
+    1420
+   ],
+   "form": [
+    1.2,
+    1.2
+   ],
+   "best_odds": {
+    "home": 1.78,
+    "away": 4.6,
+    "draw": 3.95
+   },
+   "n_books": 17,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5807,
+    "away": 0.4193,
+    "fair_home": 1.72,
+    "fair_away": 2.38
+   }
+  },
+  {
+   "league": "G1",
+   "home": "Volos NFC",
+   "away": "Levadeiakos",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.2639,
+    "draw": 0.3793,
+    "away": 0.3568
+   },
+   "xg": {
+    "home": 1.34,
+    "away": 1.48
+   },
+   "fair": {
+    "home": 3.79,
+    "draw": 2.64,
+    "away": 2.8
+   },
+   "ou25": {
+    "over": 0.4046,
+    "under": 0.5954,
+    "fair_over": 2.47,
+    "fair_under": 1.68
+   },
+   "btts": 0.5171,
+   "scores": [
+    [
+     "1-1",
+     0.1774
+    ],
+    [
+     "0-0",
+     0.1273
+    ],
+    [
+     "0-1",
+     0.0991
+    ]
+   ],
+   "elo": [
+    1350,
+    1456
+   ],
+   "form": [
+    0.2,
+    0.4
+   ],
+   "best_odds": {
+    "away": 2.63,
+    "home": 2.98,
+    "draw": 3.2
+   },
+   "n_books": 19,
+   "ah": {
+    "line": 0.0,
+    "home": 0.4536,
+    "away": 0.5464,
+    "fair_home": 2.2,
+    "fair_away": 1.83
+   }
+  },
+  {
+   "league": "E1",
+   "home": "Wrexham",
+   "away": "QPR",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.4179,
+    "draw": 0.2957,
+    "away": 0.2864
+   },
+   "xg": {
+    "home": 1.57,
+    "away": 1.21
+   },
+   "fair": {
+    "home": 2.39,
+    "draw": 3.38,
+    "away": 3.49
+   },
+   "ou25": {
+    "over": 0.4765,
+    "under": 0.5235,
+    "fair_over": 2.1,
+    "fair_under": 1.91
+   },
+   "btts": 0.5401,
+   "scores": [
+    [
+     "1-1",
+     0.1405
+    ],
+    [
+     "1-0",
+     0.1039
+    ],
+    [
+     "2-1",
+     0.089
+    ]
+   ],
+   "elo": [
+    1503,
+    1476
+   ],
+   "form": [
+    1.6,
+    1.0
+   ],
+   "best_odds": {
+    "away": 3.3,
+    "home": 2.5,
+    "draw": 3.35
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5658,
+    "away": 0.4342,
+    "fair_home": 1.77,
+    "fair_away": 2.3
+   }
+  },
+  {
+   "league": "E1",
+   "home": "Southampton",
+   "away": "Blackburn",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.5364,
+    "draw": 0.2507,
+    "away": 0.2129
+   },
+   "xg": {
+    "home": 1.74,
+    "away": 1.01
+   },
+   "fair": {
+    "home": 1.86,
+    "draw": 3.99,
+    "away": 4.7
+   },
+   "ou25": {
+    "over": 0.503,
+    "under": 0.497,
+    "fair_over": 1.99,
+    "fair_under": 2.01
+   },
+   "btts": 0.5163,
+   "scores": [
+    [
+     "1-1",
+     0.1192
+    ],
+    [
+     "1-0",
+     0.1121
+    ],
+    [
+     "2-0",
+     0.0973
+    ]
+   ],
+   "elo": [
+    1550,
+    1443
+   ],
+   "form": [
+    1.0,
+    1.4
+   ],
+   "best_odds": {
+    "away": 5.75,
+    "home": 1.66,
+    "draw": 4.6
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.6617,
+    "away": 0.3383,
+    "fair_home": 1.51,
+    "fair_away": 2.96
+   }
+  },
+  {
+   "league": "SC0",
+   "home": "Motherwell",
+   "away": "Dundee",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.4214,
+    "draw": 0.2862,
+    "away": 0.2924
+   },
+   "xg": {
+    "home": 1.76,
+    "away": 1.09
+   },
+   "fair": {
+    "home": 2.37,
+    "draw": 3.49,
+    "away": 3.42
+   },
+   "ou25": {
+    "over": 0.511,
+    "under": 0.489,
+    "fair_over": 1.96,
+    "fair_under": 2.04
+   },
+   "btts": 0.5613,
+   "scores": [
+    [
+     "1-1",
+     0.1355
+    ],
+    [
+     "1-0",
+     0.0887
+    ],
+    [
+     "2-1",
+     0.0833
+    ]
+   ],
+   "elo": [
+    1482,
+    1426
+   ],
+   "form": [
+    0.8,
+    0.6
+   ],
+   "best_odds": {
+    "away": 4.4,
+    "home": 1.81,
+    "draw": 3.85
+   },
+   "n_books": 17,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5645,
+    "away": 0.4355,
+    "fair_home": 1.77,
+    "fair_away": 2.3
+   }
+  },
+  {
+   "league": "SC0",
+   "home": "St Mirren",
+   "away": "Falkirk",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.3033,
+    "draw": 0.2195,
+    "away": 0.4772
+   },
+   "xg": {
+    "home": 1.33,
+    "away": 1.2
+   },
+   "fair": {
+    "home": 3.3,
+    "draw": 4.56,
+    "away": 2.1
+   },
+   "ou25": {
+    "over": 0.5165,
+    "under": 0.4835,
+    "fair_over": 1.94,
+    "fair_under": 2.07
+   },
+   "btts": 0.5309,
+   "scores": [
+    [
+     "0-1",
+     0.1106
+    ],
+    [
+     "1-1",
+     0.1041
+    ],
+    [
+     "1-2",
+     0.0993
+    ]
+   ],
+   "elo": [
+    1417,
+    1522
+   ],
+   "form": [
+    1.2,
+    1.0
+   ],
+   "best_odds": {
+    "away": 3.2,
+    "home": 2.33,
+    "draw": 3.65
+   },
+   "n_books": 17,
+   "ah": {
+    "line": 0.0,
+    "home": 0.4131,
+    "away": 0.5869,
+    "fair_home": 2.42,
+    "fair_away": 1.7
+   }
+  },
+  {
+   "league": "SC0",
+   "home": "Dundee United",
+   "away": "Kilmarnock",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.4129,
+    "draw": 0.3111,
+    "away": 0.2759
+   },
+   "xg": {
+    "home": 1.67,
+    "away": 1.19
+   },
+   "fair": {
+    "home": 2.42,
+    "draw": 3.21,
+    "away": 3.62
+   },
+   "ou25": {
+    "over": 0.5266,
+    "under": 0.4734,
+    "fair_over": 1.9,
+    "fair_under": 2.11
+   },
+   "btts": 0.591,
+   "scores": [
+    [
+     "1-1",
+     0.1459
+    ],
+    [
+     "2-1",
+     0.0835
+    ],
+    [
+     "1-0",
+     0.0822
+    ]
+   ],
+   "elo": [
+    1470,
+    1437
+   ],
+   "form": [
+    1.2,
+    1.8
+   ],
+   "best_odds": {
+    "home": 1.88,
+    "away": 3.9,
+    "draw": 4.3
+   },
+   "n_books": 17,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5685,
+    "away": 0.4315,
+    "fair_home": 1.76,
+    "fair_away": 2.32
+   }
+  },
+  {
+   "league": "E1",
+   "home": "Norwich",
+   "away": "Wolves",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.4728,
+    "draw": 0.2469,
+    "away": 0.2803
+   },
+   "xg": {
+    "home": 1.63,
+    "away": 1.31
+   },
+   "fair": {
+    "home": 2.12,
+    "draw": 4.05,
+    "away": 3.57
+   },
+   "ou25": {
+    "over": 0.495,
+    "under": 0.505,
+    "fair_over": 2.02,
+    "fair_under": 1.98
+   },
+   "btts": 0.529,
+   "scores": [
+    [
+     "1-0",
+     0.117
+    ],
+    [
+     "1-1",
+     0.1168
+    ],
+    [
+     "2-1",
+     0.0997
+    ]
+   ],
+   "elo": [
+    1513,
+    1526
+   ],
+   "form": [
+    1.0,
+    2.2
+   ],
+   "best_odds": {
+    "home": 3.22,
+    "away": 2.33,
+    "draw": 3.65
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5962,
+    "away": 0.4038,
+    "fair_home": 1.68,
+    "fair_away": 2.48
+   }
+  },
+  {
+   "league": "E1",
+   "home": "Burnley",
+   "away": "Stoke",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.4492,
+    "draw": 0.2385,
+    "away": 0.3123
+   },
+   "xg": {
+    "home": 1.59,
+    "away": 0.98
+   },
+   "fair": {
+    "home": 2.23,
+    "draw": 4.19,
+    "away": 3.2
+   },
+   "ou25": {
+    "over": 0.4574,
+    "under": 0.5426,
+    "fair_over": 2.19,
+    "fair_under": 1.84
+   },
+   "btts": 0.4882,
+   "scores": [
+    [
+     "1-0",
+     0.1254
+    ],
+    [
+     "1-1",
+     0.113
+    ],
+    [
+     "2-1",
+     0.0941
+    ]
+   ],
+   "elo": [
+    1393,
+    1490
+   ],
+   "form": [
+    1.0,
+    1.8
+   ],
+   "best_odds": {
+    "home": 2.62,
+    "away": 2.85,
+    "draw": 3.55
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5684,
+    "away": 0.4316,
+    "fair_home": 1.76,
+    "fair_away": 2.32
+   }
+  },
+  {
+   "league": "E1",
+   "home": "Derby",
+   "away": "Lincoln",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.4344,
+    "draw": 0.3125,
+    "away": 0.2532
+   },
+   "xg": {
+    "home": 1.49,
+    "away": 1.1
+   },
+   "fair": {
+    "home": 2.3,
+    "draw": 3.2,
+    "away": 3.95
+   },
+   "ou25": {
+    "over": 0.4783,
+    "under": 0.5217,
+    "fair_over": 2.09,
+    "fair_under": 1.92
+   },
+   "btts": 0.548,
+   "scores": [
+    [
+     "1-1",
+     0.1485
+    ],
+    [
+     "1-0",
+     0.1021
+    ],
+    [
+     "2-1",
+     0.0887
+    ]
+   ],
+   "elo": [
+    1416,
+    1415
+   ],
+   "form": [
+    1.6,
+    1.0
+   ],
+   "best_odds": {
+    "home": 2.38,
+    "away": 3.15,
+    "draw": 3.4
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5906,
+    "away": 0.4094,
+    "fair_home": 1.69,
+    "fair_away": 2.44
+   }
+  },
+  {
+   "league": "B1",
+   "home": "Waasland-Beveren",
+   "away": "Mechelen",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.343,
+    "draw": 0.3417,
+    "away": 0.3153
+   },
+   "xg": {
+    "home": 1.65,
+    "away": 1.22
+   },
+   "fair": {
+    "home": 2.92,
+    "draw": 2.93,
+    "away": 3.17
+   },
+   "ou25": {
+    "over": 0.5137,
+    "under": 0.4863,
+    "fair_over": 1.95,
+    "fair_under": 2.06
+   },
+   "btts": 0.5992,
+   "scores": [
+    [
+     "1-1",
+     0.1604
+    ],
+    [
+     "2-2",
+     0.0814
+    ],
+    [
+     "0-0",
+     0.0791
+    ]
+   ],
+   "elo": [
+    1373,
+    1435
+   ],
+   "form": [
+    1.2,
+    0.6
+   ],
+   "ah": {
+    "line": 0.0,
+    "home": 0.5139,
+    "away": 0.4861,
+    "fair_home": 1.95,
+    "fair_away": 2.06
+   }
+  },
+  {
+   "league": "E0",
+   "home": "Man City",
+   "away": "Hull",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.7712,
+    "draw": 0.1262,
+    "away": 0.1025
+   },
+   "xg": {
+    "home": 1.99,
+    "away": 1.0
+   },
+   "fair": {
+    "home": 1.3,
+    "draw": 7.92,
+    "away": 9.75
+   },
+   "ou25": {
+    "over": 0.6503,
+    "under": 0.3497,
+    "fair_over": 1.54,
+    "fair_under": 2.86
+   },
+   "btts": 0.5287,
+   "scores": [
+    [
+     "2-0",
+     0.118
+    ],
+    [
+     "2-1",
+     0.113
+    ],
+    [
+     "1-0",
+     0.1049
+    ]
+   ],
+   "elo": [
+    1685,
+    1557
+   ],
+   "form": [
+    1.4,
+    2.6
+   ],
+   "best_odds": {
+    "away": 12.4,
+    "home": 1.27,
+    "draw": 7.5
+   },
+   "n_books": 25,
+   "ah": {
+    "line": 0.0,
+    "home": 0.8344,
+    "away": 0.1656,
+    "fair_home": 1.2,
+    "fair_away": 6.04
+   }
+  },
+  {
+   "league": "E0",
+   "home": "Bournemouth",
+   "away": "Coventry",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.6437,
+    "draw": 0.2138,
+    "away": 0.1425
+   },
+   "xg": {
+    "home": 1.63,
+    "away": 1.23
+   },
+   "fair": {
+    "home": 1.55,
+    "draw": 4.68,
+    "away": 7.02
+   },
+   "ou25": {
+    "over": 0.5659,
+    "under": 0.4341,
+    "fair_over": 1.77,
+    "fair_under": 2.3
+   },
+   "btts": 0.5347,
+   "scores": [
+    [
+     "1-0",
+     0.1132
+    ],
+    [
+     "2-1",
+     0.1087
+    ],
+    [
+     "2-0",
+     0.1085
+    ]
+   ],
+   "elo": [
+    1592,
+    1505
+   ],
+   "form": [
+    1.4,
+    1.2
+   ],
+   "best_odds": {
+    "home": 1.43,
+    "away": 9.0,
+    "draw": 5.4
+   },
+   "n_books": 25,
+   "ah": {
+    "line": 0.0,
+    "home": 0.7506,
+    "away": 0.2494,
+    "fair_home": 1.33,
+    "fair_away": 4.01
+   }
+  },
+  {
+   "league": "E0",
+   "home": "Leeds",
+   "away": "Fulham",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.525,
+    "draw": 0.2633,
+    "away": 0.2117
+   },
+   "xg": {
+    "home": 1.46,
+    "away": 1.17
+   },
+   "fair": {
+    "home": 1.9,
+    "draw": 3.8,
+    "away": 4.72
+   },
+   "ou25": {
+    "over": 0.4762,
+    "under": 0.5238,
+    "fair_over": 2.1,
+    "fair_under": 1.91
+   },
+   "btts": 0.5029,
+   "scores": [
+    [
+     "1-1",
+     0.125
+    ],
+    [
+     "1-0",
+     0.1216
+    ],
+    [
+     "2-0",
+     0.0981
+    ]
+   ],
+   "elo": [
+    1601,
+    1514
+   ],
+   "form": [
+    2.0,
+    0.6
+   ],
+   "best_odds": {
+    "away": 4.8,
+    "home": 1.87,
+    "draw": 3.85
+   },
+   "n_books": 25,
+   "ah": {
+    "line": 0.0,
+    "home": 0.6567,
+    "away": 0.3433,
+    "fair_home": 1.52,
+    "fair_away": 2.91
+   }
+  },
+  {
+   "league": "E1",
+   "home": "Middlesbrough",
+   "away": "Portsmouth",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.7132,
+    "draw": 0.175,
+    "away": 0.1118
+   },
+   "xg": {
+    "home": 1.76,
+    "away": 1.05
+   },
+   "fair": {
+    "home": 1.4,
+    "draw": 5.72,
+    "away": 8.95
+   },
+   "ou25": {
+    "over": 0.5283,
+    "under": 0.4717,
+    "fair_over": 1.89,
+    "fair_under": 2.12
+   },
+   "btts": 0.4518,
+   "scores": [
+    [
+     "1-0",
+     0.1435
+    ],
+    [
+     "2-0",
+     0.1374
+    ],
+    [
+     "2-1",
+     0.1075
+    ]
+   ],
+   "elo": [
+    1577,
+    1461
+   ],
+   "form": [
+    2.0,
+    1.2
+   ],
+   "best_odds": {
+    "home": 1.49,
+    "away": 7.82,
+    "draw": 4.9
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.8007,
+    "away": 0.1993,
+    "fair_home": 1.25,
+    "fair_away": 5.02
+   }
+  },
+  {
+   "league": "SP1",
+   "home": "Valencia",
+   "away": "Espanol",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.3773,
+    "draw": 0.2907,
+    "away": 0.3321
+   },
+   "xg": {
+    "home": 1.42,
+    "away": 1.09
+   },
+   "fair": {
+    "home": 2.65,
+    "draw": 3.44,
+    "away": 3.01
+   },
+   "ou25": {
+    "over": 0.4474,
+    "under": 0.5526,
+    "fair_over": 2.24,
+    "fair_under": 1.81
+   },
+   "btts": 0.5109,
+   "scores": [
+    [
+     "1-1",
+     0.138
+    ],
+    [
+     "1-0",
+     0.1045
+    ],
+    [
+     "0-1",
+     0.0956
+    ]
+   ],
+   "elo": [
+    1498,
+    1463
+   ],
+   "form": [
+    1.6,
+    1.4
+   ],
+   "best_odds": {
+    "away": 3.65,
+    "home": 2.27,
+    "draw": 3.48
+   },
+   "n_books": 21,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5226,
+    "away": 0.4774,
+    "fair_home": 1.91,
+    "fair_away": 2.09
+   }
+  },
+  {
+   "league": "N1",
+   "home": "Excelsior",
+   "away": "AZ Alkmaar",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.2196,
+    "draw": 0.2033,
+    "away": 0.5771
+   },
+   "xg": {
+    "home": 1.39,
+    "away": 1.67
+   },
+   "fair": {
+    "home": 4.55,
+    "draw": 4.92,
+    "away": 1.73
+   },
+   "ou25": {
+    "over": 0.6293,
+    "under": 0.3707,
+    "fair_over": 1.59,
+    "fair_under": 2.7
+   },
+   "btts": 0.6093,
+   "scores": [
+    [
+     "1-2",
+     0.1053
+    ],
+    [
+     "1-1",
+     0.0917
+    ],
+    [
+     "0-1",
+     0.0853
+    ]
+   ],
+   "elo": [
+    1467,
+    1564
+   ],
+   "form": [
+    1.8,
+    1.4
+   ],
+   "best_odds": {
+    "away": 1.83,
+    "home": 4.6,
+    "draw": 4.2
+   },
+   "n_books": 20,
+   "ah": {
+    "line": 0.0,
+    "home": 0.3212,
+    "away": 0.6788,
+    "fair_home": 3.11,
+    "fair_away": 1.47
+   }
+  },
+  {
+   "league": "T1",
+   "home": "Galatasaray",
+   "away": "Alanyaspor",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.823,
+    "draw": 0.1253,
+    "away": 0.0517
+   },
+   "xg": {
+    "home": 2.17,
+    "away": 0.92
+   },
+   "fair": {
+    "home": 1.22,
+    "draw": 7.98,
+    "away": 19.35
+   },
+   "ou25": {
+    "over": 0.6584,
+    "under": 0.3416,
+    "fair_over": 1.52,
+    "fair_under": 2.93
+   },
+   "btts": 0.488,
+   "scores": [
+    [
+     "2-0",
+     0.128
+    ],
+    [
+     "3-0",
+     0.1062
+    ],
+    [
+     "1-0",
+     0.1032
+    ]
+   ],
+   "elo": [
+    1728,
+    1439
+   ],
+   "form": [
+    2.6,
+    0.2
+   ],
+   "best_odds": {
+    "away": 15.5,
+    "home": 1.2,
+    "draw": 8.55
+   },
+   "n_books": 21,
+   "ah": {
+    "line": 0.0,
+    "home": 0.8856,
+    "away": 0.1144,
+    "fair_home": 1.13,
+    "fair_away": 8.74
+   }
+  },
+  {
+   "league": "I1",
+   "home": "Milan",
+   "away": "Como",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.396,
+    "draw": 0.3248,
+    "away": 0.2792
+   },
+   "xg": {
+    "home": 1.32,
+    "away": 1.22
+   },
+   "fair": {
+    "home": 2.53,
+    "draw": 3.08,
+    "away": 3.58
+   },
+   "ou25": {
+    "over": 0.4476,
+    "under": 0.5524,
+    "fair_over": 2.23,
+    "fair_under": 1.81
+   },
+   "btts": 0.5294,
+   "scores": [
+    [
+     "1-1",
+     0.1544
+    ],
+    [
+     "1-0",
+     0.1033
+    ],
+    [
+     "0-0",
+     0.0964
+    ]
+   ],
+   "elo": [
+    1639,
+    1637
+   ],
+   "form": [
+    2.6,
+    1.8
+   ],
+   "best_odds": {
+    "home": 2.7,
+    "away": 2.78,
+    "draw": 3.65
+   },
+   "n_books": 25,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5584,
+    "away": 0.4416,
+    "fair_home": 1.79,
+    "fair_away": 2.26
+   }
+  },
+  {
+   "league": "B1",
+   "home": "Cercle Brugge",
+   "away": "Waregem",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.3804,
+    "draw": 0.2642,
+    "away": 0.3554
+   },
+   "xg": {
+    "home": 1.55,
+    "away": 1.4
+   },
+   "fair": {
+    "home": 2.63,
+    "draw": 3.78,
+    "away": 2.81
+   },
+   "ou25": {
+    "over": 0.5389,
+    "under": 0.4611,
+    "fair_over": 1.86,
+    "fair_under": 2.17
+   },
+   "btts": 0.581,
+   "scores": [
+    [
+     "1-1",
+     0.124
+    ],
+    [
+     "2-1",
+     0.0855
+    ],
+    [
+     "1-0",
+     0.0838
+    ]
+   ],
+   "elo": [
+    1459,
+    1481
+   ],
+   "form": [
+    2.4,
+    1.4
+   ],
+   "best_odds": {
+    "home": 2.32,
+    "away": 3.1,
+    "draw": 3.65
+   },
+   "n_books": 18,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5125,
+    "away": 0.4875,
+    "fair_home": 1.95,
+    "fair_away": 2.05
+   }
+  },
+  {
+   "league": "D1",
+   "home": "RB Leipzig",
+   "away": "Dortmund",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.4015,
+    "draw": 0.2533,
+    "away": 0.3451
+   },
+   "xg": {
+    "home": 1.66,
+    "away": 1.52
+   },
+   "fair": {
+    "home": 2.49,
+    "draw": 3.95,
+    "away": 2.9
+   },
+   "ou25": {
+    "over": 0.6251,
+    "under": 0.3749,
+    "fair_over": 1.6,
+    "fair_under": 2.67
+   },
+   "btts": 0.6504,
+   "scores": [
+    [
+     "1-1",
+     0.1115
+    ],
+    [
+     "2-1",
+     0.0838
+    ],
+    [
+     "1-2",
+     0.0774
+    ]
+   ],
+   "elo": [
+    1571,
+    1669
+   ],
+   "form": [
+    1.4,
+    2.4
+   ],
+   "best_odds": {
+    "away": 2.96,
+    "home": 2.32,
+    "draw": 4.23
+   },
+   "n_books": 22,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5282,
+    "away": 0.4718,
+    "fair_home": 1.89,
+    "fair_away": 2.12
+   }
+  },
+  {
+   "league": "G1",
+   "home": "Asteras Tripolis",
+   "away": "PAOK",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.1583,
+    "draw": 0.2928,
+    "away": 0.549
+   },
+   "xg": {
+    "home": 1.0,
+    "away": 1.76
+   },
+   "fair": {
+    "home": 6.32,
+    "draw": 3.42,
+    "away": 1.82
+   },
+   "ou25": {
+    "over": 0.4752,
+    "under": 0.5248,
+    "fair_over": 2.1,
+    "fair_under": 1.91
+   },
+   "btts": 0.5048,
+   "scores": [
+    [
+     "1-1",
+     0.1389
+    ],
+    [
+     "0-1",
+     0.1173
+    ],
+    [
+     "0-2",
+     0.1034
+    ]
+   ],
+   "elo": [
+    1409,
+    1630
+   ],
+   "form": [
+    0.6,
+    1.4
+   ],
+   "best_odds": {
+    "home": 6.0,
+    "away": 1.62,
+    "draw": 4.07
+   },
+   "n_books": 19,
+   "ah": {
+    "line": 0.0,
+    "home": 0.3047,
+    "away": 0.6953,
+    "fair_home": 3.28,
+    "fair_away": 1.44
+   }
+  },
+  {
+   "league": "SP1",
+   "home": "Osasuna",
+   "away": "Villarreal",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.3506,
+    "draw": 0.277,
+    "away": 0.3724
+   },
+   "xg": {
+    "home": 1.4,
+    "away": 1.53
+   },
+   "fair": {
+    "home": 2.85,
+    "draw": 3.61,
+    "away": 2.69
+   },
+   "ou25": {
+    "over": 0.4729,
+    "under": 0.5271,
+    "fair_over": 2.11,
+    "fair_under": 1.9
+   },
+   "btts": 0.5262,
+   "scores": [
+    [
+     "1-1",
+     0.1308
+    ],
+    [
+     "1-0",
+     0.1008
+    ],
+    [
+     "0-1",
+     0.0916
+    ]
+   ],
+   "elo": [
+    1451,
+    1582
+   ],
+   "form": [
+    1.6,
+    2.4
+   ],
+   "best_odds": {
+    "home": 3.2,
+    "away": 2.37,
+    "draw": 3.7
+   },
+   "n_books": 21,
+   "ah": {
+    "line": 0.0,
+    "home": 0.4891,
+    "away": 0.5109,
+    "fair_home": 2.04,
+    "fair_away": 1.96
+   }
+  },
+  {
+   "league": "E0",
+   "home": "Liverpool",
+   "away": "Tottenham",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.662,
+    "draw": 0.2088,
+    "away": 0.1292
+   },
+   "xg": {
+    "home": 1.99,
+    "away": 1.16
+   },
+   "fair": {
+    "home": 1.51,
+    "draw": 4.79,
+    "away": 7.74
+   },
+   "ou25": {
+    "over": 0.5744,
+    "under": 0.4256,
+    "fair_over": 1.74,
+    "fair_under": 2.35
+   },
+   "btts": 0.5307,
+   "scores": [
+    [
+     "2-0",
+     0.1116
+    ],
+    [
+     "1-0",
+     0.111
+    ],
+    [
+     "2-1",
+     0.1062
+    ]
+   ],
+   "elo": [
+    1621,
+    1526
+   ],
+   "form": [
+    1.6,
+    1.6
+   ],
+   "best_odds": {
+    "home": 1.98,
+    "away": 4.1,
+    "draw": 4.01
+   },
+   "n_books": 25,
+   "ah": {
+    "line": 0.0,
+    "home": 0.7664,
+    "away": 0.2336,
+    "fair_home": 1.3,
+    "fair_away": 4.28
+   }
+  },
+  {
+   "league": "N1",
+   "home": "For Sittard",
+   "away": "Sparta Rotterdam",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.4419,
+    "draw": 0.278,
+    "away": 0.2801
+   },
+   "xg": {
+    "home": 1.6,
+    "away": 1.35
+   },
+   "fair": {
+    "home": 2.26,
+    "draw": 3.6,
+    "away": 3.57
+   },
+   "ou25": {
+    "over": 0.5766,
+    "under": 0.4234,
+    "fair_over": 1.73,
+    "fair_under": 2.36
+   },
+   "btts": 0.62,
+   "scores": [
+    [
+     "1-1",
+     0.1271
+    ],
+    [
+     "2-1",
+     0.0936
+    ],
+    [
+     "1-0",
+     0.0806
+    ]
+   ],
+   "elo": [
+    1479,
+    1412
+   ],
+   "form": [
+    1.0,
+    0.8
+   ],
+   "best_odds": {
+    "home": 2.62,
+    "away": 2.75,
+    "draw": 3.75
+   },
+   "n_books": 20,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5809,
+    "away": 0.4191,
+    "fair_home": 1.72,
+    "fair_away": 2.39
+   }
+  },
+  {
+   "league": "G1",
+   "home": "Kifisia",
+   "away": "Atromitos",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.3132,
+    "draw": 0.2852,
+    "away": 0.4016
+   },
+   "xg": {
+    "home": 1.23,
+    "away": 1.19
+   },
+   "fair": {
+    "home": 3.19,
+    "draw": 3.51,
+    "away": 2.49
+   },
+   "ou25": {
+    "over": 0.4526,
+    "under": 0.5474,
+    "fair_over": 2.21,
+    "fair_under": 1.83
+   },
+   "btts": 0.515,
+   "scores": [
+    [
+     "1-1",
+     0.1354
+    ],
+    [
+     "0-1",
+     0.1182
+    ],
+    [
+     "1-2",
+     0.0933
+    ]
+   ],
+   "elo": [
+    1484,
+    1451
+   ],
+   "form": [
+    1.6,
+    0.4
+   ],
+   "best_odds": {
+    "home": 2.2,
+    "away": 3.3,
+    "draw": 3.4
+   },
+   "n_books": 17,
+   "ah": {
+    "line": 0.0,
+    "home": 0.4558,
+    "away": 0.5442,
+    "fair_home": 2.19,
+    "fair_away": 1.84
+   }
+  },
+  {
+   "league": "P1",
+   "home": "Alverca",
+   "away": "Gil Vicente",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.4379,
+    "draw": 0.28,
+    "away": 0.2822
+   },
+   "xg": {
+    "home": 1.25,
+    "away": 1.16
+   },
+   "fair": {
+    "home": 2.28,
+    "draw": 3.57,
+    "away": 3.54
+   },
+   "ou25": {
+    "over": 0.4381,
+    "under": 0.5619,
+    "fair_over": 2.28,
+    "fair_under": 1.78
+   },
+   "btts": 0.4943,
+   "scores": [
+    [
+     "1-1",
+     0.1325
+    ],
+    [
+     "1-0",
+     0.1222
+    ],
+    [
+     "2-1",
+     0.09
+    ]
+   ],
+   "elo": [
+    1501,
+    1510
+   ],
+   "form": [
+    1.4,
+    1.4
+   ],
+   "best_odds": {
+    "home": 2.73,
+    "away": 2.8,
+    "draw": 3.21
+   },
+   "n_books": 19,
+   "ah": {
+    "line": 0.0,
+    "home": 0.5778,
+    "away": 0.4222,
+    "fair_home": 1.73,
+    "fair_away": 2.37
+   }
+  },
+  {
+   "league": "B1",
+   "home": "Charleroi",
+   "away": "Genk",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.3113,
+    "draw": 0.2642,
+    "away": 0.4245
+   },
+   "xg": {
+    "home": 1.39,
+    "away": 1.25
+   },
+   "fair": {
+    "home": 3.21,
+    "draw": 3.79,
+    "away": 2.36
+   },
+   "ou25": {
+    "over": 0.5508,
+    "under": 0.4492,
+    "fair_over": 1.82,
+    "fair_under": 2.23
+   },
+   "btts": 0.5929,
+   "scores": [
+    [
+     "1-1",
+     0.1226
+    ],
+    [
+     "1-2",
+     0.0998
+    ],
+    [
+     "0-1",
+     0.0934
+    ]
+   ],
+   "elo": [
+    1564,
+    1540
+   ],
+   "form": [
+    1.6,
+    0.8
+   ],
+   "best_odds": {
+    "home": 2.38,
+    "away": 2.95,
+    "draw": 3.7
+   },
+   "n_books": 19,
+   "ah": {
+    "line": 0.0,
+    "home": 0.4434,
+    "away": 0.5566,
+    "fair_home": 2.26,
+    "fair_away": 1.8
+   }
+  },
+  {
+   "league": "B1",
+   "home": "Lommel SK",
+   "away": "RAAL La Louviere",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.5894,
+    "draw": 0.2302,
+    "away": 0.1803
+   },
+   "xg": {
+    "home": 1.6,
+    "away": 0.98
+   },
+   "fair": {
+    "home": 1.7,
+    "draw": 4.34,
+    "away": 5.55
+   },
+   "ou25": {
+    "over": 0.5303,
+    "under": 0.4697,
+    "fair_over": 1.89,
+    "fair_under": 2.13
+   },
+   "btts": 0.5289,
+   "scores": [
+    [
+     "1-0",
+     0.1183
+    ],
+    [
+     "1-1",
+     0.109
+    ],
+    [
+     "2-1",
+     0.1068
+    ]
+   ],
+   "elo": [
+    1504,
+    1420
+   ],
+   "form": [
+    1.0,
+    0.8
+   ],
+   "best_odds": {
+    "home": 2.42,
+    "away": 3.0,
+    "draw": 3.48
+   },
+   "n_books": 19,
+   "ah": {
+    "line": 0.0,
+    "home": 0.7046,
+    "away": 0.2954,
+    "fair_home": 1.42,
+    "fair_away": 3.38
+   }
+  },
+  {
+   "league": "I1",
+   "home": "Roma",
+   "away": "Juventus",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.5531,
+    "draw": 0.2603,
+    "away": 0.1866
+   },
+   "xg": {
+    "home": 1.33,
+    "away": 1.08
+   },
+   "fair": {
+    "home": 1.81,
+    "draw": 3.84,
+    "away": 5.36
+   },
+   "ou25": {
+    "over": 0.5216,
+    "under": 0.4784,
+    "fair_over": 1.92,
+    "fair_under": 2.09
+   },
+   "btts": 0.5412,
+   "scores": [
+    [
+     "1-1",
+     0.1227
+    ],
+    [
+     "1-0",
+     0.1115
+    ],
+    [
+     "2-1",
+     0.1018
+    ]
+   ],
+   "elo": [
+    1673,
+    1575
+   ],
+   "form": [
+    1.8,
+    1.4
+   ],
+   "best_odds": {
+    "home": 1.99,
+    "away": 4.31,
+    "draw": 3.8
+   },
+   "n_books": 25,
+   "ah": {
+    "line": 0.0,
+    "home": 0.6832,
+    "away": 0.3168,
+    "fair_home": 1.46,
+    "fair_away": 3.16
+   }
+  },
+  {
+   "league": "N1",
+   "home": "Utrecht",
+   "away": "Heerenveen",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.307,
+    "draw": 0.2774,
+    "away": 0.4157
+   },
+   "xg": {
+    "home": 1.77,
+    "away": 1.35
+   },
+   "fair": {
+    "home": 3.26,
+    "draw": 3.61,
+    "away": 2.41
+   },
+   "ou25": {
+    "over": 0.6222,
+    "under": 0.3778,
+    "fair_over": 1.61,
+    "fair_under": 2.65
+   },
+   "btts": 0.6476,
+   "scores": [
+    [
+     "1-1",
+     0.1223
+    ],
+    [
+     "2-2",
+     0.0805
+    ],
+    [
+     "1-2",
+     0.076
+    ]
+   ],
+   "elo": [
+    1501,
+    1600
+   ],
+   "form": [
+    1.2,
+    3.0
+   ],
+   "best_odds": {
+    "home": 3.2,
+    "away": 2.25,
+    "draw": 4.0
+   },
+   "n_books": 20,
+   "ah": {
+    "line": 0.0,
+    "home": 0.4456,
+    "away": 0.5544,
+    "fair_home": 2.24,
+    "fair_away": 1.8
+   }
+  },
+  {
+   "league": "SP1",
+   "home": "Barcelona",
+   "away": "Sociedad",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.9019,
+    "draw": 0.0635,
+    "away": 0.0346
+   },
+   "xg": {
+    "home": 2.75,
+    "away": 0.98
+   },
+   "fair": {
+    "home": 1.11,
+    "draw": 15.74,
+    "away": 28.9
+   },
+   "ou25": {
+    "over": 0.8127,
+    "under": 0.1873,
+    "fair_over": 1.23,
+    "fair_under": 5.34
+   },
+   "btts": 0.5722,
+   "scores": [
+    [
+     "3-0",
+     0.0932
+    ],
+    [
+     "3-1",
+     0.0902
+    ],
+    [
+     "2-0",
+     0.087
+    ]
+   ],
+   "elo": [
+    1786,
+    1479
+   ],
+   "form": [
+    3.0,
+    0.6
+   ],
+   "best_odds": {
+    "home": 1.14,
+    "away": 20.0,
+    "draw": 13.5
+   },
+   "n_books": 21,
+   "ah": {
+    "line": 0.0,
+    "home": 0.9336,
+    "away": 0.0664,
+    "fair_home": 1.07,
+    "fair_away": 15.07
+   }
+  },
+  {
+   "league": "P1",
+   "home": "Arouca",
+   "away": "Casa Pia",
+   "kickoff": "2026-12-19",
+   "p": {
+    "home": 0.5836,
+    "draw": 0.2514,
+    "away": 0.165
+   },
+   "xg": {
+    "home": 1.63,
+    "away": 1.02
+   },
+   "fair": {
+    "home": 1.71,
+    "draw": 3.98,
+    "away": 6.06
+   },
+   "ou25": {
+    "over": 0.4318,
+    "under": 0.5682,
+    "fair_over": 2.32,
+    "fair_under": 1.76
+   },
+   "btts": 0.4513,
+   "scores": [
+    [
+     "1-0",
+     0.1589
+    ],
+    [
+     "2-0",
+     0.1169
+    ],
+    [
+     "1-1",
+     0.1168
+    ]
+   ],
+   "elo": [
+    1518,
+    1408
+   ],
+   "form": [
+    1.0,
+    0.6
+   ],
+   "best_odds": {
+    "home": 1.84,
+    "away": 4.6,
+    "draw": 3.65
+   },
+   "n_books": 19,
+   "ah": {
+    "line": 0.0,
+    "home": 0.7093,
+    "away": 0.2907,
+    "fair_home": 1.41,
+    "fair_away": 3.44
    }
   }
  ],
- "bets": []
+ "bets": [
+  {
+   "league": "I1",
+   "home": "Frosinone",
+   "away": "Lazio",
+   "kickoff": "2026-12-18",
+   "market": "1X2",
+   "selection": "away",
+   "line": null,
+   "label": "2 (extérieur)",
+   "price": 2.33,
+   "p_model": 0.5516,
+   "p_fair": 0.4639,
+   "p_sharp": 0.4264,
+   "edge": 0.081,
+   "book": "1xBet",
+   "n_books": 25,
+   "multi_book": true,
+   "stake_scale": 1.0,
+   "stake": 13.84,
+   "kelly_full": 0.0608,
+   "bet_id": "2776e2663bd3b0",
+   "created_at": "2026-12-16T01:23:41+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "T1",
+   "home": "Kasimpasa",
+   "away": "Fenerbahce",
+   "kickoff": "2026-12-18",
+   "market": "1X2",
+   "selection": "home",
+   "line": null,
+   "label": "1 (domicile)",
+   "price": 7.0,
+   "p_model": 0.1629,
+   "p_fair": 0.1479,
+   "p_sharp": 0.1415,
+   "edge": 0.0352,
+   "book": "Tipico",
+   "n_books": 21,
+   "multi_book": true,
+   "stake_scale": 1.0,
+   "stake": 1.34,
+   "kelly_full": 0.0059,
+   "bet_id": "1e67278bdabc71",
+   "created_at": "2026-12-16T01:23:41+00:00",
+   "status": "open",
+   "pnl": 0.0
+  }
+ ]
 }
