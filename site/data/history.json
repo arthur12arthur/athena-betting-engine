@@ -1,10 +1,10 @@
 {
  "stats": {
-  "n": 445,
-  "hit_rate": 0.5011,
-  "logloss": 1.02294,
-  "brier": 0.61179,
-  "n_total": 511,
+  "n": 446,
+  "hit_rate": 0.5022,
+  "logloss": 1.02126,
+  "brier": 0.61061,
+  "n_total": 549,
   "by_league": [
    {
     "league": "E1",
@@ -58,8 +58,8 @@
    },
    {
     "league": "G1",
-    "n": 24,
-    "hit_rate": 0.5417
+    "n": 25,
+    "hit_rate": 0.56
    },
    {
     "league": "B1",
@@ -69,11 +69,11 @@
   ]
  },
  "stats_30d": {
-  "n": 375,
-  "hit_rate": 0.4853,
-  "logloss": 1.03449,
-  "brier": 0.61968,
-  "n_total": 511,
+  "n": 376,
+  "hit_rate": 0.4867,
+  "logloss": 1.03246,
+  "brier": 0.61826,
+  "n_total": 549,
   "by_league": [
    {
     "league": "E1",
@@ -126,18 +126,39 @@
     "hit_rate": 0.4348
    },
    {
+    "league": "G1",
+    "n": 19,
+    "hit_rate": 0.5789
+   },
+   {
     "league": "B1",
     "n": 18,
     "hit_rate": 0.5
-   },
-   {
-    "league": "G1",
-    "n": 18,
-    "hit_rate": 0.5556
    }
   ]
  },
  "recent": [
+  {
+   "pred_id": "38e64f987721e5",
+   "league": "G1",
+   "kickoff": "2026-12-16",
+   "home": "Atromitos",
+   "away": "AEK",
+   "p": {
+    "home": 0.0865,
+    "draw": 0.1512,
+    "away": 0.7624
+   },
+   "xg": {
+    "home": 0.93,
+    "away": 1.56
+   },
+   "created_at": "2026-12-13T20:05:44+00:00",
+   "result": "0-3",
+   "outcome": "away",
+   "hit": true,
+   "settled_at": "2026-12-17T11:48:00+00:00"
+  },
   {
    "pred_id": "7ce81e32a04d9f",
    "league": "P1",
@@ -2636,27 +2657,6 @@
    "outcome": "away",
    "hit": true,
    "settled_at": "2026-12-08T05:44:20+00:00"
-  },
-  {
-   "pred_id": "38e1157f8a9ec2",
-   "league": "I1",
-   "kickoff": "2026-12-07",
-   "home": "Fiorentina",
-   "away": "Cagliari",
-   "p": {
-    "home": 0.3782,
-    "draw": 0.3678,
-    "away": 0.254
-   },
-   "xg": {
-    "home": 1.4,
-    "away": 1.11
-   },
-   "created_at": "2026-12-05T14:31:57+00:00",
-   "result": "3-1",
-   "outcome": "home",
-   "hit": true,
-   "settled_at": "2026-12-08T05:44:20+00:00"
   }
  ],
  "by_league": [
@@ -2712,8 +2712,8 @@
   },
   {
    "league": "G1",
-   "n": 24,
-   "hit_rate": 0.5417
+   "n": 25,
+   "hit_rate": 0.56
   },
   {
    "league": "B1",
