@@ -5335,7 +5335,7 @@
    "created_at": "2026-12-16T01:23:41+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.21
+   "closing_price": 2.1
   },
   {
    "league": "T1",
@@ -5361,7 +5361,7 @@
    "created_at": "2026-12-16T01:23:41+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 6.26
+   "closing_price": 6.24
   },
   {
    "league": "E1",
@@ -5413,7 +5413,7 @@
    "created_at": "2026-12-16T16:08:23+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.32
+   "closing_price": 4.09
   },
   {
    "league": "SC0",
@@ -5465,7 +5465,7 @@
    "created_at": "2026-12-16T16:08:23+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.19
+   "closing_price": 4.08
   },
   {
    "league": "I1",
@@ -5491,7 +5491,7 @@
    "created_at": "2026-12-16T16:08:23+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.27
+   "closing_price": 3.33
   },
   {
    "league": "T1",
@@ -5517,7 +5517,7 @@
    "created_at": "2026-12-16T16:08:23+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 5.25
+   "closing_price": 5.27
   },
   {
    "league": "SC0",
@@ -5543,7 +5543,7 @@
    "created_at": "2026-12-16T16:08:23+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.2
+   "closing_price": 4.18
   },
   {
    "league": "E1",
@@ -5595,7 +5595,7 @@
    "created_at": "2026-12-16T23:29:22+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.7
+   "closing_price": 3.55
   },
   {
    "league": "D1",
@@ -5621,7 +5621,7 @@
    "created_at": "2026-12-16T23:29:22+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.77
+   "closing_price": 3.63
   },
   {
    "league": "B1",
@@ -5646,7 +5646,8 @@
    "bet_id": "32cfd634fccb2a",
    "created_at": "2026-12-17T11:49:30+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 2.42
   },
   {
    "league": "N1",
@@ -5671,7 +5672,8 @@
    "bet_id": "94dd48dccca7eb",
    "created_at": "2026-12-17T11:49:30+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 4.06
   },
   {
    "league": "E1",
@@ -5696,7 +5698,8 @@
    "bet_id": "c799990dfc2d27",
    "created_at": "2026-12-17T11:49:30+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 2.71
   },
   {
    "league": "SP1",
@@ -5721,7 +5724,8 @@
    "bet_id": "3a42dfbdf3a889",
    "created_at": "2026-12-17T11:49:30+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 5.16
   },
   {
    "league": "E0",
@@ -5746,7 +5750,8 @@
    "bet_id": "a071136a1f5957",
    "created_at": "2026-12-17T11:49:30+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 1.893
   },
   {
    "league": "SC0",
@@ -5771,7 +5776,8 @@
    "bet_id": "f08108b56acf58",
    "created_at": "2026-12-17T11:49:30+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 2.85
   },
   {
    "league": "G1",
@@ -5796,7 +5802,8 @@
    "bet_id": "f768dc77286b0e",
    "created_at": "2026-12-17T11:49:30+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 3.18
   },
   {
    "league": "D1",
@@ -5820,6 +5827,207 @@
    "kelly_full": 0.0862,
    "bet_id": "41aff05beb49c5",
    "created_at": "2026-12-17T11:49:30+00:00",
+   "status": "open",
+   "pnl": 0.0,
+   "closing_price": 1.476
+  },
+  {
+   "league": "I1",
+   "home": "Atalanta",
+   "away": "Napoli",
+   "kickoff": "2026-12-20",
+   "market": "1X2",
+   "selection": "draw",
+   "line": null,
+   "label": "X (nul)",
+   "price": 3.98,
+   "p_model": 0.3578,
+   "p_fair": 0.2763,
+   "p_sharp": 0.2413,
+   "edge": 0.0996,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 3.81,
+   "kelly_full": 0.0334,
+   "bet_id": "0801006f10e876",
+   "created_at": "2026-12-17T21:22:33+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "T1",
+   "home": "Samsunspor",
+   "away": "Gaziantep",
+   "kickoff": "2026-12-20",
+   "market": "1X2",
+   "selection": "home",
+   "line": null,
+   "label": "1 (domicile)",
+   "price": 2.03,
+   "p_model": 0.6288,
+   "p_fair": 0.5223,
+   "p_sharp": 0.4767,
+   "edge": 0.0603,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 6.67,
+   "kelly_full": 0.0585,
+   "bet_id": "761f7fe9a5dc1d",
+   "created_at": "2026-12-17T21:22:33+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "B1",
+   "home": "St. Gilloise",
+   "away": "Club Brugge",
+   "kickoff": "2026-12-20",
+   "market": "OU25",
+   "selection": "under",
+   "line": 2.5,
+   "label": "Moins de 2,5 buts",
+   "price": 2.48,
+   "p_model": 0.5359,
+   "p_fair": 0.424,
+   "p_sharp": 0.376,
+   "edge": 0.0515,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 3.96,
+   "kelly_full": 0.0348,
+   "bet_id": "fe17391523ad0a",
+   "created_at": "2026-12-17T21:22:33+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "SP1",
+   "home": "Sevilla",
+   "away": "Santander",
+   "kickoff": "2026-12-19",
+   "market": "1X2",
+   "selection": "draw",
+   "line": null,
+   "label": "X (nul)",
+   "price": 4.79,
+   "p_model": 0.2714,
+   "p_fair": 0.2191,
+   "p_sharp": 0.1966,
+   "edge": 0.0493,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 1.49,
+   "kelly_full": 0.0131,
+   "bet_id": "4b4a408469f99e",
+   "created_at": "2026-12-17T21:22:33+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "P1",
+   "home": "Estrela",
+   "away": "Maritimo",
+   "kickoff": "2026-12-20",
+   "market": "1X2",
+   "selection": "draw",
+   "line": null,
+   "label": "X (nul)",
+   "price": 3.53,
+   "p_model": 0.3636,
+   "p_fair": 0.2955,
+   "p_sharp": 0.2664,
+   "edge": 0.0433,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 1.94,
+   "kelly_full": 0.017,
+   "bet_id": "17c56ed6a61e5b",
+   "created_at": "2026-12-17T21:22:33+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "SP1",
+   "home": "Vallecano",
+   "away": "Malaga",
+   "kickoff": "2026-12-20",
+   "market": "OU25",
+   "selection": "under",
+   "line": 2.5,
+   "label": "Moins de 2,5 buts",
+   "price": 2.26,
+   "p_model": 0.5499,
+   "p_fair": 0.4612,
+   "p_sharp": 0.4232,
+   "edge": 0.0423,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 3.83,
+   "kelly_full": 0.0336,
+   "bet_id": "ae8b5f2592f487",
+   "created_at": "2026-12-17T21:22:33+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "E0",
+   "home": "Sunderland",
+   "away": "Crystal Palace",
+   "kickoff": "2026-12-20",
+   "market": "1X2",
+   "selection": "away",
+   "line": null,
+   "label": "2 (extérieur)",
+   "price": 3.19,
+   "p_model": 0.3821,
+   "p_fair": 0.3267,
+   "p_sharp": 0.303,
+   "edge": 0.0423,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 2.19,
+   "kelly_full": 0.0193,
+   "bet_id": "2de3ebaa2e5005",
+   "created_at": "2026-12-17T21:22:33+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "T1",
+   "home": "Genclerbirligi",
+   "away": "Corum",
+   "kickoff": "2026-12-20",
+   "market": "1X2",
+   "selection": "home",
+   "line": null,
+   "label": "1 (domicile)",
+   "price": 2.74,
+   "p_model": 0.4518,
+   "p_fair": 0.38,
+   "p_sharp": 0.3493,
+   "edge": 0.0413,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 2.69,
+   "kelly_full": 0.0237,
+   "bet_id": "e7fe953dc214bf",
+   "created_at": "2026-12-17T21:22:33+00:00",
    "status": "open",
    "pnl": 0.0
   }
@@ -7039,6 +7247,14 @@
    "settled": 1,
    "telegram": false,
    "duration_s": 152.6
+  },
+  {
+   "ts": "2026-12-17T21:22:50+00:00",
+   "fixtures": 94,
+   "bets": 8,
+   "settled": 0,
+   "telegram": false,
+   "duration_s": 115.0
   }
  ]
 }

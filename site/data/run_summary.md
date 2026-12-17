@@ -1,34 +1,28 @@
-## 🏛️ ATHENA — exécution du 17/12/2026 11:49 UTC
+## 🏛️ ATHENA — exécution du 17/12/2026 21:22 UTC
 
-**Bankroll papier : 1035.43 u** (+35.43 u · ROI +3.60 %) · 181 paris réglés · 21 en cours · modèle `athena-1.0-20261217`
+**Bankroll papier : 1035.43 u** (+35.43 u · ROI +3.60 %) · 181 paris réglés · 29 en cours · modèle `athena-1.0-20261217`
 
 | Indicateur | Valeur |
 |---|---|
 | Matchs analysés | 94 |
 | Value bets placés | 8 |
-| Paris réglés ce run | 1 |
-| Exposition ouverte | 116.29 u |
+| Paris réglés ce run | 0 |
+| Exposition ouverte | 142.87 u |
 | CLV moyen (cumulé) | +1.95 % |
 | Telegram | non configuré / désactivé |
-
-### ✅ Résultats réglés
-
-| Match | Score | Pari | Cote | Mise | P&L | Statut |
-|---|---|---|---|---|---|---|
-| Atromitos – AEK | **0-3** | 2 (extérieur) | 1.53 | 1.76 u | +0.93 u | ✅ won |
 
 ### 🎯 Value bets du jour
 
 | Match | Coup d'envoi | Marché | Cote | Edge | Mise | Source |
 |---|---|---|---|---|---|---|
-| Lommel SK – RAAL La Louviere | 2026-12-19 | 1 (domicile) | **2.42** | +8.5 % | 6.81 u | sharp seul |
-| Telstar – Willem II | 2026-12-18 | X (nul) | **4.04** | +8.4 % | 3.15 u | sharp seul |
-| Bristol City – Cardiff | 2026-12-19 | 1 (domicile) | **2.71** | +6.9 % | 4.62 u | sharp seul |
-| Sevilla – Santander | 2026-12-19 | 2 (extérieur) | **5.37** | +6.6 % | 1.71 u | sharp seul |
-| Liverpool – Tottenham | 2026-12-19 | 1 (domicile) | **1.85** | +6.2 % | 8.21 u | sharp seul |
-| Dundee United – Kilmarnock | 2026-12-19 | Moins de 2,5 buts | **2.87** | +5.1 % | 3.12 u | sharp seul |
-| Volos NFC – Levadeiakos | 2026-12-19 | X (nul) | **3.22** | +4.2 % | 2.17 u | sharp seul |
-| Leverkusen – Ein Frankfurt | 2026-12-19 | 1 (domicile) | **1.48** | +4.1 % | 9.81 u | sharp seul |
+| Atalanta – Napoli | 2026-12-20 | X (nul) | **3.98** | +10.0 % | 3.81 u | sharp seul |
+| Samsunspor – Gaziantep | 2026-12-20 | 1 (domicile) | **2.03** | +6.0 % | 6.67 u | sharp seul |
+| St. Gilloise – Club Brugge | 2026-12-20 | Moins de 2,5 buts | **2.48** | +5.1 % | 3.96 u | sharp seul |
+| Sevilla – Santander | 2026-12-19 | X (nul) | **4.79** | +4.9 % | 1.49 u | sharp seul |
+| Estrela – Maritimo | 2026-12-20 | X (nul) | **3.53** | +4.3 % | 1.94 u | sharp seul |
+| Vallecano – Malaga | 2026-12-20 | Moins de 2,5 buts | **2.26** | +4.2 % | 3.83 u | sharp seul |
+| Sunderland – Crystal Palace | 2026-12-20 | 2 (extérieur) | **3.19** | +4.2 % | 2.19 u | sharp seul |
+| Genclerbirligi – Corum | 2026-12-20 | 1 (domicile) | **2.74** | +4.1 % | 2.69 u | sharp seul |
 
 ### 📈 Historique des pronostics
 
@@ -40,4 +34,4 @@
   - I1 : 36 matchs, 55.6 % de bons pronostics
   - D1 : 34 matchs, 55.9 % de bons pronostics
 
-_durée 153 s · aucune mise réelle · 18+_
+_durée 115 s · aucune mise réelle · 18+_
