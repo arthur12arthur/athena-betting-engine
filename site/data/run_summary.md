@@ -1,13 +1,13 @@
-## 🏛️ ATHENA — exécution du 17/12/2026 21:22 UTC
+## 🏛️ ATHENA — exécution du 18/12/2026 11:30 UTC
 
-**Bankroll papier : 1035.43 u** (+35.43 u · ROI +3.60 %) · 181 paris réglés · 29 en cours · modèle `athena-1.0-20261217`
+**Bankroll papier : 1035.43 u** (+35.43 u · ROI +3.60 %) · 181 paris réglés · 35 en cours · modèle `athena-1.0-20261218`
 
 | Indicateur | Valeur |
 |---|---|
-| Matchs analysés | 94 |
-| Value bets placés | 8 |
+| Matchs analysés | 99 |
+| Value bets placés | 6 |
 | Paris réglés ce run | 0 |
-| Exposition ouverte | 142.87 u |
+| Exposition ouverte | 157.10 u |
 | CLV moyen (cumulé) | +1.95 % |
 | Telegram | non configuré / désactivé |
 
@@ -15,14 +15,12 @@
 
 | Match | Coup d'envoi | Marché | Cote | Edge | Mise | Source |
 |---|---|---|---|---|---|---|
-| Atalanta – Napoli | 2026-12-20 | X (nul) | **3.98** | +10.0 % | 3.81 u | sharp seul |
-| Samsunspor – Gaziantep | 2026-12-20 | 1 (domicile) | **2.03** | +6.0 % | 6.67 u | sharp seul |
-| St. Gilloise – Club Brugge | 2026-12-20 | Moins de 2,5 buts | **2.48** | +5.1 % | 3.96 u | sharp seul |
-| Sevilla – Santander | 2026-12-19 | X (nul) | **4.79** | +4.9 % | 1.49 u | sharp seul |
-| Estrela – Maritimo | 2026-12-20 | X (nul) | **3.53** | +4.3 % | 1.94 u | sharp seul |
-| Vallecano – Malaga | 2026-12-20 | Moins de 2,5 buts | **2.26** | +4.2 % | 3.83 u | sharp seul |
-| Sunderland – Crystal Palace | 2026-12-20 | 2 (extérieur) | **3.19** | +4.2 % | 2.19 u | sharp seul |
-| Genclerbirligi – Corum | 2026-12-20 | 1 (domicile) | **2.74** | +4.1 % | 2.69 u | sharp seul |
+| St. Gilloise – Club Brugge | 2026-12-20 | X (nul) | **3.77** | +4.2 % | 1.72 u | sharp seul |
+| Sevilla – Santander | 2026-12-19 | Moins de 2,5 buts | **2.81** | +4.1 % | 2.58 u | sharp seul |
+| Bristol City – Cardiff | 2026-12-19 | Moins de 2,5 buts | **2.50** | +3.9 % | 2.96 u | sharp seul |
+| Atalanta – Napoli | 2026-12-20 | Moins de 2,5 buts | **2.73** | +3.7 % | 2.46 u | sharp seul |
+| For Sittard – Sparta Rotterdam | 2026-12-19 | 1 (domicile) | **2.62** | +3.2 % | 2.29 u | sharp seul |
+| Milan – Como | 2026-12-19 | 1 (domicile) | **2.63** | +3.2 % | 2.22 u | sharp seul |
 
 ### 📈 Historique des pronostics
 
@@ -34,4 +32,4 @@
   - I1 : 36 matchs, 55.6 % de bons pronostics
   - D1 : 34 matchs, 55.9 % de bons pronostics
 
-_durée 115 s · aucune mise réelle · 18+_
+_durée 147 s · aucune mise réelle · 18+_
