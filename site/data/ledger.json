@@ -1,21 +1,21 @@
 {
  "stats": {
-  "bankroll": 1041.6,
+  "bankroll": 1031.99,
   "initial_bankroll": 1000.0,
-  "pnl_total": 41.6,
-  "n_bets": 226,
-  "n_open": 41,
-  "n_settled": 185,
+  "pnl_total": 31.99,
+  "n_bets": 227,
+  "n_open": 40,
+  "n_settled": 187,
   "n_won": 53,
-  "win_rate": 0.2865,
-  "staked": 1009.57,
-  "roi": 0.0412,
-  "pnl_realized": 41.61,
-  "avg_odds": 3.695,
-  "avg_edge": 0.0667,
-  "clv_avg": 0.0193,
+  "win_rate": 0.2834,
+  "staked": 1019.18,
+  "roi": 0.0314,
+  "pnl_realized": 32.0,
+  "avg_odds": 3.709,
+  "avg_edge": 0.0668,
+  "clv_avg": 0.0188,
   "max_drawdown": 0.0946,
-  "exposure": 158.61
+  "exposure": 152.29
  },
  "bets": [
   {
@@ -5434,9 +5434,13 @@
    "kelly_full": 0.0262,
    "bet_id": "c2b76ea317b1b5",
    "created_at": "2026-12-16T16:08:23+00:00",
-   "status": "open",
-   "pnl": 0.0,
-   "closing_price": 4.68
+   "status": "lost",
+   "pnl": -5.97,
+   "closing_price": 4.68,
+   "settled_at": "2026-12-19T15:57:45+00:00",
+   "bankroll_after": 1035.63,
+   "result": "4-1",
+   "clv": -0.03205
   },
   {
    "league": "SC0",
@@ -5542,9 +5546,13 @@
    "kelly_full": 0.016,
    "bet_id": "5c3b173575caa0",
    "created_at": "2026-12-16T16:08:23+00:00",
-   "status": "open",
-   "pnl": 0.0,
-   "closing_price": 5.49
+   "status": "lost",
+   "pnl": -3.64,
+   "closing_price": 5.49,
+   "settled_at": "2026-12-19T15:57:45+00:00",
+   "bankroll_after": 1031.99,
+   "result": "1-0",
+   "clv": 0.00182
   },
   {
    "league": "SC0",
@@ -5674,7 +5682,7 @@
    "created_at": "2026-12-17T11:49:30+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.77
+   "closing_price": 2.59
   },
   {
    "league": "N1",
@@ -5782,7 +5790,7 @@
    "created_at": "2026-12-17T11:49:30+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 1.935
+   "closing_price": 1.909
   },
   {
    "league": "SC0",
@@ -5912,7 +5920,7 @@
    "created_at": "2026-12-17T21:22:33+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.01
+   "closing_price": 2.03
   },
   {
    "league": "B1",
@@ -6042,7 +6050,7 @@
    "created_at": "2026-12-17T21:22:33+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.19
+   "closing_price": 3.08
   },
   {
    "league": "T1",
@@ -6172,7 +6180,7 @@
    "created_at": "2026-12-18T11:30:09+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.73
+   "closing_price": 2.72
   },
   {
    "league": "N1",
@@ -6198,7 +6206,7 @@
    "created_at": "2026-12-18T11:30:09+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.81
+   "closing_price": 2.68
   },
   {
    "league": "I1",
@@ -6224,7 +6232,7 @@
    "created_at": "2026-12-18T11:30:09+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.74
+   "closing_price": 2.71
   },
   {
    "league": "B1",
@@ -6250,7 +6258,7 @@
    "created_at": "2026-12-18T21:15:58+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.94
+   "closing_price": 3.03
   },
   {
    "league": "D1",
@@ -6302,7 +6310,7 @@
    "created_at": "2026-12-18T21:15:58+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.65
+   "closing_price": 3.66
   },
   {
    "league": "P1",
@@ -6328,7 +6336,7 @@
    "created_at": "2026-12-18T21:15:58+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.18
+   "closing_price": 2.13
   },
   {
    "league": "D1",
@@ -6353,7 +6361,8 @@
    "bet_id": "f9d9c4f455a59a",
    "created_at": "2026-12-19T10:54:53+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 3.21
   },
   {
    "league": "SP1",
@@ -6378,7 +6387,8 @@
    "bet_id": "ead9353e60cc12",
    "created_at": "2026-12-19T10:54:53+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 3.51
   },
   {
    "league": "I1",
@@ -6403,7 +6413,8 @@
    "bet_id": "3858acd96173a1",
    "created_at": "2026-12-19T10:54:53+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 2.13
   },
   {
    "league": "E1",
@@ -6453,7 +6464,8 @@
    "bet_id": "250067d1e41868",
    "created_at": "2026-12-19T10:54:53+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 3.53
   },
   {
    "league": "E1",
@@ -6477,6 +6489,31 @@
    "kelly_full": 0.0084,
    "bet_id": "5a733596bc8e38",
    "created_at": "2026-12-19T10:54:53+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "SP1",
+   "home": "Osasuna",
+   "away": "Villarreal",
+   "kickoff": "2026-12-19",
+   "market": "OU25",
+   "selection": "under",
+   "line": 2.5,
+   "label": "Moins de 2,5 buts",
+   "price": 2.29,
+   "p_model": 0.5267,
+   "p_fair": 0.453,
+   "p_sharp": 0.4214,
+   "edge": 0.0374,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 3.29,
+   "kelly_full": 0.029,
+   "bet_id": "488a699262d232",
+   "created_at": "2026-12-19T15:59:29+00:00",
    "status": "open",
    "pnl": 0.0
   }
@@ -7225,6 +7262,14 @@
   {
    "ts": "2026-12-18T21:14:25+00:00",
    "bankroll": 1041.6
+  },
+  {
+   "ts": "2026-12-19T15:57:45+00:00",
+   "bankroll": 1035.63
+  },
+  {
+   "ts": "2026-12-19T15:57:45+00:00",
+   "bankroll": 1031.99
   }
  ]
 }
