@@ -1,7 +1,7 @@
 {
  "created_at": "2026-10-31T22:34:55+00:00",
  "initial_bankroll": 1000.0,
- "bankroll": 1017.19,
+ "bankroll": 1013.32,
  "bets": [
   {
    "league": "D1",
@@ -5895,7 +5895,7 @@
    "created_at": "2026-12-17T21:22:33+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.97
+   "closing_price": 3.86
   },
   {
    "league": "T1",
@@ -5921,7 +5921,7 @@
    "created_at": "2026-12-17T21:22:33+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.03
+   "closing_price": 2.12
   },
   {
    "league": "B1",
@@ -5947,7 +5947,7 @@
    "created_at": "2026-12-17T21:22:33+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.59
+   "closing_price": 2.79
   },
   {
    "league": "SP1",
@@ -5999,7 +5999,7 @@
    "created_at": "2026-12-17T21:22:33+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.52
+   "closing_price": 3.33
   },
   {
    "league": "SP1",
@@ -6025,7 +6025,7 @@
    "created_at": "2026-12-17T21:22:33+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.35
+   "closing_price": 2.38
   },
   {
    "league": "E0",
@@ -6051,7 +6051,7 @@
    "created_at": "2026-12-17T21:22:33+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.12
+   "closing_price": 3.18
   },
   {
    "league": "T1",
@@ -6103,7 +6103,7 @@
    "created_at": "2026-12-18T11:30:09+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.89
+   "closing_price": 3.91
   },
   {
    "league": "SP1",
@@ -6181,7 +6181,7 @@
    "created_at": "2026-12-18T11:30:09+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.72
+   "closing_price": 2.89
   },
   {
    "league": "N1",
@@ -6311,7 +6311,7 @@
    "created_at": "2026-12-18T21:15:58+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.74
+   "closing_price": 3.5
   },
   {
    "league": "P1",
@@ -6335,9 +6335,13 @@
    "kelly_full": 0.0338,
    "bet_id": "a873bd9972c282",
    "created_at": "2026-12-18T21:15:58+00:00",
-   "status": "open",
-   "pnl": 0.0,
-   "closing_price": 2.26
+   "status": "lost",
+   "pnl": -3.87,
+   "closing_price": 2.26,
+   "settled_at": "2026-12-20T10:57:09+00:00",
+   "bankroll_after": 1013.32,
+   "result": "1-1",
+   "clv": -0.16239
   },
   {
    "league": "D1",
@@ -6470,7 +6474,7 @@
    "created_at": "2026-12-19T10:54:53+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.53
+   "closing_price": 3.86
   },
   {
    "league": "E1",
@@ -6547,6 +6551,57 @@
    "kelly_full": 0.0198,
    "bet_id": "2646e5b03d3a6f",
    "created_at": "2026-12-19T20:22:56+00:00",
+   "status": "open",
+   "pnl": 0.0,
+   "closing_price": 2.71
+  },
+  {
+   "league": "SC0",
+   "home": "Rangers",
+   "away": "Hearts",
+   "kickoff": "2026-12-20",
+   "market": "1X2",
+   "selection": "draw",
+   "line": null,
+   "label": "X (nul)",
+   "price": 4.64,
+   "p_model": 0.2777,
+   "p_fair": 0.2257,
+   "p_sharp": 0.2035,
+   "edge": 0.0474,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 1.45,
+   "kelly_full": 0.013,
+   "bet_id": "3b5ee647467548",
+   "created_at": "2026-12-20T10:58:39+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "B1",
+   "home": "Standard",
+   "away": "Anderlecht",
+   "kickoff": "2026-12-20",
+   "market": "1X2",
+   "selection": "home",
+   "line": null,
+   "label": "1 (domicile)",
+   "price": 3.63,
+   "p_model": 0.3318,
+   "p_fair": 0.2852,
+   "p_sharp": 0.2652,
+   "edge": 0.0351,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 1.5,
+   "kelly_full": 0.0134,
+   "bet_id": "9a9e276f2b1996",
+   "created_at": "2026-12-20T10:58:39+00:00",
    "status": "open",
    "pnl": 0.0
   }
@@ -7327,6 +7382,10 @@
   {
    "ts": "2026-12-19T20:21:20+00:00",
    "bankroll": 1017.19
+  },
+  {
+   "ts": "2026-12-20T10:57:09+00:00",
+   "bankroll": 1013.32
   }
  ],
  "runs": [
@@ -7862,6 +7921,14 @@
    "settled": 6,
    "telegram": false,
    "duration_s": 103.9
+  },
+  {
+   "ts": "2026-12-20T10:58:44+00:00",
+   "fixtures": 44,
+   "bets": 2,
+   "settled": 1,
+   "telegram": false,
+   "duration_s": 156.4
   }
  ]
 }
