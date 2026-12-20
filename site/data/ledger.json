@@ -1,21 +1,21 @@
 {
  "stats": {
-  "bankroll": 1016.13,
+  "bankroll": 1021.04,
   "initial_bankroll": 1000.0,
-  "pnl_total": 16.13,
-  "n_bets": 231,
+  "pnl_total": 21.04,
+  "n_bets": 232,
   "n_open": 35,
-  "n_settled": 196,
-  "n_won": 55,
-  "win_rate": 0.2806,
-  "staked": 1050.96,
-  "roi": 0.0154,
-  "pnl_realized": 16.14,
-  "avg_odds": 3.696,
-  "avg_edge": 0.0663,
-  "clv_avg": 0.0169,
+  "n_settled": 197,
+  "n_won": 56,
+  "win_rate": 0.2843,
+  "staked": 1052.9,
+  "roi": 0.02,
+  "pnl_realized": 21.05,
+  "avg_odds": 3.695,
+  "avg_edge": 0.0662,
+  "clv_avg": 0.0173,
   "max_drawdown": 0.0946,
-  "exposure": 127.33
+  "exposure": 128.21
  },
  "bets": [
   {
@@ -6012,9 +6012,13 @@
    "kelly_full": 0.017,
    "bet_id": "17c56ed6a61e5b",
    "created_at": "2026-12-17T21:22:33+00:00",
-   "status": "open",
-   "pnl": 0.0,
-   "closing_price": 3.27
+   "status": "won",
+   "pnl": 4.91,
+   "closing_price": 3.27,
+   "settled_at": "2026-12-20T20:36:43+00:00",
+   "bankroll_after": 1021.04,
+   "result": "1-1",
+   "clv": 0.07951
   },
   {
    "league": "SP1",
@@ -6650,6 +6654,31 @@
    "kelly_full": 0.0148,
    "bet_id": "908145ef21831d",
    "created_at": "2026-12-20T16:15:39+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "G1",
+   "home": "Olympiakos",
+   "away": "AEK",
+   "kickoff": "2026-12-23",
+   "market": "1X2",
+   "selection": "draw",
+   "line": null,
+   "label": "X (nul)",
+   "price": 3.69,
+   "p_model": 0.3758,
+   "p_fair": 0.2893,
+   "p_sharp": 0.2523,
+   "edge": 0.0677,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 2.82,
+   "kelly_full": 0.0251,
+   "bet_id": "aaf65b08dad6d3",
+   "created_at": "2026-12-20T20:38:05+00:00",
    "status": "open",
    "pnl": 0.0
   }
@@ -7442,6 +7471,10 @@
   {
    "ts": "2026-12-20T16:14:20+00:00",
    "bankroll": 1016.13
+  },
+  {
+   "ts": "2026-12-20T20:36:43+00:00",
+   "bankroll": 1021.04
   }
  ]
 }
