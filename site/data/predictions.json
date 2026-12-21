@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-21T13:15:52+00:00",
+ "generated_at": "2026-12-21T23:42:59+00:00",
  "model": {
   "version": "athena-1.0-20261221",
-  "trained_at": "2026-12-21T13:14:35.848131",
+  "trained_at": "2026-12-21T23:41:47.785179",
   "w_dc": 0.25,
-  "temperature": 0.878,
+  "temperature": 0.888,
   "calibration": {
-   "val_logloss_blend": 0.96927,
-   "val_logloss_calibrated": 0.96761
+   "val_logloss_blend": 0.96848,
+   "val_logloss_calibrated": 0.96706
   },
   "gbm_val": {
-   "val_logloss": 0.9719177611117127,
-   "val_acc": 0.54
+   "val_logloss": 0.9703089836463736,
+   "val_acc": 0.5402425578831312
   },
-  "n_matches_train": 42009,
+  "n_matches_train": 42107,
   "n_leagues": 12,
   "markets": [
    "1X2",
@@ -36,394 +36,43 @@
  },
  "fixtures": [
   {
-   "league": "T1",
-   "home": "Trabzonspor",
-   "away": "Kocaelispor",
-   "kickoff": "2026-12-21",
-   "p": {
-    "home": 0.6949,
-    "draw": 0.1982,
-    "away": 0.1069
-   },
-   "xg": {
-    "home": 1.63,
-    "away": 0.86
-   },
-   "fair": {
-    "home": 1.44,
-    "draw": 5.04,
-    "away": 9.36
-   },
-   "ou25": {
-    "over": 0.5777,
-    "under": 0.4223,
-    "fair_over": 1.73,
-    "fair_under": 2.37
-   },
-   "btts": 0.5104,
-   "scores": [
-    [
-     "2-0",
-     0.1165
-    ],
-    [
-     "1-0",
-     0.1125
-    ],
-    [
-     "2-1",
-     0.103
-    ]
-   ],
-   "elo": [
-    1668,
-    1533
-   ],
-   "form": [
-    2.4,
-    2.2
-   ],
-   "sharp_odds": {
-    "home": 1.55,
-    "away": 6.13,
-    "draw": 4.44
-   },
-   "sharp_totals": {
-    "over": 1.8,
-    "under": 2.09
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 1.21,
-    "away": 4.78
-   },
-   "ah": {
-    "line": 0.0,
-    "home": 0.794,
-    "away": 0.206,
-    "fair_home": 1.26,
-    "fair_away": 4.85
-   }
-  },
-  {
-   "league": "P1",
-   "home": "Rio Ave",
-   "away": "Benfica",
-   "kickoff": "2026-12-21",
-   "p": {
-    "home": 0.073,
-    "draw": 0.1136,
-    "away": 0.8134
-   },
-   "xg": {
-    "home": 0.94,
-    "away": 2.22
-   },
-   "fair": {
-    "home": 13.71,
-    "draw": 8.8,
-    "away": 1.23
-   },
-   "ou25": {
-    "over": 0.6887,
-    "under": 0.3113,
-    "fair_over": 1.45,
-    "fair_under": 3.21
-   },
-   "btts": 0.4899,
-   "scores": [
-    [
-     "0-2",
-     0.1164
-    ],
-    [
-     "0-3",
-     0.1057
-    ],
-    [
-     "1-2",
-     0.0899
-    ]
-   ],
-   "elo": [
-    1419,
-    1750
-   ],
-   "form": [
-    1.0,
-    3.0
-   ],
-   "sharp_odds": {
-    "home": 24.18,
-    "away": 1.1,
-    "draw": 11.15
-   },
-   "sharp_totals": {
-    "over": 1.21,
-    "under": 4.35
-   },
-   "sharp_handicap": {
-    "line": 1.75,
-    "home": 3.35,
-    "away": 1.33
-   },
-   "ah": {
-    "line": 1.75,
-    "home": 0.4556,
-    "away": 0.5444,
-    "fair_home": 2.2,
-    "fair_away": 1.84
-   }
-  },
-  {
-   "league": "E0",
-   "home": "Chelsea",
-   "away": "Aston Villa",
-   "kickoff": "2026-12-21",
-   "p": {
-    "home": 0.4004,
-    "draw": 0.2688,
-    "away": 0.3308
-   },
-   "xg": {
-    "home": 1.7,
-    "away": 1.34
-   },
-   "fair": {
-    "home": 2.5,
-    "draw": 3.72,
-    "away": 3.02
-   },
-   "ou25": {
-    "over": 0.5816,
-    "under": 0.4184,
-    "fair_over": 1.72,
-    "fair_under": 2.39
-   },
-   "btts": 0.6203,
-   "scores": [
-    [
-     "1-1",
-     0.1228
-    ],
-    [
-     "2-1",
-     0.0869
-    ],
-    [
-     "1-0",
-     0.0743
-    ]
-   ],
-   "elo": [
-    1563,
-    1598
-   ],
-   "form": [
-    1.4,
-    1.8
-   ],
-   "sharp_odds": {
-    "home": 2.09,
-    "away": 3.51,
-    "draw": 3.82
-   },
-   "sharp_totals": {
-    "over": 1.6,
-    "under": 2.46
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 1.55,
-    "away": 2.62
-   },
-   "ah": {
-    "line": 0.0,
-    "home": 0.5348,
-    "away": 0.4652,
-    "fair_home": 1.87,
-    "fair_away": 2.15
-   }
-  },
-  {
-   "league": "SP1",
-   "home": "Ath Bilbao",
-   "away": "Betis",
-   "kickoff": "2026-12-21",
-   "p": {
-    "home": 0.4099,
-    "draw": 0.2967,
-    "away": 0.2934
-   },
-   "xg": {
-    "home": 1.47,
-    "away": 1.15
-   },
-   "fair": {
-    "home": 2.44,
-    "draw": 3.37,
-    "away": 3.41
-   },
-   "ou25": {
-    "over": 0.4934,
-    "under": 0.5066,
-    "fair_over": 2.03,
-    "fair_under": 1.97
-   },
-   "btts": 0.5562,
-   "scores": [
-    [
-     "1-1",
-     0.1407
-    ],
-    [
-     "1-0",
-     0.0965
-    ],
-    [
-     "2-1",
-     0.0872
-    ]
-   ],
-   "elo": [
-    1522,
-    1583
-   ],
-   "form": [
-    1.2,
-    1.6
-   ],
-   "sharp_odds": {
-    "home": 1.92,
-    "away": 3.94,
-    "draw": 3.97
-   },
-   "sharp_totals": {
-    "over": 1.63,
-    "under": 2.4
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 1.45,
-    "away": 2.98
-   },
-   "ah": {
-    "line": 0.0,
-    "home": 0.5583,
-    "away": 0.4417,
-    "fair_home": 1.79,
-    "fair_away": 2.26
-   },
-   "briefing": "L'Athletic Bilbao et le Betis s'affrontent pour consolider leur place dans le haut du tableau de la Liga. Tactiquement, la rencontre devrait être fermée, les deux équipes misant principalement sur une organisation défensive solide et un bloc médian compact pour contrôler les transitions adverses."
-  },
-  {
-   "league": "P1",
-   "home": "Famalicao",
-   "away": "Porto",
-   "kickoff": "2026-12-21",
-   "p": {
-    "home": 0.1174,
-    "draw": 0.1845,
-    "away": 0.6981
-   },
-   "xg": {
-    "home": 0.94,
-    "away": 1.41
-   },
-   "fair": {
-    "home": 8.52,
-    "draw": 5.42,
-    "away": 1.43
-   },
-   "ou25": {
-    "over": 0.583,
-    "under": 0.417,
-    "fair_over": 1.72,
-    "fair_under": 2.4
-   },
-   "btts": 0.5027,
-   "scores": [
-    [
-     "0-2",
-     0.1147
-    ],
-    [
-     "0-1",
-     0.1117
-    ],
-    [
-     "1-2",
-     0.1011
-    ]
-   ],
-   "elo": [
-    1542,
-    1757
-   ],
-   "form": [
-    1.4,
-    2.6
-   ],
-   "sharp_odds": {
-    "home": 9.22,
-    "away": 1.37,
-    "draw": 5.14
-   },
-   "sharp_totals": {
-    "over": 1.85,
-    "under": 2.04
-   },
-   "sharp_handicap": {
-    "line": 0.25,
-    "home": 4.45,
-    "away": 1.23
-   },
-   "ah": {
-    "line": 0.25,
-    "home": 0.2558,
-    "away": 0.7442,
-    "fair_home": 3.91,
-    "fair_away": 1.34
-   }
-  },
-  {
    "league": "P1",
    "home": "Sp Braga",
    "away": "Academico Viseu",
    "kickoff": "2026-12-22",
    "p": {
-    "home": 0.6172,
-    "draw": 0.2366,
-    "away": 0.1462
+    "home": 0.5869,
+    "draw": 0.2358,
+    "away": 0.1772
    },
    "xg": {
-    "home": 1.68,
-    "away": 1.06
+    "home": 1.67,
+    "away": 1.07
    },
    "fair": {
-    "home": 1.62,
-    "draw": 4.23,
-    "away": 6.84
+    "home": 1.7,
+    "draw": 4.24,
+    "away": 5.64
    },
    "ou25": {
-    "over": 0.5331,
-    "under": 0.4669,
-    "fair_over": 1.88,
-    "fair_under": 2.14
+    "over": 0.5254,
+    "under": 0.4746,
+    "fair_over": 1.9,
+    "fair_under": 2.11
    },
-   "btts": 0.5216,
+   "btts": 0.5174,
    "scores": [
     [
      "1-0",
-     0.1179
+     0.1141
     ],
     [
      "1-1",
-     0.1124
+     0.1121
     ],
     [
      "2-0",
-     0.1088
+     0.1046
     ]
    ],
    "elo": [
@@ -436,24 +85,24 @@
    ],
    "sharp_odds": {
     "home": 1.4,
-    "away": 7.7,
-    "draw": 4.7
+    "away": 8.21,
+    "draw": 4.86
    },
    "sharp_totals": {
     "over": 1.75,
-    "under": 2.12
+    "under": 2.15
    },
    "sharp_handicap": {
     "line": -0.25,
-    "home": 1.27,
-    "away": 3.93
+    "home": 1.26,
+    "away": 4.07
    },
    "ah": {
     "line": -0.25,
-    "home": 0.6763,
-    "away": 0.3237,
-    "fair_home": 1.48,
-    "fair_away": 3.09
+    "home": 0.6459,
+    "away": 0.3541,
+    "fair_home": 1.55,
+    "fair_away": 2.82
    }
   },
   {
@@ -462,96 +111,70 @@
    "away": "AEK",
    "kickoff": "2026-12-23",
    "p": {
-    "home": 0.3713,
-    "draw": 0.3758,
-    "away": 0.2529
+    "home": 0.4636,
+    "draw": 0.315,
+    "away": 0.2214
    },
    "xg": {
-    "home": 1.17,
-    "away": 0.99
+    "home": 1.18,
+    "away": 0.97
    },
    "fair": {
-    "home": 2.69,
-    "draw": 2.66,
-    "away": 3.95
+    "home": 2.16,
+    "draw": 3.18,
+    "away": 4.52
    },
    "ou25": {
-    "over": 0.4219,
-    "under": 0.5781,
-    "fair_over": 2.37,
-    "fair_under": 1.73
+    "over": 0.4175,
+    "under": 0.5825,
+    "fair_over": 2.4,
+    "fair_under": 1.72
    },
-   "btts": 0.531,
+   "btts": 0.485,
    "scores": [
     [
      "1-1",
-     0.1773
-    ],
-    [
-     "0-0",
-     0.1142
+     0.1478
     ],
     [
      "1-0",
-     0.0975
+     0.1254
+    ],
+    [
+     "0-0",
+     0.1063
     ]
    ],
    "elo": [
-    1710,
-    1704
+    1715,
+    1701
    ],
    "form": [
     2.6,
-    3.0
+    2.6
    ],
    "sharp_odds": {
-    "home": 1.9,
-    "away": 3.91,
-    "draw": 3.65
+    "home": 1.82,
+    "away": 4.17,
+    "draw": 3.75
    },
    "sharp_totals": {
-    "over": 1.92,
-    "under": 1.9
+    "over": 1.89,
+    "under": 1.93
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.41,
-    "away": 2.93
+    "home": 1.36,
+    "away": 3.15
    },
    "ah": {
     "line": 0.0,
-    "home": 0.5592,
-    "away": 0.4408,
-    "fair_home": 1.79,
-    "fair_away": 2.27
+    "home": 0.6211,
+    "away": 0.3789,
+    "fair_home": 1.61,
+    "fair_away": 2.64
    }
   }
  ],
- "bets": [
-  {
-   "league": "SP1",
-   "home": "Ath Bilbao",
-   "away": "Betis",
-   "kickoff": "2026-12-21",
-   "market": "OU25",
-   "selection": "under",
-   "line": 2.5,
-   "label": "Moins de 2,5 buts",
-   "price": 2.4,
-   "p_model": 0.5066,
-   "p_fair": 0.432,
-   "p_sharp": 0.3999,
-   "edge": 0.0367,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 2.98,
-   "kelly_full": 0.0263,
-   "bet_id": "c23b3f77809d20",
-   "created_at": "2026-12-21T13:15:51+00:00",
-   "status": "open",
-   "pnl": 0.0
-  }
- ]
+ "bets": []
 }
