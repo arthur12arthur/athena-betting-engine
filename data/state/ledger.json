@@ -1,7 +1,7 @@
 {
  "created_at": "2026-10-31T22:34:55+00:00",
  "initial_bankroll": 1000.0,
- "bankroll": 1021.04,
+ "bankroll": 1029.93,
  "bets": [
   {
    "league": "D1",
@@ -5893,9 +5893,13 @@
    "kelly_full": 0.0334,
    "bet_id": "0801006f10e876",
    "created_at": "2026-12-17T21:22:33+00:00",
-   "status": "open",
-   "pnl": 0.0,
-   "closing_price": 3.9
+   "status": "won",
+   "pnl": 11.35,
+   "closing_price": 3.9,
+   "settled_at": "2026-12-21T13:14:13+00:00",
+   "bankroll_after": 1032.39,
+   "result": "2-2",
+   "clv": 0.02051
   },
   {
    "league": "T1",
@@ -6187,9 +6191,13 @@
    "kelly_full": 0.0216,
    "bet_id": "21294b1fcf546c",
    "created_at": "2026-12-18T11:30:09+00:00",
-   "status": "open",
-   "pnl": 0.0,
-   "closing_price": 3.07
+   "status": "lost",
+   "pnl": -2.46,
+   "closing_price": 3.07,
+   "settled_at": "2026-12-21T13:14:13+00:00",
+   "bankroll_after": 1029.93,
+   "result": "2-2",
+   "clv": -0.11075
   },
   {
    "league": "N1",
@@ -6664,6 +6672,32 @@
    "kelly_full": 0.0251,
    "bet_id": "aaf65b08dad6d3",
    "created_at": "2026-12-20T20:38:05+00:00",
+   "status": "open",
+   "pnl": 0.0,
+   "closing_price": 3.65
+  },
+  {
+   "league": "SP1",
+   "home": "Ath Bilbao",
+   "away": "Betis",
+   "kickoff": "2026-12-21",
+   "market": "OU25",
+   "selection": "under",
+   "line": 2.5,
+   "label": "Moins de 2,5 buts",
+   "price": 2.4,
+   "p_model": 0.5066,
+   "p_fair": 0.432,
+   "p_sharp": 0.3999,
+   "edge": 0.0367,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 2.98,
+   "kelly_full": 0.0263,
+   "bet_id": "c23b3f77809d20",
+   "created_at": "2026-12-21T13:15:51+00:00",
    "status": "open",
    "pnl": 0.0
   }
@@ -7460,6 +7494,14 @@
   {
    "ts": "2026-12-20T20:36:43+00:00",
    "bankroll": 1021.04
+  },
+  {
+   "ts": "2026-12-21T13:14:13+00:00",
+   "bankroll": 1032.39
+  },
+  {
+   "ts": "2026-12-21T13:14:13+00:00",
+   "bankroll": 1029.93
   }
  ],
  "runs": [
@@ -8019,6 +8061,14 @@
    "settled": 1,
    "telegram": false,
    "duration_s": 91.9
+  },
+  {
+   "ts": "2026-12-21T13:15:52+00:00",
+   "fixtures": 7,
+   "bets": 1,
+   "settled": 2,
+   "telegram": false,
+   "duration_s": 106.7
   }
  ]
 }

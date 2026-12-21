@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T20:38:08+00:00",
+ "generated_at": "2026-12-21T13:15:52+00:00",
  "model": {
-  "version": "athena-1.0-20261220",
-  "trained_at": "2026-12-20T20:36:58.109243",
+  "version": "athena-1.0-20261221",
+  "trained_at": "2026-12-21T13:14:35.848131",
   "w_dc": 0.25,
   "temperature": 0.878,
   "calibration": {
@@ -84,18 +84,18 @@
     2.2
    ],
    "sharp_odds": {
-    "home": 1.51,
-    "away": 6.21,
-    "draw": 4.64
+    "home": 1.55,
+    "away": 6.13,
+    "draw": 4.44
    },
    "sharp_totals": {
-    "over": 1.68,
-    "under": 2.25
+    "over": 1.8,
+    "under": 2.09
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.2,
-    "away": 4.92
+    "home": 1.21,
+    "away": 4.78
    },
    "ah": {
     "line": 0.0,
@@ -154,25 +154,25 @@
     3.0
    ],
    "sharp_odds": {
-    "home": 17.93,
-    "away": 1.12,
-    "draw": 10.54
+    "home": 24.18,
+    "away": 1.1,
+    "draw": 11.15
    },
    "sharp_totals": {
-    "over": 1.26,
-    "under": 3.83
+    "over": 1.21,
+    "under": 4.35
    },
    "sharp_handicap": {
-    "line": 1.5,
-    "home": 3.15,
-    "away": 1.37
+    "line": 1.75,
+    "home": 3.35,
+    "away": 1.33
    },
    "ah": {
-    "line": 1.5,
-    "home": 0.4003,
-    "away": 0.5997,
-    "fair_home": 2.5,
-    "fair_away": 1.67
+    "line": 1.75,
+    "home": 0.4556,
+    "away": 0.5444,
+    "fair_home": 2.2,
+    "fair_away": 1.84
    }
   },
   {
@@ -224,18 +224,18 @@
     1.8
    ],
    "sharp_odds": {
-    "home": 2.1,
-    "away": 3.37,
-    "draw": 3.87
+    "home": 2.09,
+    "away": 3.51,
+    "draw": 3.82
    },
    "sharp_totals": {
-    "over": 1.55,
-    "under": 2.55
+    "over": 1.6,
+    "under": 2.46
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.57,
-    "away": 2.53
+    "home": 1.55,
+    "away": 2.62
    },
    "ah": {
     "line": 0.0,
@@ -294,18 +294,18 @@
     1.6
    ],
    "sharp_odds": {
-    "home": 1.91,
-    "away": 3.87,
-    "draw": 4.01
+    "home": 1.92,
+    "away": 3.94,
+    "draw": 3.97
    },
    "sharp_totals": {
-    "over": 1.68,
-    "under": 2.28
+    "over": 1.63,
+    "under": 2.4
    },
    "sharp_handicap": {
     "line": 0.0,
     "home": 1.45,
-    "away": 2.94
+    "away": 2.98
    },
    "ah": {
     "line": 0.0,
@@ -313,7 +313,8 @@
     "away": 0.4417,
     "fair_home": 1.79,
     "fair_away": 2.26
-   }
+   },
+   "briefing": "L'Athletic Bilbao et le Betis s'affrontent pour consolider leur place dans le haut du tableau de la Liga. Tactiquement, la rencontre devrait être fermée, les deux équipes misant principalement sur une organisation défensive solide et un bloc médian compact pour contrôler les transitions adverses."
   },
   {
    "league": "P1",
@@ -364,18 +365,18 @@
     2.6
    ],
    "sharp_odds": {
-    "home": 7.49,
-    "away": 1.41,
-    "draw": 4.67
+    "home": 9.22,
+    "away": 1.37,
+    "draw": 5.14
    },
    "sharp_totals": {
-    "over": 1.87,
-    "under": 1.99
+    "over": 1.85,
+    "under": 2.04
    },
    "sharp_handicap": {
     "line": 0.25,
-    "home": 3.85,
-    "away": 1.27
+    "home": 4.45,
+    "away": 1.23
    },
    "ah": {
     "line": 0.25,
@@ -440,12 +441,12 @@
    },
    "sharp_totals": {
     "over": 1.75,
-    "under": 2.11
+    "under": 2.12
    },
    "sharp_handicap": {
     "line": -0.25,
-    "home": 1.26,
-    "away": 3.9
+    "home": 1.27,
+    "away": 3.93
    },
    "ah": {
     "line": -0.25,
@@ -504,18 +505,18 @@
     3.0
    ],
    "sharp_odds": {
-    "home": 1.94,
-    "away": 3.7,
-    "draw": 3.69
+    "home": 1.9,
+    "away": 3.91,
+    "draw": 3.65
    },
    "sharp_totals": {
-    "over": 1.84,
-    "under": 1.98
+    "over": 1.92,
+    "under": 1.9
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.45,
-    "away": 2.78
+    "home": 1.41,
+    "away": 2.93
    },
    "ah": {
     "line": 0.0,
@@ -523,33 +524,32 @@
     "away": 0.4408,
     "fair_home": 1.79,
     "fair_away": 2.27
-   },
-   "briefing": "Ce derby athénien crucial pour le sommet de la Super League oppose deux prétendants aux premières places dans une lutte stratégique intense. La clé tactique résidera dans la capacité de l'Olympiakos à débloquer le bloc adverse face à un AEK solide et bien organisé."
+   }
   }
  ],
  "bets": [
   {
-   "league": "G1",
-   "home": "Olympiakos",
-   "away": "AEK",
-   "kickoff": "2026-12-23",
-   "market": "1X2",
-   "selection": "draw",
-   "line": null,
-   "label": "X (nul)",
-   "price": 3.69,
-   "p_model": 0.3758,
-   "p_fair": 0.2893,
-   "p_sharp": 0.2523,
-   "edge": 0.0677,
+   "league": "SP1",
+   "home": "Ath Bilbao",
+   "away": "Betis",
+   "kickoff": "2026-12-21",
+   "market": "OU25",
+   "selection": "under",
+   "line": 2.5,
+   "label": "Moins de 2,5 buts",
+   "price": 2.4,
+   "p_model": 0.5066,
+   "p_fair": 0.432,
+   "p_sharp": 0.3999,
+   "edge": 0.0367,
    "book": "pinnacle",
    "n_books": 0,
    "multi_book": false,
    "stake_scale": 0.5,
-   "stake": 2.82,
-   "kelly_full": 0.0251,
-   "bet_id": "aaf65b08dad6d3",
-   "created_at": "2026-12-20T20:38:05+00:00",
+   "stake": 2.98,
+   "kelly_full": 0.0263,
+   "bet_id": "c23b3f77809d20",
+   "created_at": "2026-12-21T13:15:51+00:00",
    "status": "open",
    "pnl": 0.0
   }

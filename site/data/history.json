@@ -1,9 +1,9 @@
 {
  "stats": {
-  "n": 473,
-  "hit_rate": 0.5074,
-  "logloss": 1.01753,
-  "brier": 0.60855,
+  "n": 474,
+  "hit_rate": 0.5063,
+  "logloss": 1.01755,
+  "brier": 0.60859,
   "n_total": 556,
   "by_league": [
    {
@@ -18,8 +18,8 @@
    },
    {
     "league": "I1",
-    "n": 42,
-    "hit_rate": 0.5952
+    "n": 43,
+    "hit_rate": 0.5814
    },
    {
     "league": "SP1",
@@ -69,10 +69,10 @@
   ]
  },
  "stats_30d": {
-  "n": 403,
-  "hit_rate": 0.4938,
-  "logloss": 1.02733,
-  "brier": 0.61533,
+  "n": 400,
+  "hit_rate": 0.495,
+  "logloss": 1.02172,
+  "brier": 0.61152,
   "n_total": 556,
   "by_league": [
    {
@@ -87,16 +87,16 @@
    },
    {
     "league": "SP1",
-    "n": 36,
-    "hit_rate": 0.4722
-   },
-   {
-    "league": "T1",
-    "n": 34,
-    "hit_rate": 0.5882
+    "n": 35,
+    "hit_rate": 0.4857
    },
    {
     "league": "I1",
+    "n": 35,
+    "hit_rate": 0.5714
+   },
+   {
+    "league": "T1",
     "n": 34,
     "hit_rate": 0.5882
    },
@@ -107,8 +107,8 @@
    },
    {
     "league": "D1",
-    "n": 32,
-    "hit_rate": 0.5625
+    "n": 31,
+    "hit_rate": 0.5806
    },
    {
     "league": "N1",
@@ -116,14 +116,14 @@
     "hit_rate": 0.5185
    },
    {
-    "league": "F1",
+    "league": "P1",
     "n": 26,
     "hit_rate": 0.3846
    },
    {
-    "league": "P1",
-    "n": 26,
-    "hit_rate": 0.3846
+    "league": "F1",
+    "n": 25,
+    "hit_rate": 0.4
    },
    {
     "league": "G1",
@@ -132,12 +132,33 @@
    },
    {
     "league": "B1",
-    "n": 18,
-    "hit_rate": 0.5
+    "n": 17,
+    "hit_rate": 0.4706
    }
   ]
  },
  "recent": [
+  {
+   "pred_id": "c374ec1334dd09",
+   "league": "I1",
+   "kickoff": "2026-12-20",
+   "home": "Atalanta",
+   "away": "Napoli",
+   "p": {
+    "home": 0.3698,
+    "draw": 0.3578,
+    "away": 0.2724
+   },
+   "xg": {
+    "home": 1.29,
+    "away": 1.19
+   },
+   "created_at": "2026-12-17T11:49:30+00:00",
+   "result": "2-2",
+   "outcome": "draw",
+   "hit": false,
+   "settled_at": "2026-12-21T13:14:13+00:00"
+  },
   {
    "pred_id": "b9440bfbb59479",
    "league": "P1",
@@ -2636,27 +2657,6 @@
    "outcome": "away",
    "hit": false,
    "settled_at": "2026-12-12T20:53:41+00:00"
-  },
-  {
-   "pred_id": "f3344b5e730209",
-   "league": "E1",
-   "kickoff": "2026-12-12",
-   "home": "Preston",
-   "away": "Middlesbrough",
-   "p": {
-    "home": 0.2339,
-    "draw": 0.2326,
-    "away": 0.5335
-   },
-   "xg": {
-    "home": 1.26,
-    "away": 1.42
-   },
-   "created_at": "2026-12-09T19:09:10+00:00",
-   "result": "1-3",
-   "outcome": "away",
-   "hit": true,
-   "settled_at": "2026-12-16T01:23:05+00:00"
   }
  ],
  "by_league": [
@@ -2672,8 +2672,8 @@
   },
   {
    "league": "I1",
-   "n": 42,
-   "hit_rate": 0.5952
+   "n": 43,
+   "hit_rate": 0.5814
   },
   {
    "league": "SP1",
