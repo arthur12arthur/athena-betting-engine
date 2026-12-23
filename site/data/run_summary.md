@@ -1,10 +1,10 @@
-## 🏛️ ATHENA — exécution du 22/12/2026 22:12 UTC
+## 🏛️ ATHENA — exécution du 23/12/2026 12:31 UTC
 
-**Bankroll papier : 1014.73 u** (+14.73 u · ROI +1.25 %) · 231 paris réglés · 2 en cours · modèle `athena-1.0-20261222`
+**Bankroll papier : 1014.73 u** (+14.73 u · ROI +1.25 %) · 231 paris réglés · 2 en cours · modèle `athena-1.0-20261223`
 
 | Indicateur | Valeur |
 |---|---|
-| Matchs analysés | 1 |
+| Matchs analysés | 30 |
 | Value bets placés | 0 |
 | Paris réglés ce run | 0 |
 | Exposition ouverte | 7.09 u |
@@ -21,4 +21,4 @@
   - I1 : 45 matchs, 55.6 % de bons pronostics
   - D1 : 43 matchs, 60.5 % de bons pronostics
 
-_durée 87 s · aucune mise réelle · 18+_
+_durée 125 s · aucune mise réelle · 18+_
