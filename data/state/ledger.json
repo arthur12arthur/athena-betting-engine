@@ -6903,7 +6903,7 @@
    "created_at": "2026-12-23T22:01:31+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.24
+   "closing_price": 2.2
   },
   {
    "league": "E0",
@@ -6929,7 +6929,7 @@
    "created_at": "2026-12-23T22:01:31+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.15
+   "closing_price": 3.14
   },
   {
    "league": "E1",
@@ -6981,7 +6981,7 @@
    "created_at": "2026-12-23T22:01:31+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.16
+   "closing_price": 4.19
   },
   {
    "league": "E1",
@@ -7006,7 +7006,8 @@
    "bet_id": "82b38fce0315ae",
    "created_at": "2026-12-24T12:40:20+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 4.35
   },
   {
    "league": "E1",
@@ -7031,7 +7032,8 @@
    "bet_id": "7cff66e8f1dfb3",
    "created_at": "2026-12-24T12:40:20+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 2.15
   },
   {
    "league": "E1",
@@ -7056,7 +7058,8 @@
    "bet_id": "9834b62e334c16",
    "created_at": "2026-12-24T12:40:20+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 2.78
   },
   {
    "league": "E1",
@@ -7080,6 +7083,82 @@
    "kelly_full": 0.0376,
    "bet_id": "8ada4d373d0ec8",
    "created_at": "2026-12-24T12:40:20+00:00",
+   "status": "open",
+   "pnl": 0.0,
+   "closing_price": 1.893
+  },
+  {
+   "league": "E0",
+   "home": "Coventry",
+   "away": "Chelsea",
+   "kickoff": "2026-12-27",
+   "market": "1X2",
+   "selection": "home",
+   "line": null,
+   "label": "1 (domicile)",
+   "price": 4.73,
+   "p_model": 0.3038,
+   "p_fair": 0.2313,
+   "p_sharp": 0.2002,
+   "edge": 0.0939,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 2.83,
+   "kelly_full": 0.0252,
+   "bet_id": "0ca2d956fd1cb5",
+   "created_at": "2026-12-24T22:05:26+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "B1",
+   "home": "Genk",
+   "away": "Lommel SK",
+   "kickoff": "2026-12-27",
+   "market": "OU25",
+   "selection": "under",
+   "line": 2.5,
+   "label": "Moins de 2,5 buts",
+   "price": 2.91,
+   "p_model": 0.475,
+   "p_fair": 0.3603,
+   "p_sharp": 0.3112,
+   "edge": 0.0485,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 2.85,
+   "kelly_full": 0.0254,
+   "bet_id": "09f5606fa30434",
+   "created_at": "2026-12-24T22:05:26+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "B1",
+   "home": "Gent",
+   "away": "Antwerp",
+   "kickoff": "2026-12-27",
+   "market": "1X2",
+   "selection": "draw",
+   "line": null,
+   "label": "X (nul)",
+   "price": 3.98,
+   "p_model": 0.3205,
+   "p_fair": 0.2593,
+   "p_sharp": 0.2331,
+   "edge": 0.032,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 1.21,
+   "kelly_full": 0.0107,
+   "bet_id": "dea9993c10eecc",
+   "created_at": "2026-12-24T22:05:26+00:00",
    "status": "open",
    "pnl": 0.0
   }
@@ -8631,6 +8710,14 @@
    "settled": 1,
    "telegram": false,
    "duration_s": 154.8
+  },
+  {
+   "ts": "2026-12-24T22:05:29+00:00",
+   "fixtures": 39,
+   "bets": 3,
+   "settled": 0,
+   "telegram": false,
+   "duration_s": 122.6
   }
  ]
 }

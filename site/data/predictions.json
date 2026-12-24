@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T12:40:24+00:00",
+ "generated_at": "2026-12-24T22:05:29+00:00",
  "model": {
   "version": "athena-1.0-20261224",
-  "trained_at": "2026-12-24T12:39:07.643918",
+  "trained_at": "2026-12-24T22:04:04.669947",
   "w_dc": 0.15,
   "temperature": 0.913,
   "calibration": {
@@ -84,18 +84,18 @@
     1.0
    ],
    "sharp_odds": {
-    "home": 1.38,
-    "away": 6.66,
-    "draw": 5.5
+    "home": 1.35,
+    "away": 7.23,
+    "draw": 5.73
    },
    "sharp_totals": {
-    "over": 1.36,
-    "under": 3.15
+    "over": 1.34,
+    "under": 3.23
    },
    "sharp_handicap": {
     "line": -0.5,
-    "home": 1.37,
-    "away": 3.11
+    "home": 1.34,
+    "away": 3.3
    },
    "ah": {
     "line": -0.5,
@@ -154,18 +154,18 @@
     2.0
    ],
    "sharp_odds": {
-    "home": 2.24,
-    "away": 3.32,
-    "draw": 3.53
+    "home": 2.2,
+    "away": 3.38,
+    "draw": 3.57
    },
    "sharp_totals": {
-    "over": 1.92,
-    "under": 1.97
+    "over": 1.89,
+    "under": 2.0
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.62,
-    "away": 2.42
+    "home": 1.6,
+    "away": 2.48
    },
    "ah": {
     "line": 0.0,
@@ -224,13 +224,13 @@
     1.2
    ],
    "sharp_odds": {
-    "home": 2.3,
-    "away": 2.93,
-    "draw": 3.68
+    "home": 2.29,
+    "away": 2.91,
+    "draw": 3.75
    },
    "sharp_totals": {
-    "over": 1.67,
-    "under": 2.23
+    "over": 1.61,
+    "under": 2.32
    },
    "sharp_handicap": {
     "line": 0.0,
@@ -575,17 +575,17 @@
    ],
    "sharp_odds": {
     "home": 1.2,
-    "away": 11.59,
-    "draw": 7.33
+    "away": 11.63,
+    "draw": 7.36
    },
    "sharp_totals": {
     "over": 1.31,
-    "under": 3.37
+    "under": 3.4
    },
    "sharp_handicap": {
     "line": -1.0,
     "home": 1.25,
-    "away": 3.9
+    "away": 3.92
    },
    "ah": {
     "line": -1.0,
@@ -663,8 +663,7 @@
     "away": 0.4227,
     "fair_home": 1.73,
     "fair_away": 2.37
-   },
-   "briefing": "Ce duel de Championship oppose Wolverhampton à Swansea dans une période traditionnellement intense du calendrier anglais. Tactiquement, la rencontre devrait se disputer âprement au milieu de terrain entre des Wolves dominateurs dans la possession et des Swans bien organisés en transition."
+   }
   },
   {
    "league": "E1",
@@ -785,18 +784,18 @@
     2.0
    ],
    "sharp_odds": {
-    "home": 2.3,
-    "away": 3.54,
-    "draw": 3.02
+    "home": 2.26,
+    "away": 3.64,
+    "draw": 3.04
    },
    "sharp_totals": {
-    "over": 2.52,
+    "over": 2.51,
     "under": 1.53
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.57,
-    "away": 2.45
+    "home": 1.55,
+    "away": 2.52
    },
    "ah": {
     "line": 0.0,
@@ -855,18 +854,18 @@
     0.0
    ],
    "sharp_odds": {
-    "home": 1.69,
-    "away": 4.72,
-    "draw": 4.03
+    "home": 1.66,
+    "away": 4.9,
+    "draw": 4.06
    },
    "sharp_totals": {
-    "over": 1.72,
-    "under": 2.14
+    "over": 1.71,
+    "under": 2.15
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.29,
-    "away": 3.63
+    "home": 1.27,
+    "away": 3.78
    },
    "ah": {
     "line": 0.0,
@@ -874,8 +873,7 @@
     "away": 0.3693,
     "fair_home": 1.59,
     "fair_away": 2.71
-   },
-   "briefing": "Ce duel de Championship oppose deux équipes en quête de stabilité dans le ventre mou du classement. Tactiquement, les confrontations directes et les statistiques de buts attendus suggèrent un match fermé, marqué par des blocs défensifs prudents et peu d'espaces concédés."
+   }
   },
   {
    "league": "E1",
@@ -996,9 +994,9 @@
     2.0
    ],
    "sharp_odds": {
-    "home": 4.07,
+    "home": 4.1,
     "away": 1.96,
-    "draw": 3.4
+    "draw": 3.39
    },
    "sharp_totals": {
     "over": 2.24,
@@ -1006,7 +1004,7 @@
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 2.96,
+    "home": 2.98,
     "away": 1.41
    },
    "ah": {
@@ -1085,8 +1083,7 @@
     "away": 0.7255,
     "fair_home": 3.64,
     "fair_away": 1.38
-   },
-   "briefing": "Southampton se déplace à Charlton pour ce traditionnel Boxing Day de Championship avec l'ambition de conforter ses ambitions dans le haut de tableau face à des Addicks en quête de points précieux pour le maintien. Tacticalement, la rencontre devrait voir Southampton monopoliser le ballon face à un bloc compact de Charlton, qui cherchera à exploiter la moindre transition rapide."
+   }
   },
   {
    "league": "E1",
@@ -1156,8 +1153,7 @@
     "away": 0.4624,
     "fair_home": 1.86,
     "fair_away": 2.16
-   },
-   "briefing": "Ce duel de Championship oppose deux formations proches au classement dans un contexte traditionnellement intense de Boxing Day. Tactiquement, l'affrontement devrait se jouer sur la solidité des blocs défensifs et la gestion des duels aériens, limitant naturellement les espaces dans les Trente derniers mètres."
+   }
   },
   {
    "league": "E1",
@@ -1279,17 +1275,17 @@
    ],
    "sharp_odds": {
     "home": 2.3,
-    "away": 3.15,
-    "draw": 3.59
+    "away": 3.14,
+    "draw": 3.61
    },
    "sharp_totals": {
-    "over": 1.77,
-    "under": 2.14
+    "over": 1.75,
+    "under": 2.17
    },
    "sharp_handicap": {
     "line": 0.0,
     "home": 1.68,
-    "away": 2.31
+    "away": 2.3
    },
    "ah": {
     "line": 0.0,
@@ -1348,18 +1344,18 @@
     1.6
    ],
    "sharp_odds": {
-    "home": 4.69,
-    "away": 1.7,
-    "draw": 4.3
+    "home": 4.7,
+    "away": 1.69,
+    "draw": 4.33
    },
    "sharp_totals": {
-    "over": 1.63,
-    "under": 2.38
+    "over": 1.61,
+    "under": 2.41
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 3.63,
-    "away": 1.32
+    "home": 3.64,
+    "away": 1.31
    },
    "ah": {
     "line": 0.0,
@@ -1418,17 +1414,17 @@
     1.6
    ],
    "sharp_odds": {
-    "home": 4.16,
+    "home": 4.19,
     "away": 1.9,
-    "draw": 3.75
+    "draw": 3.73
    },
    "sharp_totals": {
-    "over": 1.84,
-    "under": 2.04
+    "over": 1.86,
+    "under": 2.01
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 3.1,
+    "home": 3.12,
     "away": 1.41
    },
    "ah": {
@@ -1489,12 +1485,12 @@
    ],
    "sharp_odds": {
     "home": 1.9,
-    "away": 4.53,
-    "draw": 3.5
+    "away": 4.54,
+    "draw": 3.48
    },
    "sharp_totals": {
-    "over": 2.18,
-    "under": 1.74
+    "over": 2.2,
+    "under": 1.72
    },
    "sharp_handicap": {
     "line": 0.0,
@@ -1698,18 +1694,18 @@
     0.6
    ],
    "sharp_odds": {
-    "home": 1.89,
-    "away": 3.72,
-    "draw": 3.97
+    "home": 1.95,
+    "away": 3.54,
+    "draw": 3.94
    },
    "sharp_totals": {
     "over": 1.55,
-    "under": 2.48
+    "under": 2.47
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.44,
-    "away": 2.85
+    "home": 1.48,
+    "away": 2.7
    },
    "ah": {
     "line": 0.0,
@@ -1768,7 +1764,7 @@
     1.6
    ],
    "sharp_odds": {
-    "home": 5.95,
+    "home": 5.98,
     "away": 1.54,
     "draw": 4.56
    },
@@ -1778,7 +1774,7 @@
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 4.68,
+    "home": 4.7,
     "away": 1.22
    },
    "ah": {
@@ -1978,18 +1974,18 @@
     2.6
    ],
    "sharp_odds": {
-    "home": 5.76,
-    "away": 1.53,
-    "draw": 4.46
+    "home": 5.87,
+    "away": 1.51,
+    "draw": 4.5
    },
    "sharp_totals": {
     "over": 1.64,
-    "under": 2.28
+    "under": 2.29
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 4.56,
-    "away": 1.21
+    "home": 4.66,
+    "away": 1.2
    },
    "ah": {
     "line": 0.0,
@@ -2106,16 +2102,16 @@
    "sharp_odds": {
     "home": 3.84,
     "away": 1.89,
-    "draw": 4.11
+    "draw": 4.12
    },
    "sharp_totals": {
     "over": 1.56,
-    "under": 2.52
+    "under": 2.53
    },
    "sharp_handicap": {
     "line": 0.0,
     "home": 2.94,
-    "away": 1.45
+    "away": 1.44
    },
    "ah": {
     "line": 0.0,
@@ -2313,13 +2309,28 @@
     0.8,
     1.4
    ],
+   "sharp_odds": {
+    "home": 4.73,
+    "away": 1.68,
+    "draw": 4.44
+   },
+   "sharp_totals": {
+    "over": 1.57,
+    "under": 2.51
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 3.7,
+    "away": 1.31
+   },
    "ah": {
     "line": 0.0,
     "home": 0.4436,
     "away": 0.5564,
     "fair_home": 2.25,
     "fair_away": 1.8
-   }
+   },
+   "briefing": "Ce duel de Premier League oppose Coventry à Chelsea dans un contexte de championnat intense où chaque point compte pour la hiérarchie. Tactiquement, la clé résistera dans la capacité de Coventry à contenir le bloc haut des Blues tout en exploitant les espaces en transition rapide."
   },
   {
    "league": "B1",
@@ -2369,13 +2380,28 @@
     1.4,
     0.6
    ],
+   "sharp_odds": {
+    "home": 1.36,
+    "away": 7.36,
+    "draw": 5.51
+   },
+   "sharp_totals": {
+    "over": 1.41,
+    "under": 2.91
+   },
+   "sharp_handicap": {
+    "line": -0.5,
+    "home": 1.35,
+    "away": 3.25
+   },
    "ah": {
-    "line": 0.0,
-    "home": 0.5872,
-    "away": 0.4128,
-    "fair_home": 1.7,
-    "fair_away": 2.42
-   }
+    "line": -0.5,
+    "home": 0.418,
+    "away": 0.582,
+    "fair_home": 2.39,
+    "fair_away": 1.72
+   },
+   "briefing": "Ce derby limbourgeois en Pro League oppose Genk, engagé dans la course au sommet, à Lommel SK, qui cherche à bousculer la hiérarchie. Tactiquement, la rencontre devrait se disputer sur un rythme prudent, Genk cherchant à dominer la possession face à un bloc adverse compact et attentiste."
   },
   {
    "league": "P1",
@@ -2425,6 +2451,20 @@
     1.0,
     1.0
    ],
+   "sharp_odds": {
+    "home": 2.01,
+    "away": 3.78,
+    "draw": 3.5
+   },
+   "sharp_totals": {
+    "over": 2.04,
+    "under": 1.81
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 1.46,
+    "away": 2.77
+   },
    "ah": {
     "line": 0.0,
     "home": 0.7096,
@@ -2481,6 +2521,20 @@
     0.6,
     1.8
    ],
+   "sharp_odds": {
+    "home": 2.08,
+    "away": 3.52,
+    "draw": 3.76
+   },
+   "sharp_totals": {
+    "over": 1.65,
+    "under": 2.35
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 1.54,
+    "away": 2.62
+   },
    "ah": {
     "line": 0.0,
     "home": 0.5482,
@@ -2537,13 +2591,28 @@
     0.8,
     1.2
    ],
+   "sharp_odds": {
+    "home": 1.68,
+    "away": 4.87,
+    "draw": 3.98
+   },
+   "sharp_totals": {
+    "over": 1.79,
+    "under": 2.05
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 1.28,
+    "away": 3.73
+   },
    "ah": {
     "line": 0.0,
     "home": 0.6597,
     "away": 0.3403,
     "fair_home": 1.52,
     "fair_away": 2.94
-   }
+   },
+   "briefing": "La Gantoise et l'Antwerp s'affrontent en Pro League belge dans un duel direct pour le haut de tableau. Tactiquement, la rencontre se jouera sur la capacité gantoise à imposer son rythme face au bloc défensif compact et redoutable en transition des visiteurs."
   },
   {
    "league": "B1",
@@ -2593,6 +2662,20 @@
     0.2,
     1.6
    ],
+   "sharp_odds": {
+    "home": 3.02,
+    "away": 2.35,
+    "draw": 3.45
+   },
+   "sharp_totals": {
+    "over": 1.81,
+    "under": 2.03
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 2.2,
+    "away": 1.7
+   },
    "ah": {
     "line": 0.0,
     "home": 0.5158,
@@ -2649,113 +2732,102 @@
     1.0,
     1.8
    ],
+   "sharp_odds": {
+    "home": 7.47,
+    "away": 1.43,
+    "draw": 5.01
+   },
+   "sharp_totals": {
+    "over": 1.61,
+    "under": 2.42
+   },
+   "sharp_handicap": {
+    "line": 0.25,
+    "home": 3.91,
+    "away": 1.28
+   },
    "ah": {
-    "line": 0.0,
-    "home": 0.2407,
-    "away": 0.7593,
-    "fair_home": 4.15,
-    "fair_away": 1.32
+    "line": 0.25,
+    "home": 0.2826,
+    "away": 0.7174,
+    "fair_home": 3.54,
+    "fair_away": 1.39
    }
   }
  ],
  "bets": [
   {
-   "league": "E1",
-   "home": "Wolves",
-   "away": "Swansea",
-   "kickoff": "2026-12-26",
+   "league": "E0",
+   "home": "Coventry",
+   "away": "Chelsea",
+   "kickoff": "2026-12-27",
+   "market": "1X2",
+   "selection": "home",
+   "line": null,
+   "label": "1 (domicile)",
+   "price": 4.73,
+   "p_model": 0.3038,
+   "p_fair": 0.2313,
+   "p_sharp": 0.2002,
+   "edge": 0.0939,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 2.83,
+   "kelly_full": 0.0252,
+   "bet_id": "0ca2d956fd1cb5",
+   "created_at": "2026-12-24T22:05:26+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "B1",
+   "home": "Genk",
+   "away": "Lommel SK",
+   "kickoff": "2026-12-27",
+   "market": "OU25",
+   "selection": "under",
+   "line": 2.5,
+   "label": "Moins de 2,5 buts",
+   "price": 2.91,
+   "p_model": 0.475,
+   "p_fair": 0.3603,
+   "p_sharp": 0.3112,
+   "edge": 0.0485,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 2.85,
+   "kelly_full": 0.0254,
+   "bet_id": "09f5606fa30434",
+   "created_at": "2026-12-24T22:05:26+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "B1",
+   "home": "Gent",
+   "away": "Antwerp",
+   "kickoff": "2026-12-27",
    "market": "1X2",
    "selection": "draw",
    "line": null,
    "label": "X (nul)",
-   "price": 4.35,
-   "p_model": 0.3318,
-   "p_fair": 0.2471,
-   "p_sharp": 0.2107,
-   "edge": 0.0747,
+   "price": 3.98,
+   "p_model": 0.3205,
+   "p_fair": 0.2593,
+   "p_sharp": 0.2331,
+   "edge": 0.032,
    "book": "pinnacle",
    "n_books": 0,
    "multi_book": false,
    "stake_scale": 0.5,
-   "stake": 2.52,
-   "kelly_full": 0.0224,
-   "bet_id": "82b38fce0315ae",
-   "created_at": "2026-12-24T12:40:20+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "E1",
-   "home": "QPR",
-   "away": "Bristol City",
-   "kickoff": "2026-12-26",
-   "market": "OU25",
-   "selection": "under",
-   "line": 2.5,
-   "label": "Moins de 2,5 buts",
-   "price": 2.14,
-   "p_model": 0.6144,
-   "p_fair": 0.494,
-   "p_sharp": 0.4424,
-   "edge": 0.0572,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 5.64,
-   "kelly_full": 0.0501,
-   "bet_id": "7cff66e8f1dfb3",
-   "created_at": "2026-12-24T12:40:20+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "E1",
-   "home": "Cardiff",
-   "away": "Millwall",
-   "kickoff": "2026-12-26",
-   "market": "OU25",
-   "selection": "under",
-   "line": 2.5,
-   "label": "Moins de 2,5 buts",
-   "price": 2.78,
-   "p_model": 0.4876,
-   "p_fair": 0.376,
-   "p_sharp": 0.3282,
-   "edge": 0.0453,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 2.86,
-   "kelly_full": 0.0254,
-   "bet_id": "9834b62e334c16",
-   "created_at": "2026-12-24T12:40:20+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "E1",
-   "home": "Charlton",
-   "away": "Southampton",
-   "kickoff": "2026-12-26",
-   "market": "1X2",
-   "selection": "away",
-   "line": null,
-   "label": "2 (extérieur)",
-   "price": 1.893,
-   "p_model": 0.626,
-   "p_fair": 0.546,
-   "p_sharp": 0.5117,
-   "edge": 0.0335,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 4.23,
-   "kelly_full": 0.0376,
-   "bet_id": "8ada4d373d0ec8",
-   "created_at": "2026-12-24T12:40:20+00:00",
+   "stake": 1.21,
+   "kelly_full": 0.0107,
+   "bet_id": "dea9993c10eecc",
+   "created_at": "2026-12-24T22:05:26+00:00",
    "status": "open",
    "pnl": 0.0
   }

@@ -1,30 +1,23 @@
-## 🏛️ ATHENA — exécution du 24/12/2026 12:40 UTC
+## 🏛️ ATHENA — exécution du 24/12/2026 22:05 UTC
 
-**Bankroll papier : 1022.32 u** (+22.32 u · ROI +1.89 %) · 232 paris réglés · 11 en cours · modèle `athena-1.0-20261224`
+**Bankroll papier : 1022.32 u** (+22.32 u · ROI +1.89 %) · 232 paris réglés · 14 en cours · modèle `athena-1.0-20261224`
 
 | Indicateur | Valeur |
 |---|---|
 | Matchs analysés | 39 |
-| Value bets placés | 4 |
-| Paris réglés ce run | 1 |
-| Exposition ouverte | 35.40 u |
+| Value bets placés | 3 |
+| Paris réglés ce run | 0 |
+| Exposition ouverte | 42.29 u |
 | CLV moyen (cumulé) | +1.13 % |
 | Telegram | non configuré / désactivé |
-
-### ✅ Résultats réglés
-
-| Match | Score | Pari | Cote | Mise | P&L | Statut |
-|---|---|---|---|---|---|---|
-| Olympiakos – AEK | **1-1** | X (nul) | 3.69 | 2.82 u | +7.59 u | ✅ won |
 
 ### 🎯 Value bets du jour
 
 | Match | Coup d'envoi | Marché | Cote | Edge | Mise | Source |
 |---|---|---|---|---|---|---|
-| Wolves – Swansea | 2026-12-26 | X (nul) | **4.35** | +7.5 % | 2.52 u | sharp seul |
-| QPR – Bristol City | 2026-12-26 | Moins de 2,5 buts | **2.14** | +5.7 % | 5.64 u | sharp seul |
-| Cardiff – Millwall | 2026-12-26 | Moins de 2,5 buts | **2.78** | +4.5 % | 2.86 u | sharp seul |
-| Charlton – Southampton | 2026-12-26 | 2 (extérieur) | **1.89** | +3.4 % | 4.23 u | sharp seul |
+| Coventry – Chelsea | 2026-12-27 | 1 (domicile) | **4.73** | +9.4 % | 2.83 u | sharp seul |
+| Genk – Lommel SK | 2026-12-27 | Moins de 2,5 buts | **2.91** | +4.9 % | 2.85 u | sharp seul |
+| Gent – Antwerp | 2026-12-27 | X (nul) | **3.98** | +3.2 % | 1.21 u | sharp seul |
 
 ### 📈 Historique des pronostics
 
@@ -36,4 +29,4 @@
   - I1 : 45 matchs, 55.6 % de bons pronostics
   - D1 : 43 matchs, 60.5 % de bons pronostics
 
-_durée 155 s · aucune mise réelle · 18+_
+_durée 123 s · aucune mise réelle · 18+_
