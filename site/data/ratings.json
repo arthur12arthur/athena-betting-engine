@@ -2,119 +2,119 @@
  "B1": [
   {
    "team": "St. Gilloise",
-   "rating": 0.681,
-   "attack": 0.265,
-   "defense": 0.415
+   "rating": 0.676,
+   "attack": 0.257,
+   "defense": 0.419
   },
   {
    "team": "Club Brugge",
-   "rating": 0.662,
-   "attack": 0.423,
-   "defense": 0.24
+   "rating": 0.66,
+   "attack": 0.415,
+   "defense": 0.245
   },
   {
    "team": "Genk",
-   "rating": 0.222,
-   "attack": 0.127,
-   "defense": 0.096
+   "rating": 0.22,
+   "attack": 0.118,
+   "defense": 0.102
   },
   {
    "team": "Anderlecht",
-   "rating": 0.172,
-   "attack": 0.076,
-   "defense": 0.096
+   "rating": 0.171,
+   "attack": 0.069,
+   "defense": 0.102
   }
  ],
  "D1": [
   {
    "team": "Bayern Munich",
-   "rating": 0.861,
-   "attack": 0.612,
-   "defense": 0.249
+   "rating": 0.86,
+   "attack": 0.615,
+   "defense": 0.244
   },
   {
    "team": "Dortmund",
-   "rating": 0.457,
-   "attack": 0.214,
-   "defense": 0.243
+   "rating": 0.46,
+   "attack": 0.206,
+   "defense": 0.254
   },
   {
    "team": "Leverkusen",
    "rating": 0.408,
-   "attack": 0.252,
-   "defense": 0.157
+   "attack": 0.255,
+   "defense": 0.153
   },
   {
    "team": "RB Leipzig",
-   "rating": 0.286,
-   "attack": 0.182,
-   "defense": 0.104
+   "rating": 0.317,
+   "attack": 0.202,
+   "defense": 0.115
   }
  ],
  "E0": [
   {
    "team": "Arsenal",
-   "rating": 0.561,
-   "attack": 0.213,
-   "defense": 0.348
+   "rating": 0.571,
+   "attack": 0.217,
+   "defense": 0.354
   },
   {
    "team": "Man City",
-   "rating": 0.556,
-   "attack": 0.315,
-   "defense": 0.241
+   "rating": 0.542,
+   "attack": 0.312,
+   "defense": 0.23
   },
   {
    "team": "Liverpool",
    "rating": 0.292,
-   "attack": 0.194,
-   "defense": 0.098
+   "attack": 0.197,
+   "defense": 0.096
   },
   {
    "team": "Brighton",
    "rating": 0.245,
-   "attack": 0.16,
-   "defense": 0.085
+   "attack": 0.162,
+   "defense": 0.083
   }
  ],
  "E1": [
   {
    "team": "Leeds",
-   "rating": 0.316,
-   "attack": 0.169,
+   "rating": 0.314,
+   "attack": 0.167,
    "defense": 0.147
   },
   {
    "team": "Coventry",
    "rating": 0.284,
-   "attack": 0.187,
-   "defense": 0.097
+   "attack": 0.185,
+   "defense": 0.098
   },
   {
    "team": "Southampton",
-   "rating": 0.268,
-   "attack": 0.207,
-   "defense": 0.062
+   "rating": 0.277,
+   "attack": 0.217,
+   "defense": 0.06
   },
   {
-   "team": "West Ham",
-   "rating": 0.263,
-   "attack": 0.225,
-   "defense": 0.038
+   "team": "Ipswich",
+   "rating": 0.251,
+   "attack": 0.162,
+   "defense": 0.089
   }
  ],
  "F1": [
   {
    "team": "Paris SG",
-   "rating": 0.629,
-   "attack": 0.387,
+   "rating": 0.627,
+   "attack": 0.386,
    "defense": 0.241
   },
   {
    "team": "Lens",
-   "rating": 0.316,
-   "attack": 0.158,
-   "defense": 0.158
+   "rating": 0.32,
+   "attack": 0.161,
+   "defense": 0.16
   },
   {
    "team": "Lille",
@@ -124,191 +124,191 @@
   },
   {
    "team": "Marseille",
-   "rating": 0.284,
-   "attack": 0.229,
+   "rating": 0.283,
+   "attack": 0.228,
    "defense": 0.055
   }
  ],
  "G1": [
   {
    "team": "AEK",
-   "rating": 0.733,
-   "attack": 0.347,
-   "defense": 0.387
+   "rating": 0.771,
+   "attack": 0.373,
+   "defense": 0.398
   },
   {
    "team": "Olympiakos",
    "rating": 0.694,
-   "attack": 0.209,
-   "defense": 0.485
+   "attack": 0.207,
+   "defense": 0.487
   },
   {
    "team": "PAOK",
-   "rating": 0.591,
-   "attack": 0.39,
-   "defense": 0.201
+   "rating": 0.592,
+   "attack": 0.387,
+   "defense": 0.204
   },
   {
    "team": "Panathinaikos",
-   "rating": 0.506,
-   "attack": 0.249,
-   "defense": 0.256
+   "rating": 0.507,
+   "attack": 0.247,
+   "defense": 0.26
   }
  ],
  "I1": [
   {
    "team": "Inter",
-   "rating": 0.651,
-   "attack": 0.477,
-   "defense": 0.175
+   "rating": 0.649,
+   "attack": 0.472,
+   "defense": 0.177
   },
   {
    "team": "Roma",
-   "rating": 0.453,
-   "attack": 0.207,
-   "defense": 0.246
+   "rating": 0.446,
+   "attack": 0.221,
+   "defense": 0.226
   },
   {
    "team": "Como",
-   "rating": 0.343,
-   "attack": 0.176,
-   "defense": 0.167
+   "rating": 0.357,
+   "attack": 0.175,
+   "defense": 0.182
   },
   {
    "team": "Napoli",
-   "rating": 0.34,
-   "attack": 0.138,
-   "defense": 0.203
+   "rating": 0.336,
+   "attack": 0.153,
+   "defense": 0.183
   }
  ],
  "N1": [
   {
    "team": "PSV Eindhoven",
-   "rating": 0.725,
-   "attack": 0.541,
-   "defense": 0.184
+   "rating": 0.72,
+   "attack": 0.534,
+   "defense": 0.187
   },
   {
    "team": "Feyenoord",
-   "rating": 0.577,
-   "attack": 0.347,
-   "defense": 0.23
+   "rating": 0.574,
+   "attack": 0.341,
+   "defense": 0.234
   },
   {
    "team": "Ajax",
-   "rating": 0.426,
-   "attack": 0.239,
-   "defense": 0.188
+   "rating": 0.422,
+   "attack": 0.232,
+   "defense": 0.191
   },
   {
    "team": "Twente",
-   "rating": 0.33,
-   "attack": 0.124,
-   "defense": 0.207
+   "rating": 0.329,
+   "attack": 0.118,
+   "defense": 0.211
   }
  ],
  "P1": [
   {
    "team": "Sp Lisbon",
-   "rating": 0.812,
-   "attack": 0.549,
+   "rating": 0.813,
+   "attack": 0.55,
    "defense": 0.263
   },
   {
    "team": "Benfica",
-   "rating": 0.783,
+   "rating": 0.784,
    "attack": 0.494,
    "defense": 0.29
   },
   {
    "team": "Porto",
-   "rating": 0.7,
-   "attack": 0.325,
-   "defense": 0.376
+   "rating": 0.708,
+   "attack": 0.32,
+   "defense": 0.388
   },
   {
    "team": "Sp Braga",
-   "rating": 0.34,
-   "attack": 0.213,
-   "defense": 0.127
+   "rating": 0.342,
+   "attack": 0.214,
+   "defense": 0.128
   }
  ],
  "SC0": [
   {
    "team": "Celtic",
-   "rating": 0.762,
-   "attack": 0.463,
-   "defense": 0.299
+   "rating": 0.76,
+   "attack": 0.459,
+   "defense": 0.301
   },
   {
    "team": "Rangers",
-   "rating": 0.534,
-   "attack": 0.331,
-   "defense": 0.203
+   "rating": 0.557,
+   "attack": 0.341,
+   "defense": 0.216
   },
   {
    "team": "Hearts",
-   "rating": 0.325,
-   "attack": 0.174,
-   "defense": 0.151
+   "rating": 0.324,
+   "attack": 0.17,
+   "defense": 0.154
   },
   {
    "team": "Hibernian",
    "rating": 0.115,
-   "attack": 0.047,
-   "defense": 0.067
+   "attack": 0.044,
+   "defense": 0.071
   }
  ],
  "SP1": [
   {
    "team": "Barcelona",
-   "rating": 0.766,
-   "attack": 0.571,
-   "defense": 0.195
+   "rating": 0.763,
+   "attack": 0.57,
+   "defense": 0.193
   },
   {
    "team": "Real Madrid",
-   "rating": 0.582,
-   "attack": 0.352,
-   "defense": 0.23
+   "rating": 0.579,
+   "attack": 0.351,
+   "defense": 0.228
   },
   {
    "team": "Ath Madrid",
    "rating": 0.397,
-   "attack": 0.217,
-   "defense": 0.18
+   "attack": 0.209,
+   "defense": 0.188
   },
   {
    "team": "Villarreal",
-   "rating": 0.253,
-   "attack": 0.22,
-   "defense": 0.033
+   "rating": 0.259,
+   "attack": 0.225,
+   "defense": 0.034
   }
  ],
  "T1": [
   {
    "team": "Galatasaray",
-   "rating": 0.654,
-   "attack": 0.415,
+   "rating": 0.65,
+   "attack": 0.412,
    "defense": 0.239
   },
   {
    "team": "Fenerbahce",
-   "rating": 0.634,
-   "attack": 0.455,
-   "defense": 0.179
+   "rating": 0.629,
+   "attack": 0.451,
+   "defense": 0.178
   },
   {
    "team": "Trabzonspor",
-   "rating": 0.364,
-   "attack": 0.225,
-   "defense": 0.139
+   "rating": 0.362,
+   "attack": 0.222,
+   "defense": 0.14
   },
   {
    "team": "Besiktas",
-   "rating": 0.323,
-   "attack": 0.177,
-   "defense": 0.147
+   "rating": 0.321,
+   "attack": 0.175,
+   "defense": 0.146
   }
  ]
 }
