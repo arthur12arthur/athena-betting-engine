@@ -6851,7 +6851,7 @@
    "created_at": "2026-12-23T22:01:31+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 5.76
+   "closing_price": 6.06
   },
   {
    "league": "E1",
@@ -6903,7 +6903,7 @@
    "created_at": "2026-12-23T22:01:31+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.2
+   "closing_price": 2.19
   },
   {
    "league": "E0",
@@ -6929,7 +6929,7 @@
    "created_at": "2026-12-23T22:01:31+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.14
+   "closing_price": 3.26
   },
   {
    "league": "E1",
@@ -6955,7 +6955,7 @@
    "created_at": "2026-12-23T22:01:31+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.31
+   "closing_price": 4.36
   },
   {
    "league": "E0",
@@ -7007,7 +7007,7 @@
    "created_at": "2026-12-24T12:40:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.35
+   "closing_price": 4.42
   },
   {
    "league": "E1",
@@ -7033,7 +7033,7 @@
    "created_at": "2026-12-24T12:40:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.15
+   "closing_price": 2.13
   },
   {
    "league": "E1",
@@ -7059,7 +7059,7 @@
    "created_at": "2026-12-24T12:40:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.78
+   "closing_price": 2.86
   },
   {
    "league": "E1",
@@ -7110,7 +7110,8 @@
    "bet_id": "0ca2d956fd1cb5",
    "created_at": "2026-12-24T22:05:26+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 4.74
   },
   {
    "league": "B1",
@@ -7135,7 +7136,8 @@
    "bet_id": "09f5606fa30434",
    "created_at": "2026-12-24T22:05:26+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 2.91
   },
   {
    "league": "B1",
@@ -7159,6 +7161,57 @@
    "kelly_full": 0.0107,
    "bet_id": "dea9993c10eecc",
    "created_at": "2026-12-24T22:05:26+00:00",
+   "status": "open",
+   "pnl": 0.0,
+   "closing_price": 3.98
+  },
+  {
+   "league": "B1",
+   "home": "Oud-Heverlee Leuven",
+   "away": "Westerlo",
+   "kickoff": "2026-12-26",
+   "market": "OU25",
+   "selection": "under",
+   "line": 2.5,
+   "label": "Moins de 2,5 buts",
+   "price": 2.48,
+   "p_model": 0.5135,
+   "p_fair": 0.4183,
+   "p_sharp": 0.3775,
+   "edge": 0.0373,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 2.84,
+   "kelly_full": 0.0253,
+   "bet_id": "bf8b213122d26e",
+   "created_at": "2026-12-25T12:25:51+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "E0",
+   "home": "Coventry",
+   "away": "Chelsea",
+   "kickoff": "2026-12-27",
+   "market": "1X2",
+   "selection": "draw",
+   "line": null,
+   "label": "X (nul)",
+   "price": 4.4,
+   "p_model": 0.2798,
+   "p_fair": 0.235,
+   "p_sharp": 0.2158,
+   "edge": 0.0339,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 1.12,
+   "kelly_full": 0.01,
+   "bet_id": "ade2f88c8e9376",
+   "created_at": "2026-12-25T12:25:51+00:00",
    "status": "open",
    "pnl": 0.0
   }
@@ -8718,6 +8771,14 @@
    "settled": 0,
    "telegram": false,
    "duration_s": 122.6
+  },
+  {
+   "ts": "2026-12-25T12:25:53+00:00",
+   "fixtures": 42,
+   "bets": 2,
+   "settled": 0,
+   "telegram": false,
+   "duration_s": 138.2
   }
  ]
 }

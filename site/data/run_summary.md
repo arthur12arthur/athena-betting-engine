@@ -1,13 +1,13 @@
-## 🏛️ ATHENA — exécution du 24/12/2026 22:05 UTC
+## 🏛️ ATHENA — exécution du 25/12/2026 12:25 UTC
 
-**Bankroll papier : 1022.32 u** (+22.32 u · ROI +1.89 %) · 232 paris réglés · 14 en cours · modèle `athena-1.0-20261224`
+**Bankroll papier : 1022.32 u** (+22.32 u · ROI +1.89 %) · 232 paris réglés · 16 en cours · modèle `athena-1.0-20261225`
 
 | Indicateur | Valeur |
 |---|---|
-| Matchs analysés | 39 |
-| Value bets placés | 3 |
+| Matchs analysés | 42 |
+| Value bets placés | 2 |
 | Paris réglés ce run | 0 |
-| Exposition ouverte | 42.29 u |
+| Exposition ouverte | 46.25 u |
 | CLV moyen (cumulé) | +1.13 % |
 | Telegram | non configuré / désactivé |
 
@@ -15,9 +15,8 @@
 
 | Match | Coup d'envoi | Marché | Cote | Edge | Mise | Source |
 |---|---|---|---|---|---|---|
-| Coventry – Chelsea | 2026-12-27 | 1 (domicile) | **4.73** | +9.4 % | 2.83 u | sharp seul |
-| Genk – Lommel SK | 2026-12-27 | Moins de 2,5 buts | **2.91** | +4.9 % | 2.85 u | sharp seul |
-| Gent – Antwerp | 2026-12-27 | X (nul) | **3.98** | +3.2 % | 1.21 u | sharp seul |
+| Oud-Heverlee Leuven – Westerlo | 2026-12-26 | Moins de 2,5 buts | **2.48** | +3.7 % | 2.84 u | sharp seul |
+| Coventry – Chelsea | 2026-12-27 | X (nul) | **4.40** | +3.4 % | 1.12 u | sharp seul |
 
 ### 📈 Historique des pronostics
 
@@ -29,4 +28,4 @@
   - I1 : 45 matchs, 55.6 % de bons pronostics
   - D1 : 43 matchs, 60.5 % de bons pronostics
 
-_durée 123 s · aucune mise réelle · 18+_
+_durée 138 s · aucune mise réelle · 18+_

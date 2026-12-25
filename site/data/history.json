@@ -4,7 +4,7 @@
   "hit_rate": 0.5156,
   "logloss": 1.00518,
   "brier": 0.60067,
-  "n_total": 595,
+  "n_total": 598,
   "by_league": [
    {
     "league": "E1",
@@ -69,16 +69,16 @@
   ]
  },
  "stats_30d": {
-  "n": 410,
-  "hit_rate": 0.4976,
-  "logloss": 1.01017,
-  "brier": 0.60459,
-  "n_total": 595,
+  "n": 400,
+  "hit_rate": 0.5,
+  "logloss": 1.00975,
+  "brier": 0.60427,
+  "n_total": 598,
   "by_league": [
    {
     "league": "E1",
-    "n": 71,
-    "hit_rate": 0.4366
+    "n": 63,
+    "hit_rate": 0.4444
    },
    {
     "league": "E0",
@@ -111,14 +111,14 @@
     "hit_rate": 0.4194
    },
    {
-    "league": "SC0",
-    "n": 29,
-    "hit_rate": 0.5517
-   },
-   {
     "league": "N1",
     "n": 29,
     "hit_rate": 0.4828
+   },
+   {
+    "league": "SC0",
+    "n": 27,
+    "hit_rate": 0.5556
    },
    {
     "league": "G1",
