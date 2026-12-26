@@ -1,13 +1,13 @@
-## 🏛️ ATHENA — exécution du 25/12/2026 22:01 UTC
+## 🏛️ ATHENA — exécution du 26/12/2026 11:49 UTC
 
-**Bankroll papier : 1022.32 u** (+22.32 u · ROI +1.89 %) · 232 paris réglés · 18 en cours · modèle `athena-1.0-20261225`
+**Bankroll papier : 1022.32 u** (+22.32 u · ROI +1.89 %) · 232 paris réglés · 22 en cours · modèle `athena-1.0-20261226`
 
 | Indicateur | Valeur |
 |---|---|
-| Matchs analysés | 42 |
-| Value bets placés | 2 |
+| Matchs analysés | 58 |
+| Value bets placés | 4 |
 | Paris réglés ce run | 0 |
-| Exposition ouverte | 48.72 u |
+| Exposition ouverte | 57.05 u |
 | CLV moyen (cumulé) | +1.13 % |
 | Telegram | non configuré / désactivé |
 
@@ -15,8 +15,10 @@
 
 | Match | Coup d'envoi | Marché | Cote | Edge | Mise | Source |
 |---|---|---|---|---|---|---|
-| Oud-Heverlee Leuven – Westerlo | 2026-12-26 | X (nul) | **3.93** | +3.7 % | 1.44 u | sharp seul |
-| Hull – Liverpool | 2026-12-26 | X (nul) | **4.84** | +3.5 % | 1.03 u | sharp seul |
+| St Johnstone – Aberdeen | 2026-12-26 | 2 (extérieur) | **3.11** | +4.7 % | 2.48 u | sharp seul |
+| Sheffield United – Middlesbrough | 2026-12-26 | 1 (domicile) | **3.59** | +3.6 % | 1.56 u | sharp seul |
+| Wolves – Swansea | 2026-12-26 | Moins de 2,5 buts | **2.37** | +3.5 % | 2.89 u | sharp seul |
+| Falkirk – Dundee United | 2026-12-26 | X (nul) | **3.81** | +3.5 % | 1.40 u | sharp seul |
 
 ### 📈 Historique des pronostics
 
@@ -28,4 +30,4 @@
   - I1 : 45 matchs, 55.6 % de bons pronostics
   - D1 : 43 matchs, 60.5 % de bons pronostics
 
-_durée 120 s · aucune mise réelle · 18+_
+_durée 153 s · aucune mise réelle · 18+_

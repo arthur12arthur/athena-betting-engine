@@ -4,7 +4,7 @@
   "hit_rate": 0.5156,
   "logloss": 1.00518,
   "brier": 0.60067,
-  "n_total": 598,
+  "n_total": 614,
   "by_league": [
    {
     "league": "E1",
@@ -69,16 +69,16 @@
   ]
  },
  "stats_30d": {
-  "n": 400,
+  "n": 396,
   "hit_rate": 0.5,
-  "logloss": 1.00975,
-  "brier": 0.60427,
-  "n_total": 598,
+  "logloss": 1.01035,
+  "brier": 0.60469,
+  "n_total": 614,
   "by_league": [
    {
     "league": "E1",
-    "n": 63,
-    "hit_rate": 0.4444
+    "n": 59,
+    "hit_rate": 0.4407
    },
    {
     "league": "E0",

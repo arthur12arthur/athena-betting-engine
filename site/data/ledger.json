@@ -3,8 +3,8 @@
   "bankroll": 1022.32,
   "initial_bankroll": 1000.0,
   "pnl_total": 22.32,
-  "n_bets": 250,
-  "n_open": 18,
+  "n_bets": 254,
+  "n_open": 22,
   "n_settled": 232,
   "n_won": 67,
   "win_rate": 0.2888,
@@ -15,7 +15,7 @@
   "avg_edge": 0.0641,
   "clv_avg": 0.0113,
   "max_drawdown": 0.0946,
-  "exposure": 48.72
+  "exposure": 57.05
  },
  "bets": [
   {
@@ -6866,7 +6866,7 @@
    "created_at": "2026-12-23T22:01:31+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 6.06
+   "closing_price": 5.62
   },
   {
    "league": "E1",
@@ -6918,7 +6918,7 @@
    "created_at": "2026-12-23T22:01:31+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.19
+   "closing_price": 2.23
   },
   {
    "league": "E0",
@@ -6970,7 +6970,7 @@
    "created_at": "2026-12-23T22:01:31+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.69
+   "closing_price": 4.68
   },
   {
    "league": "E0",
@@ -6996,7 +6996,7 @@
    "created_at": "2026-12-23T22:01:31+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.32
+   "closing_price": 4.51
   },
   {
    "league": "E1",
@@ -7022,7 +7022,7 @@
    "created_at": "2026-12-24T12:40:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.59
+   "closing_price": 4.45
   },
   {
    "league": "E1",
@@ -7048,7 +7048,7 @@
    "created_at": "2026-12-24T12:40:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.16
+   "closing_price": 2.18
   },
   {
    "league": "E1",
@@ -7074,7 +7074,7 @@
    "created_at": "2026-12-24T12:40:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.92
+   "closing_price": 3.0
   },
   {
    "league": "E1",
@@ -7100,7 +7100,7 @@
    "created_at": "2026-12-24T12:40:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 1.901
+   "closing_price": 1.952
   },
   {
    "league": "E0",
@@ -7126,7 +7126,7 @@
    "created_at": "2026-12-24T22:05:26+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.74
+   "closing_price": 4.75
   },
   {
    "league": "B1",
@@ -7178,7 +7178,7 @@
    "created_at": "2026-12-24T22:05:26+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.08
+   "closing_price": 4.16
   },
   {
    "league": "B1",
@@ -7204,7 +7204,7 @@
    "created_at": "2026-12-25T12:25:51+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.48
+   "closing_price": 2.51
   },
   {
    "league": "E0",
@@ -7255,7 +7255,8 @@
    "bet_id": "7cd2e85e095cdf",
    "created_at": "2026-12-25T22:01:50+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 3.93
   },
   {
    "league": "E0",
@@ -7279,6 +7280,107 @@
    "kelly_full": 0.0092,
    "bet_id": "cb01339067786c",
    "created_at": "2026-12-25T22:01:50+00:00",
+   "status": "open",
+   "pnl": 0.0,
+   "closing_price": 4.97
+  },
+  {
+   "league": "SC0",
+   "home": "St Johnstone",
+   "away": "Aberdeen",
+   "kickoff": "2026-12-26",
+   "market": "1X2",
+   "selection": "away",
+   "line": null,
+   "label": "2 (extérieur)",
+   "price": 3.11,
+   "p_model": 0.3951,
+   "p_fair": 0.3365,
+   "p_sharp": 0.3114,
+   "edge": 0.0467,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 2.48,
+   "kelly_full": 0.022,
+   "bet_id": "f67a563d016303",
+   "created_at": "2026-12-26T11:49:53+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "E1",
+   "home": "Sheffield United",
+   "away": "Middlesbrough",
+   "kickoff": "2026-12-26",
+   "market": "1X2",
+   "selection": "home",
+   "line": null,
+   "label": "1 (domicile)",
+   "price": 3.59,
+   "p_model": 0.3366,
+   "p_fair": 0.2886,
+   "p_sharp": 0.268,
+   "edge": 0.0361,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 1.56,
+   "kelly_full": 0.0139,
+   "bet_id": "70923edd23ba78",
+   "created_at": "2026-12-26T11:49:53+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "E1",
+   "home": "Wolves",
+   "away": "Swansea",
+   "kickoff": "2026-12-26",
+   "market": "OU25",
+   "selection": "under",
+   "line": 2.5,
+   "label": "Moins de 2,5 buts",
+   "price": 2.37,
+   "p_model": 0.5171,
+   "p_fair": 0.4368,
+   "p_sharp": 0.4024,
+   "edge": 0.0352,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 2.89,
+   "kelly_full": 0.0257,
+   "bet_id": "0c4d9e6f285845",
+   "created_at": "2026-12-26T11:49:53+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "SC0",
+   "home": "Falkirk",
+   "away": "Dundee United",
+   "kickoff": "2026-12-26",
+   "market": "1X2",
+   "selection": "draw",
+   "line": null,
+   "label": "X (nul)",
+   "price": 3.81,
+   "p_model": 0.3156,
+   "p_fair": 0.2716,
+   "p_sharp": 0.2527,
+   "edge": 0.0348,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 1.4,
+   "kelly_full": 0.0124,
+   "bet_id": "5963b85c2e6bda",
+   "created_at": "2026-12-26T11:49:53+00:00",
    "status": "open",
    "pnl": 0.0
   }
