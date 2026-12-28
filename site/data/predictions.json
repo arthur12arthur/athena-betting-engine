@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T21:31:31+00:00",
+ "generated_at": "2026-12-28T14:35:05+00:00",
  "model": {
-  "version": "athena-1.0-20261227",
-  "trained_at": "2026-12-27T21:30:05.515587",
+  "version": "athena-1.0-20261228",
+  "trained_at": "2026-12-28T14:33:50.390293",
   "w_dc": 0.15,
   "temperature": 0.913,
   "calibration": {
@@ -84,18 +84,18 @@
     2.0
    ],
    "sharp_odds": {
-    "home": 5.03,
-    "away": 1.72,
-    "draw": 3.86
+    "home": 5.66,
+    "away": 1.62,
+    "draw": 4.16
    },
    "sharp_totals": {
-    "over": 1.89,
-    "under": 1.97
+    "over": 1.86,
+    "under": 2.03
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 3.78,
-    "away": 1.29
+    "home": 4.33,
+    "away": 1.24
    },
    "ah": {
     "line": 0.0,
@@ -154,18 +154,18 @@
     0.6
    ],
    "sharp_odds": {
-    "home": 2.16,
-    "away": 3.64,
-    "draw": 3.34
+    "home": 2.14,
+    "away": 3.92,
+    "draw": 3.25
    },
    "sharp_totals": {
     "over": 2.15,
-    "under": 1.74
+    "under": 1.76
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.54,
-    "away": 2.6
+    "home": 1.5,
+    "away": 2.76
    },
    "ah": {
     "line": 0.0,
@@ -225,17 +225,17 @@
    ],
    "sharp_odds": {
     "home": 1.11,
-    "away": 22.17,
-    "draw": 10.96
+    "away": 22.45,
+    "draw": 11.24
    },
    "sharp_totals": {
-    "over": 1.33,
-    "under": 3.35
+    "over": 1.34,
+    "under": 3.34
    },
    "sharp_handicap": {
     "line": -1.5,
-    "home": 1.35,
-    "away": 3.27
+    "home": 1.36,
+    "away": 3.25
    },
    "ah": {
     "line": -1.5,
@@ -295,17 +295,17 @@
    ],
    "sharp_odds": {
     "home": 1.78,
-    "away": 4.65,
-    "draw": 3.66
+    "away": 4.7,
+    "draw": 3.6
    },
    "sharp_totals": {
-    "over": 2.03,
-    "under": 1.81
+    "over": 2.05,
+    "under": 1.8
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.31,
-    "away": 3.46
+    "home": 1.32,
+    "away": 3.5
    },
    "ah": {
     "line": 0.0,
@@ -364,18 +364,18 @@
     1.4
    ],
    "sharp_odds": {
-    "home": 3.02,
-    "away": 2.42,
+    "home": 2.86,
+    "away": 2.54,
     "draw": 3.3
    },
    "sharp_totals": {
-    "over": 2.08,
+    "over": 2.1,
     "under": 1.76
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 2.16,
-    "away": 1.72
+    "home": 2.06,
+    "away": 1.83
    },
    "ah": {
     "line": 0.0,
@@ -434,9 +434,9 @@
     2.0
    ],
    "sharp_odds": {
-    "home": 4.87,
-    "away": 1.8,
-    "draw": 3.68
+    "home": 4.54,
+    "away": 1.87,
+    "draw": 3.6
    },
    "sharp_totals": {
     "over": 2.11,
@@ -444,8 +444,8 @@
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 3.59,
-    "away": 1.32
+    "home": 3.34,
+    "away": 1.37
    },
    "ah": {
     "line": 0.0,
@@ -504,18 +504,18 @@
     1.6
    ],
    "sharp_odds": {
-    "home": 2.82,
-    "away": 2.6,
-    "draw": 3.42
+    "home": 2.88,
+    "away": 2.55,
+    "draw": 3.44
    },
    "sharp_totals": {
-    "over": 1.81,
-    "under": 2.08
+    "over": 1.85,
+    "under": 2.05
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 2.04,
-    "away": 1.88
+    "home": 2.08,
+    "away": 1.83
    },
    "ah": {
     "line": 0.0,
@@ -574,17 +574,17 @@
     1.4
    ],
    "sharp_odds": {
-    "home": 3.17,
-    "away": 2.28,
-    "draw": 3.4
+    "home": 3.15,
+    "away": 2.27,
+    "draw": 3.45
    },
    "sharp_totals": {
-    "over": 2.11,
-    "under": 1.74
+    "over": 2.07,
+    "under": 1.79
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 2.3,
+    "home": 2.31,
     "away": 1.65
    },
    "ah": {
@@ -644,18 +644,18 @@
     1.2
    ],
    "sharp_odds": {
-    "home": 2.28,
-    "away": 3.24,
-    "draw": 3.33
+    "home": 2.29,
+    "away": 3.26,
+    "draw": 3.29
    },
    "sharp_totals": {
-    "over": 1.92,
-    "under": 1.92
+    "over": 1.98,
+    "under": 1.87
    },
    "sharp_handicap": {
     "line": 0.0,
     "home": 1.63,
-    "away": 2.33
+    "away": 2.34
    },
    "ah": {
     "line": 0.0,
@@ -719,13 +719,13 @@
     "draw": 3.36
    },
    "sharp_totals": {
-    "over": 2.01,
-    "under": 1.83
+    "over": 2.02,
+    "under": 1.84
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 2.39,
-    "away": 1.6
+    "home": 2.4,
+    "away": 1.61
    },
    "ah": {
     "line": 0.0,
@@ -785,17 +785,17 @@
    ],
    "sharp_odds": {
     "home": 1.37,
-    "away": 6.94,
-    "draw": 5.55
+    "away": 6.98,
+    "draw": 5.54
    },
    "sharp_totals": {
-    "over": 1.43,
+    "over": 1.44,
     "under": 2.8
    },
    "sharp_handicap": {
     "line": -0.5,
     "home": 1.36,
-    "away": 3.18
+    "away": 3.2
    },
    "ah": {
     "line": -0.5,
@@ -854,18 +854,18 @@
     0.6
    ],
    "sharp_odds": {
-    "home": 2.07,
-    "away": 3.69,
-    "draw": 3.4
+    "home": 2.09,
+    "away": 3.71,
+    "draw": 3.33
    },
    "sharp_totals": {
-    "over": 2.06,
-    "under": 1.78
+    "over": 2.16,
+    "under": 1.72
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.49,
-    "away": 2.68
+    "home": 1.5,
+    "away": 2.69
    },
    "ah": {
     "line": 0.0,
@@ -924,13 +924,13 @@
     1.0
    ],
    "sharp_odds": {
-    "home": 1.49,
-    "away": 5.88,
-    "draw": 4.68
+    "home": 1.5,
+    "away": 5.85,
+    "draw": 4.63
    },
    "sharp_totals": {
-    "over": 1.55,
-    "under": 2.46
+    "over": 1.59,
+    "under": 2.4
    },
    "sharp_handicap": {
     "line": 0.0,
@@ -999,13 +999,13 @@
     "draw": 3.59
    },
    "sharp_totals": {
-    "over": 1.71,
-    "under": 2.16
+    "over": 1.72,
+    "under": 2.17
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.66,
-    "away": 2.27
+    "home": 1.67,
+    "away": 2.28
    },
    "ah": {
     "line": 0.0,
@@ -1064,18 +1064,18 @@
     1.6
    ],
    "sharp_odds": {
-    "home": 5.96,
-    "away": 1.51,
-    "draw": 4.45
+    "home": 5.6,
+    "away": 1.56,
+    "draw": 4.32
    },
    "sharp_totals": {
-    "over": 1.69,
-    "under": 2.19
+    "over": 1.72,
+    "under": 2.17
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 4.71,
-    "away": 1.2
+    "home": 4.43,
+    "away": 1.22
    },
    "ah": {
     "line": 0.0,
@@ -1083,7 +1083,8 @@
     "away": 0.5854,
     "fair_home": 2.41,
     "fair_away": 1.71
-   }
+   },
+   "briefing": "Ce duel de Championship oppose Watford aux Wolves dans une rencontre cruciale pour s'extraire du milieu de tableau et se rapprocher du top 6. Tactiquement, la clé résidera dans la capacité des Hornets à exploiter les espaces face à un bloc adverse attendu très compact."
   },
   {
    "league": "E1",
@@ -1134,25 +1135,25 @@
     0.6
    ],
    "sharp_odds": {
-    "home": 1.35,
-    "away": 8.64,
-    "draw": 5.06
+    "home": 1.38,
+    "away": 8.1,
+    "draw": 4.79
    },
    "sharp_totals": {
-    "over": 1.74,
-    "under": 2.12
+    "over": 1.83,
+    "under": 2.03
    },
    "sharp_handicap": {
-    "line": -0.5,
-    "home": 1.34,
-    "away": 3.3
+    "line": -0.25,
+    "home": 1.25,
+    "away": 4.08
    },
    "ah": {
-    "line": -0.5,
-    "home": 0.7261,
-    "away": 0.2739,
-    "fair_home": 1.38,
-    "fair_away": 3.65
+    "line": -0.25,
+    "home": 0.7702,
+    "away": 0.2298,
+    "fair_home": 1.3,
+    "fair_away": 4.35
    }
   },
   {
@@ -1210,12 +1211,12 @@
    },
    "sharp_totals": {
     "over": 1.45,
-    "under": 2.74
+    "under": 2.76
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.43,
-    "away": 2.87
+    "home": 1.44,
+    "away": 2.89
    },
    "ah": {
     "line": 0.0,
@@ -1274,18 +1275,18 @@
     2.0
    ],
    "sharp_odds": {
-    "home": 2.6,
-    "away": 2.47,
-    "draw": 3.87
+    "home": 2.58,
+    "away": 2.5,
+    "draw": 3.86
    },
    "sharp_totals": {
-    "over": 1.54,
-    "under": 2.49
+    "over": 1.56,
+    "under": 2.48
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.98,
-    "away": 1.88
+    "home": 1.96,
+    "away": 1.9
    },
    "ah": {
     "line": 0.0,
@@ -1344,18 +1345,18 @@
     1.8
    ],
    "sharp_odds": {
-    "home": 5.0,
-    "away": 1.66,
-    "draw": 4.32
+    "home": 5.18,
+    "away": 1.63,
+    "draw": 4.36
    },
    "sharp_totals": {
-    "over": 1.65,
-    "under": 2.33
+    "over": 1.66,
+    "under": 2.31
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 3.87,
-    "away": 1.29
+    "home": 4.03,
+    "away": 1.27
    },
    "ah": {
     "line": 0.0,
@@ -1414,18 +1415,18 @@
     1.6
    ],
    "sharp_odds": {
-    "home": 4.0,
-    "away": 1.83,
-    "draw": 4.22
+    "home": 4.28,
+    "away": 1.77,
+    "draw": 4.27
    },
    "sharp_totals": {
     "over": 1.62,
-    "under": 2.39
+    "under": 2.38
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 3.09,
-    "away": 1.41
+    "home": 3.3,
+    "away": 1.36
    },
    "ah": {
     "line": 0.0,
@@ -1433,8 +1434,7 @@
     "away": 0.553,
     "fair_home": 2.24,
     "fair_away": 1.81
-   },
-   "briefing": "Ce duel met aux prises deux formations aux ambitions distinctes en Premier League. Tactiquement, la rencontre se jouera sur l'efficacité des transitions rapides de Brentford face au bloc défensif compact de Coventry."
+   }
   },
   {
    "league": "E0",
@@ -1485,18 +1485,18 @@
     1.0
    ],
    "sharp_odds": {
-    "home": 3.6,
-    "away": 2.03,
-    "draw": 3.85
+    "home": 3.38,
+    "away": 2.12,
+    "draw": 3.79
    },
    "sharp_totals": {
-    "over": 1.68,
-    "under": 2.28
+    "over": 1.69,
+    "under": 2.26
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 2.7,
-    "away": 1.51
+    "home": 2.52,
+    "away": 1.57
    },
    "ah": {
     "line": 0.0,
@@ -1556,16 +1556,16 @@
    ],
    "sharp_odds": {
     "home": 6.67,
-    "away": 1.5,
-    "draw": 4.58
+    "away": 1.51,
+    "draw": 4.52
    },
    "sharp_totals": {
-    "over": 1.76,
-    "under": 2.15
+    "over": 1.8,
+    "under": 2.08
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 5.24,
+    "home": 5.23,
     "away": 1.19
    },
    "ah": {
@@ -1625,18 +1625,18 @@
     1.0
    ],
    "sharp_odds": {
-    "home": 1.61,
-    "away": 5.19,
-    "draw": 4.51
+    "home": 1.6,
+    "away": 5.25,
+    "draw": 4.58
    },
    "sharp_totals": {
-    "over": 1.68,
-    "under": 2.28
+    "over": 1.66,
+    "under": 2.31
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.27,
-    "away": 4.07
+    "home": 1.26,
+    "away": 4.13
    },
    "ah": {
     "line": 0.0,
@@ -1644,8 +1644,7 @@
     "away": 0.3627,
     "fair_home": 1.57,
     "fair_away": 2.76
-   },
-   "briefing": "Ce duel de Premier League oppose Manchester United à Sunderland dans une confrontation cruciale pour la hiérarchie du championnat. Tactiquement, les Red Devils devront briser le bloc compact adverse pour imposer leur domination territoriale."
+   }
   },
   {
    "league": "E0",
@@ -1696,13 +1695,13 @@
     1.8
    ],
    "sharp_odds": {
-    "home": 2.14,
-    "away": 3.44,
-    "draw": 3.65
+    "home": 2.15,
+    "away": 3.45,
+    "draw": 3.64
    },
    "sharp_totals": {
     "over": 1.86,
-    "under": 2.04
+    "under": 2.03
    },
    "sharp_handicap": {
     "line": 0.0,
@@ -1766,18 +1765,18 @@
     1.4
    ],
    "sharp_odds": {
-    "home": 2.15,
-    "away": 3.26,
-    "draw": 3.63
+    "home": 2.25,
+    "away": 3.07,
+    "draw": 3.6
    },
    "sharp_totals": {
-    "over": 1.73,
-    "under": 2.13
+    "over": 1.74,
+    "under": 2.12
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.59,
-    "away": 2.42
+    "home": 1.66,
+    "away": 2.27
    },
    "ah": {
     "line": 0.0,
@@ -1785,8 +1784,7 @@
     "away": 0.5415,
     "fair_home": 2.18,
     "fair_away": 1.85
-   },
-   "briefing": "Ce duel de Premiership entre Aberdeen et Motherwell s'annonce particulièrement serré au vu de la proximité des deux équipes au classement. Tactiquement, la clé résidera dans la bataille du milieu de terrain pour contrôler le rythme et convertir les opportunités sur des possessions équilibrées."
+   }
   },
   {
    "league": "SC0",
@@ -1837,18 +1835,18 @@
     2.4
    ],
    "sharp_odds": {
-    "home": 6.4,
-    "away": 1.42,
-    "draw": 5.12
+    "home": 5.63,
+    "away": 1.5,
+    "draw": 4.81
    },
    "sharp_totals": {
-    "over": 1.34,
-    "under": 3.23
+    "over": 1.36,
+    "under": 3.12
    },
    "sharp_handicap": {
     "line": 0.25,
-    "home": 3.65,
-    "away": 1.29
+    "home": 3.26,
+    "away": 1.34
    },
    "ah": {
     "line": 0.25,
@@ -1926,8 +1924,7 @@
     "away": 0.3967,
     "fair_home": 1.66,
     "fair_away": 2.52
-   },
-   "briefing": "Ce duel de Premiership oppose deux prétendants aux places européennes cherchant à consolider leur régularité en cette fin d'année. Tactiquement, Hibernian tentera de faire valoir sa domination territoriale face à un bloc défensif de St Mirren bien organisé en contre."
+   }
   },
   {
    "league": "SC0",
@@ -1978,18 +1975,18 @@
     0.6
    ],
    "sharp_odds": {
-    "home": 1.89,
-    "away": 3.81,
-    "draw": 3.9
+    "home": 2.13,
+    "away": 3.22,
+    "draw": 3.74
    },
    "sharp_totals": {
-    "over": 1.65,
-    "under": 2.28
+    "over": 1.67,
+    "under": 2.23
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.43,
-    "away": 2.9
+    "home": 1.59,
+    "away": 2.42
    },
    "ah": {
     "line": 0.0,
@@ -2118,17 +2115,17 @@
     2.4
    ],
    "sharp_odds": {
-    "home": 5.05,
+    "home": 5.02,
     "away": 1.59,
-    "draw": 4.45
+    "draw": 4.48
    },
    "sharp_totals": {
-    "over": 1.54,
-    "under": 2.51
+    "over": 1.52,
+    "under": 2.54
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 3.99,
+    "home": 3.97,
     "away": 1.25
    },
    "ah": {
@@ -2188,18 +2185,18 @@
     1.6
    ],
    "sharp_odds": {
-    "home": 2.67,
-    "away": 2.47,
-    "draw": 3.98
+    "home": 2.64,
+    "away": 2.51,
+    "draw": 3.95
    },
    "sharp_totals": {
-    "over": 1.44,
-    "under": 2.85
+    "over": 1.45,
+    "under": 2.77
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 2.04,
-    "away": 1.88
+    "home": 2.0,
+    "away": 1.91
    },
    "ah": {
     "line": 0.0,
@@ -2207,8 +2204,7 @@
     "away": 0.3984,
     "fair_home": 1.66,
     "fair_away": 2.51
-   },
-   "briefing": "Ce choc de Premier League oppose des Villans ambitieux à des Reds en quête de régularité dans le haut de tableau. Tactiquement, la clé résidera dans la capacité d'Aston Villa à exploiter les espaces dans le dos du gegenpress de Liverpool lors des transitions rapides."
+   }
   },
   {
    "league": "E0",
@@ -2259,13 +2255,13 @@
     1.4
    ],
    "sharp_odds": {
-    "home": 5.11,
+    "home": 5.1,
     "away": 1.6,
-    "draw": 4.66
+    "draw": 4.68
    },
    "sharp_totals": {
     "over": 1.56,
-    "under": 2.52
+    "under": 2.53
    },
    "sharp_handicap": {
     "line": 0.0,
@@ -2329,8 +2325,8 @@
     1.4
    ],
    "sharp_odds": {
-    "home": 2.61,
-    "away": 2.72,
+    "home": 2.57,
+    "away": 2.77,
     "draw": 3.38
    },
    "sharp_totals": {
@@ -2339,8 +2335,8 @@
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.89,
-    "away": 1.96
+    "home": 1.85,
+    "away": 2.0
    },
    "ah": {
     "line": 0.0,
@@ -2348,208 +2344,32 @@
     "away": 0.5567,
     "fair_home": 2.26,
     "fair_away": 1.8
-   },
-   "briefing": "Ce duel de Primeira Liga met aux prises deux formations cherchant à s'extirper de la zone de turbulences au classement. Sur le plan tactique, la rencontre devrait se disputer dans un équilibre précaire entre le bloc défensif prudent d'Estoril et la transition rapide d'Alverca."
+   }
   }
  ],
  "bets": [
   {
-   "league": "SC0",
-   "home": "Hibernian",
-   "away": "St Mirren",
-   "kickoff": "2026-12-30",
-   "market": "1X2",
-   "selection": "draw",
-   "line": null,
-   "label": "X (nul)",
-   "price": 4.12,
-   "p_model": 0.3418,
-   "p_fair": 0.26,
-   "p_sharp": 0.225,
-   "edge": 0.0713,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 2.58,
-   "kelly_full": 0.0228,
-   "bet_id": "07c087ce85e88b",
-   "created_at": "2026-12-27T21:31:20+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "E0",
-   "home": "Aston Villa",
-   "away": "Liverpool",
-   "kickoff": "2026-12-30",
+   "league": "E1",
+   "home": "Watford",
+   "away": "Wolves",
+   "kickoff": "2026-12-29",
    "market": "1X2",
    "selection": "home",
    "line": null,
    "label": "1 (domicile)",
-   "price": 2.67,
-   "p_model": 0.4578,
-   "p_fair": 0.3922,
-   "p_sharp": 0.3641,
-   "edge": 0.0472,
+   "price": 5.6,
+   "p_model": 0.2743,
+   "p_fair": 0.1952,
+   "p_sharp": 0.1613,
+   "edge": 0.0933,
    "book": "pinnacle",
    "n_books": 0,
    "multi_book": false,
    "stake_scale": 0.5,
-   "stake": 3.2,
-   "kelly_full": 0.0282,
-   "bet_id": "fd37fa7132daaf",
-   "created_at": "2026-12-27T21:31:20+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "E0",
-   "home": "Coventry",
-   "away": "Brentford",
-   "kickoff": "2026-12-30",
-   "market": "1X2",
-   "selection": "home",
-   "line": null,
-   "label": "1 (domicile)",
-   "price": 4.0,
-   "p_model": 0.3126,
-   "p_fair": 0.2611,
-   "p_sharp": 0.239,
-   "edge": 0.0443,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 1.68,
-   "kelly_full": 0.0148,
-   "bet_id": "956d9c11497b73",
-   "created_at": "2026-12-27T21:31:20+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "SC0",
-   "home": "Aberdeen",
-   "away": "Motherwell",
-   "kickoff": "2026-12-30",
-   "market": "1X2",
-   "selection": "draw",
-   "line": null,
-   "label": "X (nul)",
-   "price": 3.63,
-   "p_model": 0.3524,
-   "p_fair": 0.2876,
-   "p_sharp": 0.2599,
-   "edge": 0.0442,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 1.9,
-   "kelly_full": 0.0167,
-   "bet_id": "86a9a9288d1443",
-   "created_at": "2026-12-27T21:31:20+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "E0",
-   "home": "Man United",
-   "away": "Sunderland",
-   "kickoff": "2026-12-30",
-   "market": "1X2",
-   "selection": "draw",
-   "line": null,
-   "label": "X (nul)",
-   "price": 4.51,
-   "p_model": 0.2788,
-   "p_fair": 0.2305,
-   "p_sharp": 0.2097,
-   "edge": 0.0394,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 1.27,
-   "kelly_full": 0.0113,
-   "bet_id": "fe7a7eb23dc42b",
-   "created_at": "2026-12-27T21:31:20+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "P1",
-   "home": "Estoril",
-   "away": "Alverca",
-   "kickoff": "2026-12-30",
-   "market": "1X2",
-   "selection": "draw",
-   "line": null,
-   "label": "X (nul)",
-   "price": 3.38,
-   "p_model": 0.3695,
-   "p_fair": 0.3073,
-   "p_sharp": 0.2806,
-   "edge": 0.0385,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 1.84,
-   "kelly_full": 0.0162,
-   "bet_id": "26de6d9054c543",
-   "created_at": "2026-12-27T21:31:20+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "SC0",
-   "home": "St Johnstone",
-   "away": "Hearts",
-   "kickoff": "2026-12-30",
-   "market": "1X2",
-   "selection": "away",
-   "line": null,
-   "label": "2 (extérieur)",
-   "price": 1.588,
-   "p_model": 0.7462,
-   "p_fair": 0.6531,
-   "p_sharp": 0.6132,
-   "edge": 0.0372,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 7.16,
-   "kelly_full": 0.0631,
-   "bet_id": "59cc56b38e4e43",
-   "created_at": "2026-12-27T21:31:20+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "E0",
-   "home": "Ipswich",
-   "away": "Chelsea",
-   "kickoff": "2026-12-30",
-   "market": "1X2",
-   "selection": "draw",
-   "line": null,
-   "label": "X (nul)",
-   "price": 4.66,
-   "p_model": 0.2647,
-   "p_fair": 0.2213,
-   "p_sharp": 0.2026,
-   "edge": 0.0311,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 0.97,
-   "kelly_full": 0.0085,
-   "bet_id": "f3c847a1344bc1",
-   "created_at": "2026-12-27T21:31:20+00:00",
+   "stake": 2.29,
+   "kelly_full": 0.0202,
+   "bet_id": "1a06826106887b",
+   "created_at": "2026-12-28T14:34:58+00:00",
    "status": "open",
    "pnl": 0.0
   }

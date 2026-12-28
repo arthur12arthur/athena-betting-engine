@@ -3,8 +3,8 @@
   "bankroll": 1030.19,
   "initial_bankroll": 1000.0,
   "pnl_total": 30.19,
-  "n_bets": 268,
-  "n_open": 33,
+  "n_bets": 269,
+  "n_open": 34,
   "n_settled": 235,
   "n_won": 69,
   "win_rate": 0.2936,
@@ -15,7 +15,7 @@
   "avg_edge": 0.0638,
   "clv_avg": 0.0113,
   "max_drawdown": 0.0946,
-  "exposure": 84.6
+  "exposure": 86.89
  },
  "bets": [
   {
@@ -7417,7 +7417,7 @@
    "created_at": "2026-12-26T21:00:13+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.87
+   "closing_price": 3.86
   },
   {
    "league": "E0",
@@ -7443,7 +7443,7 @@
    "created_at": "2026-12-26T21:00:13+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.6
+   "closing_price": 2.55
   },
   {
    "league": "E1",
@@ -7469,7 +7469,7 @@
    "created_at": "2026-12-26T21:00:13+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.66
+   "closing_price": 3.6
   },
   {
    "league": "E1",
@@ -7547,7 +7547,7 @@
    "created_at": "2026-12-27T11:56:37+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.87
+   "closing_price": 4.54
   },
   {
    "league": "SC0",
@@ -7572,7 +7572,8 @@
    "bet_id": "07c087ce85e88b",
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 4.12
   },
   {
    "league": "E0",
@@ -7597,7 +7598,8 @@
    "bet_id": "fd37fa7132daaf",
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 2.64
   },
   {
    "league": "E0",
@@ -7622,7 +7624,8 @@
    "bet_id": "956d9c11497b73",
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 4.28
   },
   {
    "league": "SC0",
@@ -7647,7 +7650,8 @@
    "bet_id": "86a9a9288d1443",
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 3.6
   },
   {
    "league": "E0",
@@ -7672,7 +7676,8 @@
    "bet_id": "fe7a7eb23dc42b",
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 4.58
   },
   {
    "league": "P1",
@@ -7697,7 +7702,8 @@
    "bet_id": "26de6d9054c543",
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 3.38
   },
   {
    "league": "SC0",
@@ -7722,7 +7728,8 @@
    "bet_id": "59cc56b38e4e43",
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 1.588
   },
   {
    "league": "E0",
@@ -7746,6 +7753,32 @@
    "kelly_full": 0.0085,
    "bet_id": "f3c847a1344bc1",
    "created_at": "2026-12-27T21:31:20+00:00",
+   "status": "open",
+   "pnl": 0.0,
+   "closing_price": 4.68
+  },
+  {
+   "league": "E1",
+   "home": "Watford",
+   "away": "Wolves",
+   "kickoff": "2026-12-29",
+   "market": "1X2",
+   "selection": "home",
+   "line": null,
+   "label": "1 (domicile)",
+   "price": 5.6,
+   "p_model": 0.2743,
+   "p_fair": 0.1952,
+   "p_sharp": 0.1613,
+   "edge": 0.0933,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 2.29,
+   "kelly_full": 0.0202,
+   "bet_id": "1a06826106887b",
+   "created_at": "2026-12-28T14:34:58+00:00",
    "status": "open",
    "pnl": 0.0
   }
