@@ -7473,7 +7473,7 @@
    "created_at": "2026-12-26T21:00:13+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.91
+   "closing_price": 3.74
   },
   {
    "league": "E0",
@@ -7499,7 +7499,7 @@
    "created_at": "2026-12-26T21:00:13+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.5
+   "closing_price": 2.32
   },
   {
    "league": "E1",
@@ -7525,7 +7525,7 @@
    "created_at": "2026-12-26T21:00:13+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.67
+   "closing_price": 3.53
   },
   {
    "league": "E1",
@@ -7551,7 +7551,7 @@
    "created_at": "2026-12-26T21:00:13+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.7
+   "closing_price": 3.8
   },
   {
    "league": "B1",
@@ -7607,7 +7607,7 @@
    "created_at": "2026-12-27T11:56:37+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.58
+   "closing_price": 4.97
   },
   {
    "league": "SC0",
@@ -7633,7 +7633,7 @@
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.12
+   "closing_price": 4.13
   },
   {
    "league": "E0",
@@ -7685,7 +7685,7 @@
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.24
+   "closing_price": 4.25
   },
   {
    "league": "SC0",
@@ -7711,7 +7711,7 @@
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.6
+   "closing_price": 3.66
   },
   {
    "league": "E0",
@@ -7737,7 +7737,7 @@
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.57
+   "closing_price": 4.5
   },
   {
    "league": "P1",
@@ -7789,7 +7789,7 @@
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 1.588
+   "closing_price": 1.581
   },
   {
    "league": "E0",
@@ -7815,7 +7815,7 @@
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.52
+   "closing_price": 4.41
   },
   {
    "league": "E1",
@@ -7841,7 +7841,7 @@
    "created_at": "2026-12-28T14:34:58+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 5.45
+   "closing_price": 5.04
   },
   {
    "league": "E1",
@@ -7866,7 +7866,8 @@
    "bet_id": "8dc7f38ec37c6c",
    "created_at": "2026-12-29T01:11:57+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 2.81
   },
   {
    "league": "P1",
@@ -7891,7 +7892,8 @@
    "bet_id": "f29ccdf0e6d71e",
    "created_at": "2026-12-29T01:11:57+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 2.6
   },
   {
    "league": "E1",
@@ -7916,7 +7918,8 @@
    "bet_id": "ad0e06cd8cfb72",
    "created_at": "2026-12-29T01:11:57+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 4.28
   },
   {
    "league": "E0",
@@ -7941,7 +7944,8 @@
    "bet_id": "5369bcd6af59e9",
    "created_at": "2026-12-29T01:11:57+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 4.91
   },
   {
    "league": "E1",
@@ -7966,7 +7970,8 @@
    "bet_id": "3357da11ee6d22",
    "created_at": "2026-12-29T01:11:57+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 3.28
   },
   {
    "league": "E0",
@@ -7991,7 +7996,8 @@
    "bet_id": "56addc0d1e968d",
    "created_at": "2026-12-29T01:11:57+00:00",
    "status": "open",
-   "pnl": 0.0
+   "pnl": 0.0,
+   "closing_price": 3.91
   },
   {
    "league": "E0",
@@ -8015,6 +8021,32 @@
    "kelly_full": 0.0282,
    "bet_id": "1004cafe967cfa",
    "created_at": "2026-12-29T01:11:57+00:00",
+   "status": "open",
+   "pnl": 0.0,
+   "closing_price": 2.16
+  },
+  {
+   "league": "E1",
+   "home": "Birmingham",
+   "away": "Cardiff",
+   "kickoff": "2026-12-29",
+   "market": "OU25",
+   "selection": "under",
+   "line": 2.5,
+   "label": "Moins de 2,5 buts",
+   "price": 3.24,
+   "p_model": 0.4438,
+   "p_fair": 0.3317,
+   "p_sharp": 0.2836,
+   "edge": 0.0746,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 3.85,
+   "kelly_full": 0.0334,
+   "bet_id": "df2a395dbc77e0",
+   "created_at": "2026-12-29T13:45:27+00:00",
    "status": "open",
    "pnl": 0.0
   }
@@ -9726,6 +9758,14 @@
    "settled": 19,
    "telegram": false,
    "duration_s": 147.8
+  },
+  {
+   "ts": "2026-12-29T13:45:35+00:00",
+   "fixtures": 43,
+   "bets": 1,
+   "settled": 0,
+   "telegram": false,
+   "duration_s": 159.6
   }
  ]
 }

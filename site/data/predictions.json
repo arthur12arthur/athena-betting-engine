@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T01:12:08+00:00",
+ "generated_at": "2026-12-29T13:45:35+00:00",
  "model": {
   "version": "athena-1.0-20261229",
-  "trained_at": "2026-12-29T01:10:43.808323",
+  "trained_at": "2026-12-29T13:44:11.693934",
   "w_dc": 0.25,
   "temperature": 0.897,
   "calibration": {
@@ -84,23 +84,23 @@
     0.2
    ],
    "sharp_odds": {
-    "home": 1.78,
-    "away": 4.85,
-    "draw": 3.67
+    "home": 1.85,
+    "away": 4.79,
+    "draw": 3.53
    },
    "sharp_totals": {
-    "over": 2.07,
-    "under": 1.82
+    "over": 2.27,
+    "under": 1.68
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.31,
-    "away": 3.59
+    "home": 1.34,
+    "away": 3.49
    },
    "ah": {
     "line": 0.0,
-    "home": 0.6263,
-    "away": 0.3737,
+    "home": 0.6264,
+    "away": 0.3736,
     "fair_home": 1.6,
     "fair_away": 2.68
    }
@@ -154,17 +154,17 @@
     1.4
    ],
    "sharp_odds": {
-    "home": 2.91,
-    "away": 2.59,
-    "draw": 3.27
+    "home": 2.97,
+    "away": 2.6,
+    "draw": 3.24
    },
    "sharp_totals": {
-    "over": 2.12,
-    "under": 1.76
+    "over": 2.25,
+    "under": 1.7
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 2.07,
+    "home": 2.09,
     "away": 1.83
    },
    "ah": {
@@ -173,8 +173,7 @@
     "away": 0.6133,
     "fair_home": 2.59,
     "fair_away": 1.63
-   },
-   "briefing": "Casa Pia et Famalicao s'affrontent en Primeira Liga pour grapher de précieux points dans la première moitié de tableau. Tactiquement, la rencontre se jouera sur l'efficacité offensive visiteuse face à un bloc défensif local compact et prudent."
+   }
   },
   {
    "league": "E0",
@@ -225,18 +224,18 @@
     1.4
    ],
    "sharp_odds": {
-    "home": 4.58,
-    "away": 1.86,
-    "draw": 3.61
+    "home": 4.97,
+    "away": 1.83,
+    "draw": 3.56
    },
    "sharp_totals": {
-    "over": 2.11,
+    "over": 2.13,
     "under": 1.79
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 3.37,
-    "away": 1.36
+    "home": 3.62,
+    "away": 1.33
    },
    "ah": {
     "line": 0.0,
@@ -295,18 +294,18 @@
     2.2
    ],
    "sharp_odds": {
-    "home": 2.96,
-    "away": 2.5,
-    "draw": 3.42
+    "home": 3.25,
+    "away": 2.32,
+    "draw": 3.49
    },
    "sharp_totals": {
-    "over": 1.87,
-    "under": 2.02
+    "over": 1.83,
+    "under": 2.08
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 2.14,
-    "away": 1.8
+    "home": 2.35,
+    "away": 1.67
    },
    "ah": {
     "line": 0.0,
@@ -365,18 +364,18 @@
     1.4
    ],
    "sharp_odds": {
-    "home": 3.12,
-    "away": 2.35,
-    "draw": 3.45
+    "home": 3.1,
+    "away": 2.39,
+    "draw": 3.46
    },
    "sharp_totals": {
     "over": 2.11,
-    "under": 1.77
+    "under": 1.79
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 2.26,
-    "away": 1.69
+    "home": 2.24,
+    "away": 1.72
    },
    "ah": {
     "line": 0.0,
@@ -435,18 +434,18 @@
     1.2
    ],
    "sharp_odds": {
-    "home": 2.24,
-    "away": 3.43,
-    "draw": 3.35
+    "home": 2.33,
+    "away": 3.28,
+    "draw": 3.37
    },
    "sharp_totals": {
-    "over": 1.98,
-    "under": 1.89
+    "over": 1.96,
+    "under": 1.93
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.6,
-    "away": 2.45
+    "home": 1.66,
+    "away": 2.35
    },
    "ah": {
     "line": 0.0,
@@ -454,8 +453,7 @@
     "away": 0.5281,
     "fair_home": 2.12,
     "fair_away": 1.89
-   },
-   "briefing": "Ce duel de Championship oppose Burnley à Lincoln dans une confrontation importante pour la hiérarchisation du championnat. Tactiquement, la rencontre se jouera sur la capacité de Burnley à contrôler le rythme face à un bloc adverse attendu compact et menaçant en transition."
+   }
   },
   {
    "league": "E1",
@@ -507,17 +505,17 @@
    ],
    "sharp_odds": {
     "home": 3.48,
-    "away": 2.19,
-    "draw": 3.41
+    "away": 2.24,
+    "draw": 3.36
    },
    "sharp_totals": {
-    "over": 2.02,
-    "under": 1.85
+    "over": 2.09,
+    "under": 1.8
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 2.51,
-    "away": 1.57
+    "home": 2.49,
+    "away": 1.6
    },
    "ah": {
     "line": 0.0,
@@ -576,27 +574,26 @@
     2.4
    ],
    "sharp_odds": {
-    "home": 1.39,
-    "away": 7.03,
-    "draw": 5.57
+    "home": 1.43,
+    "away": 6.67,
+    "draw": 5.38
    },
    "sharp_totals": {
-    "over": 1.45,
+    "over": 1.46,
     "under": 2.81
    },
    "sharp_handicap": {
-    "line": -0.5,
-    "home": 1.38,
-    "away": 3.17
+    "line": -0.25,
+    "home": 1.3,
+    "away": 3.78
    },
    "ah": {
-    "line": -0.5,
-    "home": 0.5739,
-    "away": 0.4261,
-    "fair_home": 1.74,
-    "fair_away": 2.35
-   },
-   "briefing": "Ce duel de Championship oppose Middlesbrough à Bolton dans une rencontre cruciale pour s'extraire de la pression du classement. Tactiquement, la confrontation se jouera sur la capacité de la défense visiteuse à contenir le bloc médian adverse et à exploiter les transitions rapides."
+    "line": -0.25,
+    "home": 0.6464,
+    "away": 0.3536,
+    "fair_home": 1.55,
+    "fair_away": 2.83
+   }
   },
   {
    "league": "E1",
@@ -647,18 +644,18 @@
     0.8
    ],
    "sharp_odds": {
-    "home": 2.02,
-    "away": 3.97,
-    "draw": 3.44
+    "home": 1.87,
+    "away": 4.52,
+    "draw": 3.62
    },
    "sharp_totals": {
-    "over": 2.15,
-    "under": 1.75
+    "over": 2.08,
+    "under": 1.81
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.45,
-    "away": 2.87
+    "home": 1.37,
+    "away": 3.32
    },
    "ah": {
     "line": 0.0,
@@ -717,18 +714,18 @@
     1.6
    ],
    "sharp_odds": {
-    "home": 1.51,
-    "away": 5.97,
-    "draw": 4.7
+    "home": 1.56,
+    "away": 5.74,
+    "draw": 4.54
    },
    "sharp_totals": {
-    "over": 1.6,
-    "under": 2.41
+    "over": 1.68,
+    "under": 2.28
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.21,
-    "away": 4.75
+    "home": 1.23,
+    "away": 4.51
    },
    "ah": {
     "line": 0.0,
@@ -787,18 +784,18 @@
     0.8
    ],
    "sharp_odds": {
-    "home": 2.08,
-    "away": 3.48,
-    "draw": 3.7
+    "home": 2.02,
+    "away": 3.68,
+    "draw": 3.8
    },
    "sharp_totals": {
-    "over": 1.72,
-    "under": 2.19
+    "over": 1.68,
+    "under": 2.28
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.54,
-    "away": 2.59
+    "home": 1.5,
+    "away": 2.75
    },
    "ah": {
     "line": 0.0,
@@ -857,18 +854,18 @@
     1.6
    ],
    "sharp_odds": {
-    "home": 5.45,
-    "away": 1.59,
-    "draw": 4.37
+    "home": 5.04,
+    "away": 1.68,
+    "draw": 4.17
    },
    "sharp_totals": {
-    "over": 1.69,
+    "over": 1.7,
     "under": 2.24
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 4.26,
-    "away": 1.24
+    "home": 3.86,
+    "away": 1.29
    },
    "ah": {
     "line": 0.0,
@@ -927,18 +924,18 @@
     0.6
    ],
    "sharp_odds": {
-    "home": 1.45,
-    "away": 7.35,
-    "draw": 4.67
+    "home": 1.42,
+    "away": 7.69,
+    "draw": 4.93
    },
    "sharp_totals": {
-    "over": 1.81,
-    "under": 2.05
+    "over": 1.74,
+    "under": 2.18
    },
    "sharp_handicap": {
     "line": -0.25,
-    "home": 1.29,
-    "away": 3.74
+    "home": 1.28,
+    "away": 3.94
    },
    "ah": {
     "line": -0.25,
@@ -997,18 +994,18 @@
     2.0
    ],
    "sharp_odds": {
-    "home": 1.87,
-    "away": 3.73,
-    "draw": 4.26
+    "home": 1.95,
+    "away": 3.5,
+    "draw": 4.28
    },
    "sharp_totals": {
-    "over": 1.38,
-    "under": 3.09
+    "over": 1.36,
+    "under": 3.24
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.45,
-    "away": 2.9
+    "home": 1.51,
+    "away": 2.71
    },
    "ah": {
     "line": 0.0,
@@ -1017,7 +1014,7 @@
     "fair_home": 1.59,
     "fair_away": 2.7
    },
-   "briefing": "Ce duel de Championship oppose deux formations aux dynamiques serrées, où Birmingham cherchera à imposer son rythme à domicile. Le point tactique clé résidera dans la capacité de Cardiff à contenir la transition offensive adverse pour exploiter les espaces dans le camp số."
+   "briefing": "Birmingham reçoit Cardiff en Championship dans une rencontre charnière pour s'éloigner de la zone rouge. Tactiquement, la confrontation s'annonce fermée entre deux blocs prudents cherchant à exploiter les transitions rapides tout en verrouillant leur assise défensive."
   },
   {
    "league": "E1",
@@ -1068,18 +1065,18 @@
     1.6
    ],
    "sharp_odds": {
-    "home": 2.57,
-    "away": 2.56,
-    "draw": 3.91
+    "home": 2.56,
+    "away": 2.68,
+    "draw": 3.74
    },
    "sharp_totals": {
-    "over": 1.56,
-    "under": 2.49
+    "over": 1.68,
+    "under": 2.29
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.95,
-    "away": 1.93
+    "home": 1.91,
+    "away": 2.0
    },
    "ah": {
     "line": 0.0,
@@ -1138,18 +1135,18 @@
     2.2
    ],
    "sharp_odds": {
-    "home": 5.16,
-    "away": 1.63,
-    "draw": 4.43
+    "home": 5.04,
+    "away": 1.68,
+    "draw": 4.24
    },
    "sharp_totals": {
-    "over": 1.61,
-    "under": 2.41
+    "over": 1.62,
+    "under": 2.42
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 4.02,
-    "away": 1.27
+    "home": 3.89,
+    "away": 1.29
    },
    "ah": {
     "line": 0.0,
@@ -1208,13 +1205,13 @@
     1.2
    ],
    "sharp_odds": {
-    "home": 4.24,
-    "away": 1.78,
-    "draw": 4.27
+    "home": 4.25,
+    "away": 1.79,
+    "draw": 4.21
    },
    "sharp_totals": {
-    "over": 1.62,
-    "under": 2.38
+    "over": 1.63,
+    "under": 2.37
    },
    "sharp_handicap": {
     "line": 0.0,
@@ -1278,18 +1275,18 @@
     0.4
    ],
    "sharp_odds": {
-    "home": 3.62,
-    "away": 2.02,
-    "draw": 3.83
+    "home": 3.69,
+    "away": 2.0,
+    "draw": 3.82
    },
    "sharp_totals": {
-    "over": 1.69,
-    "under": 2.27
+    "over": 1.7,
+    "under": 2.24
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 2.71,
-    "away": 1.51
+    "home": 2.76,
+    "away": 1.49
    },
    "ah": {
     "line": 0.0,
@@ -1348,9 +1345,9 @@
     1.8
    ],
    "sharp_odds": {
-    "home": 6.7,
+    "home": 6.75,
     "away": 1.51,
-    "draw": 4.53
+    "draw": 4.48
    },
    "sharp_totals": {
     "over": 1.8,
@@ -1358,8 +1355,8 @@
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 5.25,
-    "away": 1.19
+    "home": 5.28,
+    "away": 1.18
    },
    "ah": {
     "line": 0.0,
@@ -1418,9 +1415,9 @@
     1.6
    ],
    "sharp_odds": {
-    "home": 1.58,
-    "away": 5.44,
-    "draw": 4.57
+    "home": 1.6,
+    "away": 5.41,
+    "draw": 4.5
    },
    "sharp_totals": {
     "over": 1.7,
@@ -1429,7 +1426,7 @@
    "sharp_handicap": {
     "line": 0.0,
     "home": 1.25,
-    "away": 4.28
+    "away": 4.24
    },
    "ah": {
     "line": 0.0,
@@ -1488,9 +1485,9 @@
     1.2
    ],
    "sharp_odds": {
-    "home": 2.12,
-    "away": 3.52,
-    "draw": 3.65
+    "home": 2.16,
+    "away": 3.43,
+    "draw": 3.6
    },
    "sharp_totals": {
     "over": 1.86,
@@ -1498,8 +1495,8 @@
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.55,
-    "away": 2.59
+    "home": 1.58,
+    "away": 2.52
    },
    "ah": {
     "line": 0.0,
@@ -1558,18 +1555,18 @@
     2.4
    ],
    "sharp_odds": {
-    "home": 5.02,
-    "away": 1.59,
-    "draw": 4.48
+    "home": 5.04,
+    "away": 1.58,
+    "draw": 4.51
    },
    "sharp_totals": {
-    "over": 1.52,
-    "under": 2.54
+    "over": 1.51,
+    "under": 2.59
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 3.97,
-    "away": 1.25
+    "home": 4.02,
+    "away": 1.26
    },
    "ah": {
     "line": 0.0,
@@ -1628,25 +1625,25 @@
     1.2
    ],
    "sharp_odds": {
-    "home": 1.13,
-    "away": 14.59,
-    "draw": 9.13
+    "home": 1.14,
+    "away": 13.83,
+    "draw": 8.73
    },
    "sharp_totals": {
-    "over": 1.27,
-    "under": 3.62
+    "over": 1.31,
+    "under": 3.36
    },
    "sharp_handicap": {
-    "line": -1.5,
-    "home": 1.38,
-    "away": 2.97
+    "line": -1.25,
+    "home": 1.3,
+    "away": 3.48
    },
    "ah": {
-    "line": -1.5,
-    "home": 0.6425,
-    "away": 0.3575,
-    "fair_home": 1.56,
-    "fair_away": 2.8
+    "line": -1.25,
+    "home": 0.6995,
+    "away": 0.3005,
+    "fair_home": 1.43,
+    "fair_away": 3.33
    }
   },
   {
@@ -1704,12 +1701,12 @@
    },
    "sharp_totals": {
     "over": 1.67,
-    "under": 2.23
+    "under": 2.25
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.59,
-    "away": 2.42
+    "home": 1.6,
+    "away": 2.43
    },
    "ah": {
     "line": 0.0,
@@ -1768,18 +1765,18 @@
     1.0
    ],
    "sharp_odds": {
-    "home": 2.25,
-    "away": 3.07,
-    "draw": 3.6
+    "home": 2.24,
+    "away": 3.05,
+    "draw": 3.66
    },
    "sharp_totals": {
-    "over": 1.74,
-    "under": 2.12
+    "over": 1.69,
+    "under": 2.22
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.66,
-    "away": 2.27
+    "home": 1.67,
+    "away": 2.28
    },
    "ah": {
     "line": 0.0,
@@ -1838,18 +1835,18 @@
     2.0
    ],
    "sharp_odds": {
-    "home": 5.63,
-    "away": 1.5,
-    "draw": 4.81
+    "home": 5.59,
+    "away": 1.51,
+    "draw": 4.72
    },
    "sharp_totals": {
-    "over": 1.36,
-    "under": 3.12
+    "over": 1.4,
+    "under": 2.98
    },
    "sharp_handicap": {
     "line": 0.25,
-    "home": 3.26,
-    "away": 1.34
+    "home": 3.24,
+    "away": 1.36
    },
    "ah": {
     "line": 0.25,
@@ -1909,17 +1906,17 @@
    ],
    "sharp_odds": {
     "home": 1.69,
-    "away": 4.58,
-    "draw": 4.12
+    "away": 4.57,
+    "draw": 4.13
    },
    "sharp_totals": {
     "over": 1.7,
-    "under": 2.17
+    "under": 2.2
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.3,
-    "away": 3.54
+    "home": 1.31,
+    "away": 3.56
    },
    "ah": {
     "line": 0.0,
@@ -1979,12 +1976,12 @@
    ],
    "sharp_odds": {
     "home": 2.6,
-    "away": 2.55,
-    "draw": 3.94
+    "away": 2.56,
+    "draw": 3.91
    },
    "sharp_totals": {
     "over": 1.46,
-    "under": 2.75
+    "under": 2.76
    },
    "sharp_handicap": {
     "line": 0.0,
@@ -1997,8 +1994,7 @@
     "away": 0.3816,
     "fair_home": 1.62,
     "fair_away": 2.62
-   },
-   "briefing": "Ce choc de Premier League oppose des Villans solides à domicile à des Reds ambitieux dans la course au sommet. Le duel tactique se jouera au milieu de terrain, où la capacité d'Aston Villa à contrer la transition rapide de Liverpool s'avère décisive."
+   }
   },
   {
    "league": "E0",
@@ -2049,18 +2045,18 @@
     2.0
    ],
    "sharp_odds": {
-    "home": 5.08,
-    "away": 1.62,
-    "draw": 4.52
+    "home": 4.91,
+    "away": 1.66,
+    "draw": 4.41
    },
    "sharp_totals": {
-    "over": 1.64,
-    "under": 2.35
+    "over": 1.65,
+    "under": 2.34
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 3.99,
-    "away": 1.27
+    "home": 3.82,
+    "away": 1.29
    },
    "ah": {
     "line": 0.0,
@@ -2068,8 +2064,7 @@
     "away": 0.5922,
     "fair_home": 2.45,
     "fair_away": 1.69
-   },
-   "briefing": "Ipswich accueille Chelsea en Premier League avec l'impératif de bousculer la hiérarchie pour s'éloigner de la zone rouge, tandis que les Blues visent le haut du tableau. Tactiquement, la clé résistera dans la capacité d'Ipswich à fermer les espaces face au pressing et à la transition rapide des visiteurs."
+   }
   },
   {
    "league": "P1",
@@ -2125,13 +2120,13 @@
     "draw": 3.38
    },
    "sharp_totals": {
-    "over": 1.88,
-    "under": 1.96
+    "over": 1.89,
+    "under": 1.97
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.85,
-    "away": 2.0
+    "home": 1.86,
+    "away": 2.01
    },
    "ah": {
     "line": 0.0,
@@ -2178,7 +2173,7 @@
     ],
     [
      "2-1",
-     0.0948
+     0.0947
     ]
    ],
    "elo": [
@@ -2873,176 +2868,26 @@
  "bets": [
   {
    "league": "E1",
-   "home": "Middlesbrough",
-   "away": "Bolton",
+   "home": "Birmingham",
+   "away": "Cardiff",
    "kickoff": "2026-12-29",
    "market": "OU25",
    "selection": "under",
    "line": 2.5,
    "label": "Moins de 2,5 buts",
-   "price": 2.81,
-   "p_model": 0.4908,
-   "p_fair": 0.3779,
-   "p_sharp": 0.3295,
-   "edge": 0.0618,
+   "price": 3.24,
+   "p_model": 0.4438,
+   "p_fair": 0.3317,
+   "p_sharp": 0.2836,
+   "edge": 0.0746,
    "book": "pinnacle",
    "n_books": 0,
    "multi_book": false,
    "stake_scale": 0.5,
-   "stake": 3.95,
-   "kelly_full": 0.0342,
-   "bet_id": "8dc7f38ec37c6c",
-   "created_at": "2026-12-29T01:11:57+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "P1",
-   "home": "Casa Pia",
-   "away": "Famalicao",
-   "kickoff": "2026-12-29",
-   "market": "1X2",
-   "selection": "away",
-   "line": null,
-   "label": "2 (extérieur)",
-   "price": 2.59,
-   "p_model": 0.4891,
-   "p_fair": 0.4086,
-   "p_sharp": 0.3742,
-   "edge": 0.0584,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 4.24,
-   "kelly_full": 0.0367,
-   "bet_id": "f29ccdf0e6d71e",
-   "created_at": "2026-12-29T01:11:57+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "E1",
-   "home": "Birmingham",
-   "away": "Cardiff",
-   "kickoff": "2026-12-29",
-   "market": "1X2",
-   "selection": "draw",
-   "line": null,
-   "label": "X (nul)",
-   "price": 4.26,
-   "p_model": 0.3078,
-   "p_fair": 0.248,
-   "p_sharp": 0.2223,
-   "edge": 0.0563,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 2.0,
-   "kelly_full": 0.0173,
-   "bet_id": "ad0e06cd8cfb72",
-   "created_at": "2026-12-29T01:11:57+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "E0",
-   "home": "Ipswich",
-   "away": "Chelsea",
-   "kickoff": "2026-12-30",
-   "market": "1X2",
-   "selection": "home",
-   "line": null,
-   "label": "1 (domicile)",
-   "price": 5.08,
-   "p_model": 0.2582,
-   "p_fair": 0.2075,
-   "p_sharp": 0.1857,
-   "edge": 0.0539,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 1.53,
-   "kelly_full": 0.0133,
-   "bet_id": "5369bcd6af59e9",
-   "created_at": "2026-12-29T01:11:57+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "E1",
-   "home": "Burnley",
-   "away": "Lincoln",
-   "kickoff": "2026-12-29",
-   "market": "1X2",
-   "selection": "away",
-   "line": null,
-   "label": "2 (extérieur)",
-   "price": 3.43,
-   "p_model": 0.3709,
-   "p_fair": 0.3069,
-   "p_sharp": 0.2794,
-   "edge": 0.0526,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 2.5,
-   "kelly_full": 0.0217,
-   "bet_id": "3357da11ee6d22",
-   "created_at": "2026-12-29T01:11:57+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "E0",
-   "home": "Aston Villa",
-   "away": "Liverpool",
-   "kickoff": "2026-12-30",
-   "market": "1X2",
-   "selection": "draw",
-   "line": null,
-   "label": "X (nul)",
-   "price": 3.94,
-   "p_model": 0.3115,
-   "p_fair": 0.2643,
-   "p_sharp": 0.244,
-   "edge": 0.0412,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 1.62,
-   "kelly_full": 0.0141,
-   "bet_id": "56addc0d1e968d",
-   "created_at": "2026-12-29T01:11:57+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "E0",
-   "home": "Newcastle",
-   "away": "Nott'm Forest",
-   "kickoff": "2026-12-30",
-   "market": "1X2",
-   "selection": "home",
-   "line": null,
-   "label": "1 (domicile)",
-   "price": 2.12,
-   "p_model": 0.5445,
-   "p_fair": 0.4866,
-   "p_sharp": 0.4618,
-   "edge": 0.0316,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 3.26,
-   "kelly_full": 0.0282,
-   "bet_id": "1004cafe967cfa",
-   "created_at": "2026-12-29T01:11:57+00:00",
+   "stake": 3.85,
+   "kelly_full": 0.0334,
+   "bet_id": "df2a395dbc77e0",
+   "created_at": "2026-12-29T13:45:27+00:00",
    "status": "open",
    "pnl": 0.0
   }
