@@ -1,15 +1,15 @@
 {
  "stats": {
-  "n": 586,
-  "hit_rate": 0.5051,
-  "logloss": 1.01092,
-  "brier": 0.60513,
+  "n": 587,
+  "hit_rate": 0.506,
+  "logloss": 1.01074,
+  "brier": 0.605,
   "n_total": 641,
   "by_league": [
    {
     "league": "E1",
-    "n": 107,
-    "hit_rate": 0.3925
+    "n": 108,
+    "hit_rate": 0.3981
    },
    {
     "league": "E0",
@@ -69,16 +69,16 @@
   ]
  },
  "stats_30d": {
-  "n": 378,
-  "hit_rate": 0.4841,
-  "logloss": 1.00282,
-  "brier": 0.60095,
+  "n": 379,
+  "hit_rate": 0.4855,
+  "logloss": 1.00255,
+  "brier": 0.60076,
   "n_total": 641,
   "by_league": [
    {
     "league": "E1",
-    "n": 60,
-    "hit_rate": 0.3333
+    "n": 61,
+    "hit_rate": 0.3443
    },
    {
     "league": "E0",
@@ -138,6 +138,27 @@
   ]
  },
  "recent": [
+  {
+   "pred_id": "c208641d6ada34",
+   "league": "E1",
+   "kickoff": "2026-12-29",
+   "home": "Millwall",
+   "away": "Portsmouth",
+   "p": {
+    "home": 0.406,
+    "draw": 0.2897,
+    "away": 0.3043
+   },
+   "xg": {
+    "home": 1.5,
+    "away": 1.05
+   },
+   "created_at": "2026-12-26T11:49:53+00:00",
+   "result": "4-2",
+   "outcome": "home",
+   "hit": true,
+   "settled_at": "2026-12-29T22:45:08+00:00"
+  },
   {
    "pred_id": "11b0040d995e4b",
    "league": "P1",
@@ -2636,34 +2657,13 @@
    "outcome": "draw",
    "hit": true,
    "settled_at": "2026-12-21T23:41:34+00:00"
-  },
-  {
-   "pred_id": "9a11e4803b5b0b",
-   "league": "SC0",
-   "kickoff": "2026-12-19",
-   "home": "Hibernian",
-   "away": "St Johnstone",
-   "p": {
-    "home": 0.4575,
-    "draw": 0.2464,
-    "away": 0.2961
-   },
-   "xg": {
-    "home": 1.7,
-    "away": 0.95
-   },
-   "created_at": "2026-12-16T01:23:41+00:00",
-   "result": "2-2",
-   "outcome": "draw",
-   "hit": false,
-   "settled_at": "2026-12-19T20:21:20+00:00"
   }
  ],
  "by_league": [
   {
    "league": "E1",
-   "n": 107,
-   "hit_rate": 0.3925
+   "n": 108,
+   "hit_rate": 0.3981
   },
   {
    "league": "E0",

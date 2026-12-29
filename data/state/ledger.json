@@ -7633,7 +7633,7 @@
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.13
+   "closing_price": 4.1
   },
   {
    "league": "E0",
@@ -7659,7 +7659,7 @@
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.6
+   "closing_price": 2.54
   },
   {
    "league": "E0",
@@ -7685,7 +7685,7 @@
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.25
+   "closing_price": 4.46
   },
   {
    "league": "SC0",
@@ -7711,7 +7711,7 @@
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.66
+   "closing_price": 3.72
   },
   {
    "league": "E0",
@@ -7737,7 +7737,7 @@
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.5
+   "closing_price": 4.47
   },
   {
    "league": "P1",
@@ -7763,7 +7763,7 @@
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.38
+   "closing_price": 3.42
   },
   {
    "league": "SC0",
@@ -7789,7 +7789,7 @@
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 1.581
+   "closing_price": 1.595
   },
   {
    "league": "E0",
@@ -7815,7 +7815,7 @@
    "created_at": "2026-12-27T21:31:20+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.41
+   "closing_price": 4.37
   },
   {
    "league": "E1",
@@ -7945,7 +7945,7 @@
    "created_at": "2026-12-29T01:11:57+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 4.91
+   "closing_price": 4.85
   },
   {
    "league": "E1",
@@ -7997,7 +7997,7 @@
    "created_at": "2026-12-29T01:11:57+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 3.91
+   "closing_price": 3.95
   },
   {
    "league": "E0",
@@ -8023,7 +8023,7 @@
    "created_at": "2026-12-29T01:11:57+00:00",
    "status": "open",
    "pnl": 0.0,
-   "closing_price": 2.16
+   "closing_price": 2.13
   },
   {
    "league": "E1",
@@ -8047,6 +8047,56 @@
    "kelly_full": 0.0334,
    "bet_id": "df2a395dbc77e0",
    "created_at": "2026-12-29T13:45:27+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "E1",
+   "home": "Bristol City",
+   "away": "West Ham",
+   "kickoff": "2027-01-01",
+   "market": "1X2",
+   "selection": "home",
+   "line": null,
+   "label": "1 (domicile)",
+   "price": 4.94,
+   "p_model": 0.3052,
+   "p_fair": 0.2213,
+   "p_sharp": 0.1854,
+   "edge": 0.0934,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 2.73,
+   "kelly_full": 0.0237,
+   "bet_id": "9e4cf8ac8c19c6",
+   "created_at": "2026-12-29T22:46:32+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "E1",
+   "home": "Southampton",
+   "away": "Cardiff",
+   "kickoff": "2027-01-01",
+   "market": "OU25",
+   "selection": "under",
+   "line": 2.5,
+   "label": "Moins de 2,5 buts",
+   "price": 3.47,
+   "p_model": 0.4044,
+   "p_fair": 0.2989,
+   "p_sharp": 0.2537,
+   "edge": 0.0372,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 1.74,
+   "kelly_full": 0.0151,
+   "bet_id": "ab2e5344298306",
+   "created_at": "2026-12-29T22:46:32+00:00",
    "status": "open",
    "pnl": 0.0
   }
@@ -9766,6 +9816,14 @@
    "settled": 0,
    "telegram": false,
    "duration_s": 159.6
+  },
+  {
+   "ts": "2026-12-29T22:46:35+00:00",
+   "fixtures": 27,
+   "bets": 2,
+   "settled": 0,
+   "telegram": false,
+   "duration_s": 93.6
   }
  ]
 }
