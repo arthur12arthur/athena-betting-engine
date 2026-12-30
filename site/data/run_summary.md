@@ -1,13 +1,13 @@
-## 🏛️ ATHENA — exécution du 29/12/2026 22:46 UTC
+## 🏛️ ATHENA — exécution du 30/12/2026 12:59 UTC
 
-**Bankroll papier : 1050.66 u** (+50.66 u · ROI +4.11 %) · 254 paris réglés · 25 en cours · modèle `athena-1.0-20261229`
+**Bankroll papier : 1050.66 u** (+50.66 u · ROI +4.11 %) · 254 paris réglés · 28 en cours · modèle `athena-1.0-20261230`
 
 | Indicateur | Valeur |
 |---|---|
-| Matchs analysés | 27 |
-| Value bets placés | 2 |
+| Matchs analysés | 51 |
+| Value bets placés | 3 |
 | Paris réglés ce run | 0 |
-| Exposition ouverte | 65.51 u |
+| Exposition ouverte | 75.04 u |
 | CLV moyen (cumulé) | +0.75 % |
 | Telegram | non configuré / désactivé |
 
@@ -15,8 +15,9 @@
 
 | Match | Coup d'envoi | Marché | Cote | Edge | Mise | Source |
 |---|---|---|---|---|---|---|
-| Bristol City – West Ham | 2027-01-01 | 1 (domicile) | **4.94** | +9.3 % | 2.73 u | sharp seul |
-| Southampton – Cardiff | 2027-01-01 | Moins de 2,5 buts | **3.47** | +3.7 % | 1.74 u | sharp seul |
+| West Brom – Stoke | 2027-01-01 | 1 (domicile) | **2.25** | +6.0 % | 5.58 u | sharp seul |
+| Man United – Sunderland | 2026-12-30 | 2 (extérieur) | **5.84** | +5.4 % | 1.29 u | sharp seul |
+| Aston Villa – Liverpool | 2026-12-30 | Moins de 2,5 buts | **2.92** | +4.4 % | 2.66 u | sharp seul |
 
 ### 📈 Historique des pronostics
 
@@ -28,4 +29,4 @@
   - I1 : 45 matchs, 55.6 % de bons pronostics
   - D1 : 43 matchs, 60.5 % de bons pronostics
 
-_durée 94 s · aucune mise réelle · 18+_
+_durée 123 s · aucune mise réelle · 18+_
