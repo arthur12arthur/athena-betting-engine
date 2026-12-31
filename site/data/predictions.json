@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-30T22:51:14+00:00",
+ "generated_at": "2026-12-31T13:19:10+00:00",
  "model": {
-  "version": "athena-1.0-20261230",
-  "trained_at": "2026-12-30T22:49:39.745695",
+  "version": "athena-1.0-20261231",
+  "trained_at": "2026-12-31T13:17:48.656526",
   "w_dc": 0.25,
-  "temperature": 0.897,
+  "temperature": 0.935,
   "calibration": {
-   "val_logloss_blend": 0.96963,
-   "val_logloss_calibrated": 0.96846
+   "val_logloss_blend": 0.97686,
+   "val_logloss_calibrated": 0.97642
   },
   "gbm_val": {
-   "val_logloss": 0.9715112537473966,
-   "val_acc": 0.5296251511487303
+   "val_logloss": 0.9791079258118857,
+   "val_acc": 0.5319148936170213
   },
-  "n_matches_train": 42151,
+  "n_matches_train": 42182,
   "n_leagues": 12,
   "markets": [
    "1X2",
@@ -41,138 +41,68 @@
    "away": "Wolves",
    "kickoff": "2027-01-01",
    "p": {
-    "home": 0.4451,
-    "draw": 0.2628,
-    "away": 0.2921
+    "home": 0.434,
+    "draw": 0.2423,
+    "away": 0.3237
    },
    "xg": {
-    "home": 1.44,
-    "away": 1.16
+    "home": 1.46,
+    "away": 1.18
    },
    "fair": {
-    "home": 2.25,
-    "draw": 3.81,
-    "away": 3.42
+    "home": 2.3,
+    "draw": 4.13,
+    "away": 3.09
    },
    "ou25": {
-    "over": 0.4883,
-    "under": 0.5117,
-    "fair_over": 2.05,
-    "fair_under": 1.95
+    "over": 0.4916,
+    "under": 0.5084,
+    "fair_over": 2.03,
+    "fair_under": 1.97
    },
-   "btts": 0.5327,
+   "btts": 0.5235,
    "scores": [
     [
      "1-1",
-     0.125
+     0.1152
     ],
     [
      "1-0",
-     0.1102
+     0.1058
     ],
     [
-     "2-1",
-     0.0947
+     "0-1",
+     0.0901
     ]
    ],
    "elo": [
-    1471,
-    1511
+    1483,
+    1509
    ],
    "form": [
     1.8,
-    1.6
+    1.2
    ],
    "sharp_odds": {
-    "home": 3.38,
-    "away": 2.09,
-    "draw": 3.65
+    "home": 3.48,
+    "away": 2.08,
+    "draw": 3.71
    },
    "sharp_totals": {
-    "over": 1.84,
-    "under": 2.0
+    "over": 1.85,
+    "under": 2.02
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 2.52,
-    "away": 1.55
+    "home": 2.59,
+    "away": 1.54
    },
    "ah": {
     "line": 0.0,
-    "home": 0.5765,
-    "away": 0.4235,
-    "fair_home": 1.73,
-    "fair_away": 2.36
-   }
-  },
-  {
-   "league": "E1",
-   "home": "West Brom",
-   "away": "Stoke",
-   "kickoff": "2027-01-01",
-   "p": {
-    "home": 0.5707,
-    "draw": 0.2661,
-    "away": 0.1632
-   },
-   "xg": {
-    "home": 1.36,
-    "away": 1.0
-   },
-   "fair": {
-    "home": 1.75,
-    "draw": 3.76,
-    "away": 6.13
-   },
-   "ou25": {
-    "over": 0.4842,
-    "under": 0.5158,
-    "fair_over": 2.07,
-    "fair_under": 1.94
-   },
-   "btts": 0.512,
-   "scores": [
-    [
-     "1-0",
-     0.131
-    ],
-    [
-     "1-1",
-     0.1261
-    ],
-    [
-     "2-1",
-     0.1071
-    ]
-   ],
-   "elo": [
-    1543,
-    1478
-   ],
-   "form": [
-    1.6,
-    1.4
-   ],
-   "sharp_odds": {
-    "home": 2.25,
-    "away": 3.24,
-    "draw": 3.4
-   },
-   "sharp_totals": {
-    "over": 2.12,
-    "under": 1.74
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 1.62,
-    "away": 2.34
-   },
-   "ah": {
-    "line": 0.0,
-    "home": 0.7037,
-    "away": 0.2963,
-    "fair_home": 1.42,
-    "fair_away": 3.38
+    "home": 0.5551,
+    "away": 0.4449,
+    "fair_home": 1.8,
+    "fair_away": 2.25
    }
   },
   {
@@ -181,69 +111,70 @@
    "away": "Portsmouth",
    "kickoff": "2027-01-01",
    "p": {
-    "home": 0.4538,
-    "draw": 0.2933,
-    "away": 0.2529
+    "home": 0.4149,
+    "draw": 0.292,
+    "away": 0.2931
    },
    "xg": {
     "home": 1.5,
-    "away": 1.06
+    "away": 1.04
    },
    "fair": {
-    "home": 2.2,
-    "draw": 3.41,
-    "away": 3.95
+    "home": 2.41,
+    "draw": 3.42,
+    "away": 3.41
    },
    "ou25": {
-    "over": 0.4789,
-    "under": 0.5211,
-    "fair_over": 2.09,
-    "fair_under": 1.92
+    "over": 0.4609,
+    "under": 0.5391,
+    "fair_over": 2.17,
+    "fair_under": 1.86
    },
-   "btts": 0.5354,
+   "btts": 0.5202,
    "scores": [
     [
      "1-1",
-     0.1394
+     0.1388
     ],
     [
      "1-0",
-     0.1064
+     0.1026
     ],
     [
-     "2-1",
-     0.0902
+     "0-1",
+     0.0877
     ]
    ],
    "elo": [
-    1511,
-    1451
+    1497,
+    1440
    ],
    "form": [
     1.4,
     0.8
    ],
    "sharp_odds": {
-    "home": 1.77,
-    "away": 4.57,
-    "draw": 3.74
+    "home": 1.8,
+    "away": 4.58,
+    "draw": 3.61
    },
    "sharp_totals": {
-    "over": 1.94,
-    "under": 1.89
+    "over": 2.08,
+    "under": 1.78
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.32,
+    "home": 1.33,
     "away": 3.43
    },
    "ah": {
     "line": 0.0,
-    "home": 0.6004,
-    "away": 0.3996,
-    "fair_home": 1.67,
-    "fair_away": 2.5
-   }
+    "home": 0.5609,
+    "away": 0.4391,
+    "fair_home": 1.78,
+    "fair_away": 2.28
+   },
+   "briefing": "Ce duel de Championship oppose deux formations aux ambitions distinctes dans la hiérarchie du championnat anglais. Sur le plan tactique, la clé résistera dans la capacité de Portsmouth à exploiter les espaces concédés par un bloc domicile porté vers l'offensive."
   },
   {
    "league": "E1",
@@ -251,68 +182,68 @@
    "away": "West Ham",
    "kickoff": "2027-01-01",
    "p": {
-    "home": 0.3052,
-    "draw": 0.2359,
-    "away": 0.4589
+    "home": 0.2316,
+    "draw": 0.2282,
+    "away": 0.5401
    },
    "xg": {
-    "home": 1.36,
-    "away": 1.42
+    "home": 1.42,
+    "away": 1.41
    },
    "fair": {
-    "home": 3.28,
-    "draw": 4.24,
-    "away": 2.18
+    "home": 4.32,
+    "draw": 4.38,
+    "away": 1.85
    },
    "ou25": {
-    "over": 0.517,
-    "under": 0.483,
-    "fair_over": 1.93,
-    "fair_under": 2.07
+    "over": 0.5342,
+    "under": 0.4658,
+    "fair_over": 1.87,
+    "fair_under": 2.15
    },
-   "btts": 0.5377,
+   "btts": 0.5342,
    "scores": [
     [
-     "1-1",
-     0.1119
+     "0-1",
+     0.1087
     ],
     [
-     "0-1",
-     0.1002
+     "1-1",
+     0.1081
     ],
     [
      "1-2",
-     0.0905
+     0.0993
     ]
    ],
    "elo": [
-    1361,
-    1525
+    1346,
+    1546
    ],
    "form": [
     0.2,
-    1.6
+    2.0
    ],
    "sharp_odds": {
-    "home": 5.2,
-    "away": 1.62,
-    "draw": 4.13
+    "home": 5.26,
+    "away": 1.61,
+    "draw": 4.14
    },
    "sharp_totals": {
-    "over": 1.78,
-    "under": 2.06
+    "over": 1.79,
+    "under": 2.07
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 4.03,
+    "home": 4.1,
     "away": 1.25
    },
    "ah": {
     "line": 0.0,
-    "home": 0.4232,
-    "away": 0.5768,
-    "fair_home": 2.36,
-    "fair_away": 1.73
+    "home": 0.3457,
+    "away": 0.6543,
+    "fair_home": 2.89,
+    "fair_away": 1.53
    }
   },
   {
@@ -321,68 +252,68 @@
    "away": "Blackburn",
    "kickoff": "2027-01-01",
    "p": {
-    "home": 0.4258,
-    "draw": 0.285,
-    "away": 0.2892
+    "home": 0.4451,
+    "draw": 0.2703,
+    "away": 0.2846
    },
    "xg": {
-    "home": 1.34,
-    "away": 1.1
+    "home": 1.37,
+    "away": 1.11
    },
    "fair": {
-    "home": 2.35,
-    "draw": 3.51,
-    "away": 3.46
+    "home": 2.25,
+    "draw": 3.7,
+    "away": 3.51
    },
    "ou25": {
-    "over": 0.4589,
-    "under": 0.5411,
+    "over": 0.4582,
+    "under": 0.5418,
     "fair_over": 2.18,
     "fair_under": 1.85
    },
-   "btts": 0.5171,
+   "btts": 0.5067,
    "scores": [
     [
      "1-1",
-     0.1354
+     0.1284
     ],
     [
      "1-0",
-     0.111
+     0.1162
     ],
     [
      "2-1",
-     0.0883
+     0.0905
     ]
    ],
    "elo": [
-    1415,
-    1423
+    1416,
+    1437
    ],
    "form": [
     1.8,
-    0.2
+    0.8
    ],
    "sharp_odds": {
     "home": 2.32,
-    "away": 3.02,
-    "draw": 3.51
+    "away": 3.01,
+    "draw": 3.52
    },
    "sharp_totals": {
-    "over": 1.91,
-    "under": 1.93
+    "over": 1.9,
+    "under": 1.94
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.69,
-    "away": 2.21
+    "home": 1.7,
+    "away": 2.22
    },
    "ah": {
     "line": 0.0,
-    "home": 0.5683,
-    "away": 0.4317,
-    "fair_home": 1.76,
-    "fair_away": 2.32
+    "home": 0.5803,
+    "away": 0.4197,
+    "fair_home": 1.72,
+    "fair_away": 2.38
    }
   },
   {
@@ -391,69 +322,70 @@
    "away": "Preston",
    "kickoff": "2027-01-01",
    "p": {
-    "home": 0.674,
-    "draw": 0.2186,
-    "away": 0.1073
+    "home": 0.6411,
+    "draw": 0.2389,
+    "away": 0.12
    },
    "xg": {
-    "home": 1.87,
-    "away": 1.0
+    "home": 1.9,
+    "away": 0.98
    },
    "fair": {
-    "home": 1.48,
-    "draw": 4.57,
-    "away": 9.32
+    "home": 1.56,
+    "draw": 4.19,
+    "away": 8.33
    },
    "ou25": {
-    "over": 0.5257,
-    "under": 0.4743,
-    "fair_over": 1.9,
-    "fair_under": 2.11
+    "over": 0.5193,
+    "under": 0.4807,
+    "fair_over": 1.93,
+    "fair_under": 2.08
    },
-   "btts": 0.4584,
+   "btts": 0.4842,
    "scores": [
     [
-     "2-0",
-     0.1277
+     "1-0",
+     0.1194
     ],
     [
-     "1-0",
-     0.1222
+     "2-0",
+     0.1193
     ],
     [
      "1-1",
-     0.1031
+     0.1133
     ]
    ],
    "elo": [
-    1572,
-    1374
+    1576,
+    1408
    ],
    "form": [
-    2.0,
-    0.6
+    2.4,
+    1.0
    ],
    "sharp_odds": {
     "home": 1.29,
     "away": 8.91,
-    "draw": 6.07
+    "draw": 6.06
    },
    "sharp_totals": {
-    "over": 1.47,
-    "under": 2.66
+    "over": 1.48,
+    "under": 2.67
    },
    "sharp_handicap": {
     "line": -0.75,
     "home": 1.33,
-    "away": 3.37
+    "away": 3.39
    },
    "ah": {
     "line": -0.75,
-    "home": 0.6136,
-    "away": 0.3864,
-    "fair_home": 1.63,
-    "fair_away": 2.59
-   }
+    "home": 0.5801,
+    "away": 0.4199,
+    "fair_home": 1.72,
+    "fair_away": 2.38
+   },
+   "briefing": "Middlesbrough reçoit Preston dans cette rencontre de Championship avec l'impératif de l'emporter pour maintenir ses ambitions au classement face à un adversaire redoutable dans l'organisation défensive. Le point tactique clé réside dans la capacité des locaux à briser le bloc compact adverse tout en contenant les transitions rapides des visiteurs."
   },
   {
    "league": "E1",
@@ -461,68 +393,68 @@
    "away": "Lincoln",
    "kickoff": "2027-01-01",
    "p": {
-    "home": 0.5073,
-    "draw": 0.3014,
-    "away": 0.1913
+    "home": 0.4516,
+    "draw": 0.2913,
+    "away": 0.2571
    },
    "xg": {
-    "home": 1.68,
+    "home": 1.75,
     "away": 1.18
    },
    "fair": {
-    "home": 1.97,
-    "draw": 3.32,
-    "away": 5.23
+    "home": 2.21,
+    "draw": 3.43,
+    "away": 3.89
    },
    "ou25": {
-    "over": 0.4731,
-    "under": 0.5269,
-    "fair_over": 2.11,
-    "fair_under": 1.9
+    "over": 0.4693,
+    "under": 0.5307,
+    "fair_over": 2.13,
+    "fair_under": 1.88
    },
-   "btts": 0.5209,
+   "btts": 0.518,
    "scores": [
     [
      "1-1",
-     0.1427
+     0.1376
     ],
     [
      "1-0",
-     0.1133
+     0.1016
     ],
     [
-     "2-0",
-     0.0934
+     "0-0",
+     0.0877
     ]
    ],
    "elo": [
-    1528,
-    1418
+    1533,
+    1409
    ],
    "form": [
-    1.4,
+    1.8,
     1.2
    ],
    "sharp_odds": {
-    "home": 1.68,
-    "away": 4.57,
-    "draw": 4.23
+    "home": 1.67,
+    "away": 4.6,
+    "draw": 4.26
    },
    "sharp_totals": {
     "over": 1.72,
-    "under": 2.14
+    "under": 2.16
    },
    "sharp_handicap": {
     "line": 0.0,
     "home": 1.3,
-    "away": 3.56
+    "away": 3.61
    },
    "ah": {
     "line": 0.0,
-    "home": 0.658,
-    "away": 0.342,
-    "fair_home": 1.52,
-    "fair_away": 2.92
+    "home": 0.5972,
+    "away": 0.4028,
+    "fair_home": 1.67,
+    "fair_away": 2.48
    }
   },
   {
@@ -531,68 +463,68 @@
    "away": "Cardiff",
    "kickoff": "2027-01-01",
    "p": {
-    "home": 0.5725,
-    "draw": 0.2842,
-    "away": 0.1433
+    "home": 0.6094,
+    "draw": 0.2474,
+    "away": 0.1432
    },
    "xg": {
-    "home": 1.94,
-    "away": 1.08
+    "home": 2.0,
+    "away": 1.06
    },
    "fair": {
-    "home": 1.75,
-    "draw": 3.52,
+    "home": 1.64,
+    "draw": 4.04,
     "away": 6.98
    },
    "ou25": {
-    "over": 0.5956,
-    "under": 0.4044,
-    "fair_over": 1.68,
-    "fair_under": 2.47
+    "over": 0.6122,
+    "under": 0.3878,
+    "fair_over": 1.63,
+    "fair_under": 2.58
    },
-   "btts": 0.6105,
+   "btts": 0.5995,
    "scores": [
     [
      "1-1",
-     0.1294
+     0.1127
     ],
     [
      "2-1",
-     0.0971
+     0.1006
     ],
     [
      "2-0",
-     0.0849
+     0.0898
     ]
    ],
    "elo": [
-    1543,
-    1424
+    1522,
+    1438
    ],
    "form": [
     0.8,
     2.0
    ],
    "sharp_odds": {
-    "home": 1.95,
-    "away": 3.32,
-    "draw": 4.25
+    "home": 1.97,
+    "away": 3.29,
+    "draw": 4.23
    },
    "sharp_totals": {
     "over": 1.31,
-    "under": 3.44
+    "under": 3.46
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.52,
-    "away": 2.59
+    "home": 1.53,
+    "away": 2.57
    },
    "ah": {
     "line": 0.0,
-    "home": 0.7146,
-    "away": 0.2854,
-    "fair_home": 1.4,
-    "fair_away": 3.5
+    "home": 0.7331,
+    "away": 0.2669,
+    "fair_home": 1.36,
+    "fair_away": 3.75
    }
   },
   {
@@ -601,68 +533,68 @@
    "away": "Charlton",
    "kickoff": "2027-01-01",
    "p": {
-    "home": 0.6107,
-    "draw": 0.2304,
-    "away": 0.1589
+    "home": 0.5702,
+    "draw": 0.2544,
+    "away": 0.1753
    },
    "xg": {
-    "home": 1.44,
-    "away": 0.99
+    "home": 1.49,
+    "away": 0.97
    },
    "fair": {
-    "home": 1.64,
-    "draw": 4.34,
-    "away": 6.29
+    "home": 1.75,
+    "draw": 3.93,
+    "away": 5.7
    },
    "ou25": {
-    "over": 0.5158,
-    "under": 0.4842,
-    "fair_over": 1.94,
-    "fair_under": 2.07
+    "over": 0.5125,
+    "under": 0.4875,
+    "fair_over": 1.95,
+    "fair_under": 2.05
    },
-   "btts": 0.5082,
+   "btts": 0.5187,
    "scores": [
     [
+     "1-1",
+     0.1206
+    ],
+    [
      "1-0",
-     0.1262
+     0.114
     ],
     [
      "2-0",
-     0.1096
-    ],
-    [
-     "1-1",
-     0.1092
+     0.1018
     ]
    ],
    "elo": [
-    1501,
-    1410
+    1498,
+    1405
    ],
    "form": [
-    1.2,
-    1.6
+    0.8,
+    1.0
    ],
    "sharp_odds": {
     "home": 1.55,
-    "away": 5.61,
-    "draw": 4.36
+    "away": 5.62,
+    "draw": 4.35
    },
    "sharp_totals": {
-    "over": 1.67,
+    "over": 1.68,
     "under": 2.23
    },
    "sharp_handicap": {
     "line": 0.0,
     "home": 1.22,
-    "away": 4.41
+    "away": 4.45
    },
    "ah": {
     "line": 0.0,
-    "home": 0.7259,
-    "away": 0.2741,
-    "fair_home": 1.38,
-    "fair_away": 3.65
+    "home": 0.6975,
+    "away": 0.3025,
+    "fair_home": 1.43,
+    "fair_away": 3.31
    }
   },
   {
@@ -671,47 +603,47 @@
    "away": "QPR",
    "kickoff": "2027-01-01",
    "p": {
-    "home": 0.4011,
-    "draw": 0.2653,
-    "away": 0.3336
+    "home": 0.4204,
+    "draw": 0.2833,
+    "away": 0.2963
    },
    "xg": {
-    "home": 1.36,
+    "home": 1.4,
     "away": 1.24
    },
    "fair": {
-    "home": 2.49,
-    "draw": 3.77,
-    "away": 3.0
+    "home": 2.38,
+    "draw": 3.53,
+    "away": 3.38
    },
    "ou25": {
-    "over": 0.4871,
-    "under": 0.5129,
-    "fair_over": 2.05,
-    "fair_under": 1.95
+    "over": 0.4621,
+    "under": 0.5379,
+    "fair_over": 2.16,
+    "fair_under": 1.86
    },
-   "btts": 0.5347,
+   "btts": 0.519,
    "scores": [
     [
      "1-1",
-     0.1262
+     0.1346
     ],
     [
      "1-0",
-     0.1014
+     0.1085
     ],
     [
-     "0-1",
-     0.0876
+     "2-1",
+     0.087
     ]
    ],
    "elo": [
-    1371,
-    1464
+    1373,
+    1467
    ],
    "form": [
-    1.0,
-    0.8
+    1.2,
+    1.0
    ],
    "sharp_odds": {
     "home": 2.88,
@@ -719,20 +651,90 @@
     "draw": 3.6
    },
    "sharp_totals": {
-    "over": 1.79,
+    "over": 1.81,
     "under": 2.04
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 2.12,
+    "home": 2.14,
     "away": 1.75
    },
    "ah": {
     "line": 0.0,
-    "home": 0.5338,
-    "away": 0.4662,
-    "fair_home": 1.87,
-    "fair_away": 2.14
+    "home": 0.5621,
+    "away": 0.4379,
+    "fair_home": 1.78,
+    "fair_away": 2.28
+   }
+  },
+  {
+   "league": "E1",
+   "home": "West Brom",
+   "away": "Stoke",
+   "kickoff": "2027-01-01",
+   "p": {
+    "home": 0.4358,
+    "draw": 0.2895,
+    "away": 0.2747
+   },
+   "xg": {
+    "home": 1.38,
+    "away": 1.0
+   },
+   "fair": {
+    "home": 2.29,
+    "draw": 3.45,
+    "away": 3.64
+   },
+   "ou25": {
+    "over": 0.454,
+    "under": 0.546,
+    "fair_over": 2.2,
+    "fair_under": 1.83
+   },
+   "btts": 0.5119,
+   "scores": [
+    [
+     "1-1",
+     0.1373
+    ],
+    [
+     "1-0",
+     0.1116
+    ],
+    [
+     "0-0",
+     0.0879
+    ]
+   ],
+   "elo": [
+    1509,
+    1493
+   ],
+   "form": [
+    1.0,
+    1.4
+   ],
+   "sharp_odds": {
+    "home": 2.21,
+    "away": 3.27,
+    "draw": 3.45
+   },
+   "sharp_totals": {
+    "over": 2.09,
+    "under": 1.77
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 1.61,
+    "away": 2.39
+   },
+   "ah": {
+    "line": 0.0,
+    "home": 0.5806,
+    "away": 0.4194,
+    "fair_home": 1.72,
+    "fair_away": 2.38
    }
   },
   {
@@ -741,68 +743,68 @@
    "away": "Bolton",
    "kickoff": "2027-01-01",
    "p": {
-    "home": 0.5542,
-    "draw": 0.2561,
-    "away": 0.1897
+    "home": 0.5074,
+    "draw": 0.2892,
+    "away": 0.2034
    },
    "xg": {
-    "home": 1.67,
+    "home": 1.7,
     "away": 1.24
    },
    "fair": {
-    "home": 1.8,
-    "draw": 3.9,
-    "away": 5.27
+    "home": 1.97,
+    "draw": 3.46,
+    "away": 4.92
    },
    "ou25": {
-    "over": 0.5005,
-    "under": 0.4995,
-    "fair_over": 2.0,
-    "fair_under": 2.0
+    "over": 0.4843,
+    "under": 0.5157,
+    "fair_over": 2.06,
+    "fair_under": 1.94
    },
-   "btts": 0.5226,
+   "btts": 0.526,
    "scores": [
     [
-     "1-0",
-     0.1229
+     "1-1",
+     0.1368
     ],
     [
-     "1-1",
-     0.1213
+     "1-0",
+     0.1117
     ],
     [
      "2-1",
-     0.1039
+     0.0929
     ]
    ],
    "elo": [
-    1522,
-    1407
+    1507,
+    1403
    ],
    "form": [
-    2.0,
-    2.4
+    1.8,
+    1.8
    ],
    "sharp_odds": {
-    "home": 1.93,
-    "away": 3.93,
-    "draw": 3.59
+    "home": 1.95,
+    "away": 3.97,
+    "draw": 3.52
    },
    "sharp_totals": {
-    "over": 1.94,
-    "under": 1.89
+    "over": 2.04,
+    "under": 1.83
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.42,
-    "away": 2.91
+    "home": 1.43,
+    "away": 2.93
    },
    "ah": {
     "line": 0.0,
-    "home": 0.6822,
-    "away": 0.3178,
-    "fair_home": 1.47,
-    "fair_away": 3.15
+    "home": 0.652,
+    "away": 0.348,
+    "fair_home": 1.53,
+    "fair_away": 2.87
    }
   },
   {
@@ -811,68 +813,68 @@
    "away": "Sheffield United",
    "kickoff": "2027-01-01",
    "p": {
-    "home": 0.3224,
-    "draw": 0.2294,
-    "away": 0.4482
+    "home": 0.3364,
+    "draw": 0.2246,
+    "away": 0.439
    },
    "xg": {
-    "home": 1.49,
-    "away": 1.15
+    "home": 1.46,
+    "away": 1.13
    },
    "fair": {
-    "home": 3.1,
-    "draw": 4.36,
-    "away": 2.23
+    "home": 2.97,
+    "draw": 4.45,
+    "away": 2.28
    },
    "ou25": {
-    "over": 0.4868,
-    "under": 0.5132,
-    "fair_over": 2.05,
-    "fair_under": 1.95
+    "over": 0.4937,
+    "under": 0.5063,
+    "fair_over": 2.03,
+    "fair_under": 1.98
    },
-   "btts": 0.5092,
+   "btts": 0.51,
    "scores": [
     [
-     "0-1",
-     0.1152
-    ],
-    [
      "1-1",
-     0.1091
+     0.1068
     ],
     [
-     "1-2",
-     0.0939
+     "0-1",
+     0.1066
+    ],
+    [
+     "1-0",
+     0.0943
     ]
    ],
    "elo": [
-    1386,
-    1501
+    1395,
+    1500
    ],
    "form": [
-    0.6,
+    1.0,
     1.6
    ],
    "sharp_odds": {
-    "home": 3.18,
-    "away": 2.27,
-    "draw": 3.43
+    "home": 3.19,
+    "away": 2.28,
+    "draw": 3.4
    },
    "sharp_totals": {
-    "over": 1.87,
-    "under": 1.97
+    "over": 1.91,
+    "under": 1.94
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 2.31,
-    "away": 1.64
+    "home": 2.32,
+    "away": 1.65
    },
    "ah": {
     "line": 0.0,
-    "home": 0.4371,
-    "away": 0.5629,
-    "fair_home": 2.29,
-    "fair_away": 1.78
+    "home": 0.4487,
+    "away": 0.5513,
+    "fair_home": 2.23,
+    "fair_away": 1.81
    }
   },
   {
@@ -881,52 +883,52 @@
    "away": "Everton",
    "kickoff": "2027-01-01",
    "p": {
-    "home": 0.4995,
-    "draw": 0.306,
-    "away": 0.1945
+    "home": 0.5254,
+    "draw": 0.2985,
+    "away": 0.1761
    },
    "xg": {
-    "home": 1.33,
-    "away": 1.08
+    "home": 1.32,
+    "away": 1.09
    },
    "fair": {
-    "home": 2.0,
-    "draw": 3.27,
-    "away": 5.14
+    "home": 1.9,
+    "draw": 3.35,
+    "away": 5.68
    },
    "ou25": {
-    "over": 0.4656,
-    "under": 0.5344,
-    "fair_over": 2.15,
-    "fair_under": 1.87
+    "over": 0.4845,
+    "under": 0.5155,
+    "fair_over": 2.06,
+    "fair_under": 1.94
    },
-   "btts": 0.5179,
+   "btts": 0.5185,
    "scores": [
     [
      "1-1",
-     0.1453
+     0.1417
     ],
     [
      "1-0",
-     0.1144
+     0.1091
     ],
     [
      "2-0",
-     0.0919
+     0.0953
     ]
    ],
    "elo": [
-    1599,
-    1498
+    1620,
+    1502
    ],
    "form": [
-    1.4,
-    0.2
+    2.0,
+    0.4
    ],
    "sharp_odds": {
-    "home": 1.84,
-    "away": 4.69,
-    "draw": 3.62
+    "home": 1.83,
+    "away": 4.74,
+    "draw": 3.64
    },
    "sharp_totals": {
     "over": 2.12,
@@ -934,15 +936,15 @@
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.35,
-    "away": 3.45
+    "home": 1.34,
+    "away": 3.5
    },
    "ah": {
     "line": 0.0,
-    "home": 0.6525,
-    "away": 0.3475,
-    "fair_home": 1.53,
-    "fair_away": 2.88
+    "home": 0.6747,
+    "away": 0.3253,
+    "fair_home": 1.48,
+    "fair_away": 3.07
    }
   },
   {
@@ -951,38 +953,38 @@
    "away": "Genoa",
    "kickoff": "2027-01-02",
    "p": {
-    "home": 0.3272,
-    "draw": 0.3743,
-    "away": 0.2985
+    "home": 0.3199,
+    "draw": 0.3306,
+    "away": 0.3495
    },
    "xg": {
     "home": 1.19,
     "away": 1.16
    },
    "fair": {
-    "home": 3.06,
-    "draw": 2.67,
-    "away": 3.35
+    "home": 3.13,
+    "draw": 3.03,
+    "away": 2.86
    },
    "ou25": {
-    "over": 0.3937,
-    "under": 0.6063,
-    "fair_over": 2.54,
-    "fair_under": 1.65
+    "over": 0.416,
+    "under": 0.584,
+    "fair_over": 2.4,
+    "fair_under": 1.71
    },
-   "btts": 0.5074,
+   "btts": 0.505,
    "scores": [
     [
      "1-1",
-     0.1764
+     0.1563
+    ],
+    [
+     "0-1",
+     0.1074
     ],
     [
      "0-0",
-     0.1249
-    ],
-    [
-     "1-0",
-     0.0976
+     0.1072
     ]
    ],
    "elo": [
@@ -994,9 +996,9 @@
     0.8
    ],
    "sharp_odds": {
-    "home": 2.77,
-    "away": 2.96,
-    "draw": 3.02
+    "home": 2.78,
+    "away": 2.97,
+    "draw": 3.0
    },
    "sharp_totals": {
     "over": 2.56,
@@ -1009,80 +1011,10 @@
    },
    "ah": {
     "line": 0.0,
-    "home": 0.5144,
-    "away": 0.4856,
-    "fair_home": 1.94,
-    "fair_away": 2.06
-   }
-  },
-  {
-   "league": "E0",
-   "home": "Brighton",
-   "away": "Man United",
-   "kickoff": "2027-01-02",
-   "p": {
-    "home": 0.6191,
-    "draw": 0.2294,
-    "away": 0.1515
-   },
-   "xg": {
-    "home": 1.74,
-    "away": 1.28
-   },
-   "fair": {
-    "home": 1.62,
-    "draw": 4.36,
-    "away": 6.6
-   },
-   "ou25": {
-    "over": 0.5635,
-    "under": 0.4365,
-    "fair_over": 1.77,
-    "fair_under": 2.29
-   },
-   "btts": 0.5433,
-   "scores": [
-    [
-     "1-1",
-     0.108
-    ],
-    [
-     "1-0",
-     0.1077
-    ],
-    [
-     "2-1",
-     0.1043
-    ]
-   ],
-   "elo": [
-    1645,
-    1534
-   ],
-   "form": [
-    2.2,
-    1.2
-   ],
-   "sharp_odds": {
-    "home": 1.82,
-    "away": 4.02,
-    "draw": 4.27
-   },
-   "sharp_totals": {
-    "over": 1.53,
-    "under": 2.61
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 1.4,
-    "away": 3.1
-   },
-   "ah": {
-    "line": 0.0,
-    "home": 0.7338,
-    "away": 0.2662,
-    "fair_home": 1.36,
-    "fair_away": 3.76
+    "home": 0.4852,
+    "away": 0.5148,
+    "fair_home": 2.06,
+    "fair_away": 1.94
    }
   },
   {
@@ -1091,68 +1023,138 @@
    "away": "Dundee United",
    "kickoff": "2027-01-02",
    "p": {
-    "home": 0.4284,
+    "home": 0.3394,
     "draw": 0.2895,
-    "away": 0.2821
+    "away": 0.3711
    },
    "xg": {
     "home": 1.58,
     "away": 1.28
    },
    "fair": {
-    "home": 2.33,
+    "home": 2.95,
     "draw": 3.45,
-    "away": 3.54
+    "away": 2.69
    },
    "ou25": {
-    "over": 0.4834,
-    "under": 0.5166,
-    "fair_over": 2.07,
-    "fair_under": 1.94
+    "over": 0.4681,
+    "under": 0.5319,
+    "fair_over": 2.14,
+    "fair_under": 1.88
    },
-   "btts": 0.5436,
+   "btts": 0.5292,
    "scores": [
     [
      "1-1",
-     0.1373
+     0.1371
+    ],
+    [
+     "0-1",
+     0.0999
     ],
     [
      "1-0",
-     0.1066
-    ],
-    [
-     "2-1",
-     0.0925
+     0.0888
     ]
    ],
    "elo": [
-    1424,
-    1490
+    1420,
+    1484
    ],
    "form": [
     1.2,
     1.8
    ],
    "sharp_odds": {
-    "home": 2.89,
-    "away": 2.35,
-    "draw": 3.65
+    "home": 3.03,
+    "away": 2.29,
+    "draw": 3.58
    },
    "sharp_totals": {
-    "over": 1.67,
-    "under": 2.23
+    "over": 1.68,
+    "under": 2.22
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 2.14,
-    "away": 1.74
+    "home": 2.23,
+    "away": 1.68
    },
    "ah": {
     "line": 0.0,
-    "home": 0.5731,
-    "away": 0.4269,
-    "fair_home": 1.74,
-    "fair_away": 2.34
+    "home": 0.4842,
+    "away": 0.5158,
+    "fair_home": 2.07,
+    "fair_away": 1.94
+   }
+  },
+  {
+   "league": "E0",
+   "home": "Brighton",
+   "away": "Man United",
+   "kickoff": "2027-01-02",
+   "p": {
+    "home": 0.6334,
+    "draw": 0.2254,
+    "away": 0.1412
+   },
+   "xg": {
+    "home": 1.74,
+    "away": 1.24
+   },
+   "fair": {
+    "home": 1.58,
+    "draw": 4.44,
+    "away": 7.08
+   },
+   "ou25": {
+    "over": 0.5632,
+    "under": 0.4368,
+    "fair_over": 1.78,
+    "fair_under": 2.29
+   },
+   "btts": 0.5311,
+   "scores": [
+    [
+     "1-0",
+     0.108
+    ],
+    [
+     "2-0",
+     0.1078
+    ],
+    [
+     "1-1",
+     0.1064
+    ]
+   ],
+   "elo": [
+    1644,
+    1545
+   ],
+   "form": [
+    2.2,
+    1.8
+   ],
+   "sharp_odds": {
+    "home": 1.8,
+    "away": 4.1,
+    "draw": 4.29
+   },
+   "sharp_totals": {
+    "over": 1.53,
+    "under": 2.62
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 1.39,
+    "away": 3.17
+   },
+   "ah": {
+    "line": 0.0,
+    "home": 0.7461,
+    "away": 0.2539,
+    "fair_home": 1.34,
+    "fair_away": 3.94
    }
   },
   {
@@ -1161,38 +1163,38 @@
    "away": "Ath Madrid",
    "kickoff": "2027-01-02",
    "p": {
-    "home": 0.1966,
-    "draw": 0.2966,
-    "away": 0.5068
+    "home": 0.2487,
+    "draw": 0.2684,
+    "away": 0.4829
    },
    "xg": {
     "home": 1.13,
-    "away": 1.43
+    "away": 1.42
    },
    "fair": {
-    "home": 5.09,
-    "draw": 3.37,
-    "away": 1.97
+    "home": 4.02,
+    "draw": 3.73,
+    "away": 2.07
    },
    "ou25": {
-    "over": 0.4876,
-    "under": 0.5124,
-    "fair_over": 2.05,
-    "fair_under": 1.95
+    "over": 0.4942,
+    "under": 0.5058,
+    "fair_over": 2.02,
+    "fair_under": 1.98
    },
-   "btts": 0.5376,
+   "btts": 0.5318,
    "scores": [
     [
      "1-1",
-     0.141
+     0.1275
     ],
     [
      "0-1",
-     0.1122
+     0.1083
     ],
     [
      "1-2",
-     0.0969
+     0.0934
     ]
    ],
    "elo": [
@@ -1204,25 +1206,95 @@
     1.4
    ],
    "sharp_odds": {
-    "home": 4.96,
+    "home": 4.97,
     "away": 1.7,
-    "draw": 4.09
+    "draw": 4.11
    },
    "sharp_totals": {
-    "over": 1.76,
-    "under": 2.14
+    "over": 1.75,
+    "under": 2.15
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 3.78,
-    "away": 1.3
+    "home": 3.79,
+    "away": 1.29
    },
    "ah": {
     "line": 0.0,
-    "home": 0.3449,
-    "away": 0.6551,
-    "fair_home": 2.9,
-    "fair_away": 1.53
+    "home": 0.3829,
+    "away": 0.6171,
+    "fair_home": 2.61,
+    "fair_away": 1.62
+   }
+  },
+  {
+   "league": "I1",
+   "home": "Fiorentina",
+   "away": "Lazio",
+   "kickoff": "2027-01-02",
+   "p": {
+    "home": 0.1811,
+    "draw": 0.1709,
+    "away": 0.648
+   },
+   "xg": {
+    "home": 1.21,
+    "away": 1.38
+   },
+   "fair": {
+    "home": 5.52,
+    "draw": 5.85,
+    "away": 1.54
+   },
+   "ou25": {
+    "over": 0.556,
+    "under": 0.444,
+    "fair_over": 1.8,
+    "fair_under": 2.25
+   },
+   "btts": 0.5004,
+   "scores": [
+    [
+     "0-1",
+     0.1227
+    ],
+    [
+     "0-2",
+     0.1134
+    ],
+    [
+     "1-2",
+     0.1086
+    ]
+   ],
+   "elo": [
+    1440,
+    1656
+   ],
+   "form": [
+    0.6,
+    2.6
+   ],
+   "sharp_odds": {
+    "home": 3.53,
+    "away": 2.01,
+    "draw": 3.98
+   },
+   "sharp_totals": {
+    "over": 1.61,
+    "under": 2.42
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 2.68,
+    "away": 1.52
+   },
+   "ah": {
+    "line": 0.0,
+    "home": 0.2666,
+    "away": 0.7334,
+    "fair_home": 3.75,
+    "fair_away": 1.36
    }
   },
   {
@@ -1231,38 +1303,38 @@
    "away": "Venezia",
    "kickoff": "2027-01-02",
    "p": {
-    "home": 0.413,
-    "draw": 0.3358,
-    "away": 0.2512
+    "home": 0.4532,
+    "draw": 0.2874,
+    "away": 0.2594
    },
    "xg": {
     "home": 1.44,
     "away": 1.09
    },
    "fair": {
-    "home": 2.42,
-    "draw": 2.98,
-    "away": 3.98
+    "home": 2.21,
+    "draw": 3.48,
+    "away": 3.86
    },
    "ou25": {
-    "over": 0.4542,
-    "under": 0.5458,
-    "fair_over": 2.2,
-    "fair_under": 1.83
+    "over": 0.479,
+    "under": 0.521,
+    "fair_over": 2.09,
+    "fair_under": 1.92
    },
-   "btts": 0.5348,
+   "btts": 0.5284,
    "scores": [
     [
      "1-1",
-     0.1597
-    ],
-    [
-     "0-0",
-     0.0976
+     0.1366
     ],
     [
      "1-0",
-     0.097
+     0.1029
+    ],
+    [
+     "2-1",
+     0.0859
     ]
    ],
    "elo": [
@@ -1275,8 +1347,8 @@
    ],
    "sharp_odds": {
     "home": 2.32,
-    "away": 3.39,
-    "draw": 3.28
+    "away": 3.4,
+    "draw": 3.27
    },
    "sharp_totals": {
     "over": 2.06,
@@ -1289,503 +1361,10 @@
    },
    "ah": {
     "line": 0.0,
-    "home": 0.5809,
-    "away": 0.4191,
-    "fair_home": 1.72,
-    "fair_away": 2.39
-   }
-  },
-  {
-   "league": "I1",
-   "home": "Fiorentina",
-   "away": "Lazio",
-   "kickoff": "2027-01-02",
-   "p": {
-    "home": 0.1818,
-    "draw": 0.1857,
-    "away": 0.6325
-   },
-   "xg": {
-    "home": 1.21,
-    "away": 1.38
-   },
-   "fair": {
-    "home": 5.5,
-    "draw": 5.39,
-    "away": 1.58
-   },
-   "ou25": {
-    "over": 0.549,
-    "under": 0.451,
-    "fair_over": 1.82,
-    "fair_under": 2.22
-   },
-   "btts": 0.5026,
-   "scores": [
-    [
-     "0-1",
-     0.12
-    ],
-    [
-     "0-2",
-     0.1111
-    ],
-    [
-     "1-2",
-     0.1055
-    ]
-   ],
-   "elo": [
-    1440,
-    1656
-   ],
-   "form": [
-    0.6,
-    2.6
-   ],
-   "sharp_odds": {
-    "home": 3.48,
-    "away": 2.03,
-    "draw": 3.97
-   },
-   "sharp_totals": {
-    "over": 1.61,
-    "under": 2.41
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 2.64,
-    "away": 1.53
-   },
-   "ah": {
-    "line": 0.0,
-    "home": 0.2747,
-    "away": 0.7253,
-    "fair_home": 3.64,
-    "fair_away": 1.38
-   },
-   "briefing": "Ce choc de Serie A oppose deux prétendants aux places européennes cherchant à consolider leur dynamique en haut de tableau. Tactiquement, la rencontre se jouera dans l'entre- jeu, où la capacité de la Lazio à exploiter les transitions rapides pourrait faire plier le bloc défensif florentin."
-  },
-  {
-   "league": "SC0",
-   "home": "Motherwell",
-   "away": "St Johnstone",
-   "kickoff": "2027-01-02",
-   "p": {
-    "home": 0.4185,
-    "draw": 0.2886,
-    "away": 0.2929
-   },
-   "xg": {
-    "home": 1.71,
-    "away": 0.97
-   },
-   "fair": {
-    "home": 2.39,
-    "draw": 3.46,
-    "away": 3.41
-   },
-   "ou25": {
-    "over": 0.5469,
-    "under": 0.4531,
-    "fair_over": 1.83,
-    "fair_under": 2.21
-   },
-   "btts": 0.5909,
-   "scores": [
-    [
-     "1-1",
-     0.1337
-    ],
-    [
-     "2-1",
-     0.0776
-    ],
-    [
-     "1-0",
-     0.0767
-    ]
-   ],
-   "elo": [
-    1499,
-    1412
-   ],
-   "form": [
-    1.0,
-    0.8
-   ],
-   "sharp_odds": {
-    "home": 1.98,
-    "away": 3.64,
-    "draw": 3.72
-   },
-   "sharp_totals": {
-    "over": 1.85,
-    "under": 1.99
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 1.47,
-    "away": 2.73
-   },
-   "ah": {
-    "line": 0.0,
-    "home": 0.5628,
-    "away": 0.4372,
-    "fair_home": 1.78,
-    "fair_away": 2.29
-   }
-  },
-  {
-   "league": "SC0",
-   "home": "Hearts",
-   "away": "Kilmarnock",
-   "kickoff": "2027-01-02",
-   "p": {
-    "home": 0.8217,
-    "draw": 0.1246,
-    "away": 0.0538
-   },
-   "xg": {
-    "home": 2.21,
-    "away": 0.96
-   },
-   "fair": {
-    "home": 1.22,
-    "draw": 8.03,
-    "away": 18.6
-   },
-   "ou25": {
-    "over": 0.6691,
-    "under": 0.3309,
-    "fair_over": 1.49,
-    "fair_under": 3.02
-   },
-   "btts": 0.4631,
-   "scores": [
-    [
-     "2-0",
-     0.125
-    ],
-    [
-     "3-0",
-     0.1126
-    ],
-    [
-     "1-0",
-     0.0935
-    ]
-   ],
-   "elo": [
-    1647,
-    1421
-   ],
-   "form": [
-    2.4,
-    1.2
-   ],
-   "sharp_odds": {
-    "home": 1.33,
-    "away": 7.73,
-    "draw": 5.7
-   },
-   "sharp_totals": {
-    "over": 1.36,
-    "under": 3.15
-   },
-   "sharp_handicap": {
-    "line": -0.5,
-    "home": 1.32,
-    "away": 3.39
-   },
-   "ah": {
-    "line": -0.5,
-    "home": 0.8217,
-    "away": 0.1783,
-    "fair_home": 1.22,
-    "fair_away": 5.61
-   }
-  },
-  {
-   "league": "SC0",
-   "home": "Falkirk",
-   "away": "Hibernian",
-   "kickoff": "2027-01-02",
-   "p": {
-    "home": 0.418,
-    "draw": 0.2775,
-    "away": 0.3044
-   },
-   "xg": {
-    "home": 1.41,
-    "away": 1.26
-   },
-   "fair": {
-    "home": 2.39,
-    "draw": 3.6,
-    "away": 3.29
-   },
-   "ou25": {
-    "over": 0.4918,
-    "under": 0.5082,
-    "fair_over": 2.03,
-    "fair_under": 1.97
-   },
-   "btts": 0.5412,
-   "scores": [
-    [
-     "1-1",
-     0.1319
-    ],
-    [
-     "1-0",
-     0.0959
-    ],
-    [
-     "2-1",
-     0.0841
-    ]
-   ],
-   "elo": [
-    1508,
-    1473
-   ],
-   "form": [
-    0.6,
-    0.8
-   ],
-   "sharp_odds": {
-    "home": 3.23,
-    "away": 2.19,
-    "draw": 3.55
-   },
-   "sharp_totals": {
-    "over": 1.78,
-    "under": 2.06
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 2.38,
-    "away": 1.61
-   },
-   "ah": {
-    "line": 0.0,
-    "home": 0.5568,
-    "away": 0.4432,
-    "fair_home": 1.8,
-    "fair_away": 2.26
-   },
-   "briefing": "Ce duel de Premiership oppose Falkirk à Hibernian dans un match crucial pour la hiérarchie du championnat écossais. Tactiquement, la rencontre se jouera sur la capacité des locaux à convertir leur domination attendue face à un bloc adverse compact."
-  },
-  {
-   "league": "E0",
-   "home": "Sunderland",
-   "away": "Hull",
-   "kickoff": "2027-01-02",
-   "p": {
-    "home": 0.2744,
-    "draw": 0.1999,
-    "away": 0.5257
-   },
-   "xg": {
-    "home": 1.24,
-    "away": 1.2
-   },
-   "fair": {
-    "home": 3.64,
-    "draw": 5.0,
-    "away": 1.9
-   },
-   "ou25": {
-    "over": 0.5595,
-    "under": 0.4405,
-    "fair_over": 1.79,
-    "fair_under": 2.27
-   },
-   "btts": 0.5598,
-   "scores": [
-    [
-     "1-2",
-     0.1105
-    ],
-    [
-     "0-1",
-     0.1082
-    ],
-    [
-     "1-1",
-     0.0931
-    ]
-   ],
-   "elo": [
-    1505,
-    1552
-   ],
-   "form": [
-    1.6,
-    1.6
-   ],
-   "sharp_odds": {
-    "home": 2.03,
-    "away": 4.1,
-    "draw": 3.39
-   },
-   "sharp_totals": {
-    "over": 2.31,
-    "under": 1.67
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 1.45,
-    "away": 2.94
-   },
-   "ah": {
-    "line": 0.0,
-    "home": 0.3744,
-    "away": 0.6256,
-    "fair_home": 2.67,
-    "fair_away": 1.6
-   }
-  },
-  {
-   "league": "E0",
-   "home": "Nott'm Forest",
-   "away": "Fulham",
-   "kickoff": "2027-01-02",
-   "p": {
-    "home": 0.4164,
-    "draw": 0.2715,
-    "away": 0.3121
-   },
-   "xg": {
-    "home": 1.39,
-    "away": 1.15
-   },
-   "fair": {
-    "home": 2.4,
-    "draw": 3.68,
-    "away": 3.2
-   },
-   "ou25": {
-    "over": 0.468,
-    "under": 0.532,
-    "fair_over": 2.14,
-    "fair_under": 1.88
-   },
-   "btts": 0.5176,
-   "scores": [
-    [
-     "1-1",
-     0.1291
-    ],
-    [
-     "1-0",
-     0.1052
-    ],
-    [
-     "0-1",
-     0.0911
-    ]
-   ],
-   "elo": [
-    1528,
-    1488
-   ],
-   "form": [
-    1.2,
-    0.4
-   ],
-   "sharp_odds": {
-    "home": 1.91,
-    "away": 4.36,
-    "draw": 3.59
-   },
-   "sharp_totals": {
-    "over": 2.09,
-    "under": 1.81
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 1.39,
-    "away": 3.2
-   },
-   "ah": {
-    "line": 0.0,
-    "home": 0.5522,
-    "away": 0.4478,
-    "fair_home": 1.81,
-    "fair_away": 2.23
-   },
-   "briefing": "Ce duel de Premier League entre Nottingham Forest et Fulham oppose deux formations aux ambitions de maintien ou de première moitié de tableau. Le point tactique clé réside dans la capacité de Forest à contenir la transition rapide des Cottagers pour imposer son impact physique à domicile."
-  },
-  {
-   "league": "E0",
-   "home": "Liverpool",
-   "away": "Coventry",
-   "kickoff": "2027-01-02",
-   "p": {
-    "home": 0.6528,
-    "draw": 0.217,
-    "away": 0.1302
-   },
-   "xg": {
-    "home": 1.98,
-    "away": 1.06
-   },
-   "fair": {
-    "home": 1.53,
-    "draw": 4.61,
-    "away": 7.68
-   },
-   "ou25": {
-    "over": 0.5968,
-    "under": 0.4032,
-    "fair_over": 1.68,
-    "fair_under": 2.48
-   },
-   "btts": 0.5587,
-   "scores": [
-    [
-     "2-1",
-     0.1051
-    ],
-    [
-     "2-0",
-     0.1033
-    ],
-    [
-     "1-1",
-     0.1013
-    ]
-   ],
-   "elo": [
-    1626,
-    1493
-   ],
-   "form": [
-    1.6,
-    0.8
-   ],
-   "sharp_odds": {
-    "home": 1.26,
-    "away": 10.03,
-    "draw": 6.81
-   },
-   "sharp_totals": {
-    "over": 1.34,
-    "under": 3.28
-   },
-   "sharp_handicap": {
-    "line": -0.75,
-    "home": 1.29,
-    "away": 3.77
-   },
-   "ah": {
-    "line": -0.75,
-    "home": 0.5906,
-    "away": 0.4094,
-    "fair_home": 1.69,
-    "fair_away": 2.44
+    "home": 0.5969,
+    "away": 0.4031,
+    "fair_home": 1.68,
+    "fair_away": 2.48
    }
   },
   {
@@ -1794,68 +1373,488 @@
    "away": "Crystal Palace",
    "kickoff": "2027-01-02",
    "p": {
-    "home": 0.5555,
-    "draw": 0.2829,
-    "away": 0.1616
+    "home": 0.5447,
+    "draw": 0.2665,
+    "away": 0.1888
    },
    "xg": {
-    "home": 1.72,
-    "away": 1.14
+    "home": 1.74,
+    "away": 1.11
    },
    "fair": {
-    "home": 1.8,
-    "draw": 3.54,
-    "away": 6.19
+    "home": 1.84,
+    "draw": 3.75,
+    "away": 5.3
    },
    "ou25": {
-    "over": 0.5315,
-    "under": 0.4685,
-    "fair_over": 1.88,
-    "fair_under": 2.13
+    "over": 0.5286,
+    "under": 0.4714,
+    "fair_over": 1.89,
+    "fair_under": 2.12
    },
-   "btts": 0.5488,
+   "btts": 0.5275,
    "scores": [
     [
      "1-1",
-     0.1339
-    ],
-    [
-     "1-0",
-     0.0991
+     0.1265
     ],
     [
      "2-0",
-     0.095
+     0.0952
+    ],
+    [
+     "1-0",
+     0.0942
     ]
    ],
    "elo": [
-    1597,
-    1466
+    1611,
+    1453
    ],
    "form": [
-    1.2,
+    1.6,
     1.2
    ],
    "sharp_odds": {
-    "home": 1.63,
-    "away": 5.11,
-    "draw": 4.45
+    "home": 1.62,
+    "away": 5.13,
+    "draw": 4.46
    },
    "sharp_totals": {
-    "over": 1.57,
-    "under": 2.5
+    "over": 1.58,
+    "under": 2.49
    },
    "sharp_handicap": {
     "line": 0.0,
     "home": 1.27,
-    "away": 3.99
+    "away": 4.01
    },
    "ah": {
     "line": 0.0,
-    "home": 0.697,
-    "away": 0.303,
-    "fair_home": 1.43,
-    "fair_away": 3.3
+    "home": 0.678,
+    "away": 0.322,
+    "fair_home": 1.48,
+    "fair_away": 3.11
+   }
+  },
+  {
+   "league": "E0",
+   "home": "Liverpool",
+   "away": "Coventry",
+   "kickoff": "2027-01-02",
+   "p": {
+    "home": 0.6722,
+    "draw": 0.2041,
+    "away": 0.1237
+   },
+   "xg": {
+    "home": 1.98,
+    "away": 1.09
+   },
+   "fair": {
+    "home": 1.49,
+    "draw": 4.9,
+    "away": 8.09
+   },
+   "ou25": {
+    "over": 0.5934,
+    "under": 0.4066,
+    "fair_over": 1.69,
+    "fair_under": 2.46
+   },
+   "btts": 0.523,
+   "scores": [
+    [
+     "2-0",
+     0.1102
+    ],
+    [
+     "1-0",
+     0.0989
+    ],
+    [
+     "1-1",
+     0.0962
+    ]
+   ],
+   "elo": [
+    1647,
+    1479
+   ],
+   "form": [
+    1.6,
+    0.2
+   ],
+   "sharp_odds": {
+    "home": 1.24,
+    "away": 10.59,
+    "draw": 7.04
+   },
+   "sharp_totals": {
+    "over": 1.33,
+    "under": 3.34
+   },
+   "sharp_handicap": {
+    "line": -0.75,
+    "home": 1.27,
+    "away": 3.94
+   },
+   "ah": {
+    "line": -0.75,
+    "home": 0.6144,
+    "away": 0.3856,
+    "fair_home": 1.63,
+    "fair_away": 2.59
+   }
+  },
+  {
+   "league": "E0",
+   "home": "Nott'm Forest",
+   "away": "Fulham",
+   "kickoff": "2027-01-02",
+   "p": {
+    "home": 0.4846,
+    "draw": 0.2991,
+    "away": 0.2163
+   },
+   "xg": {
+    "home": 1.37,
+    "away": 1.15
+   },
+   "fair": {
+    "home": 2.06,
+    "draw": 3.34,
+    "away": 4.62
+   },
+   "ou25": {
+    "over": 0.4644,
+    "under": 0.5356,
+    "fair_over": 2.15,
+    "fair_under": 1.87
+   },
+   "btts": 0.5162,
+   "scores": [
+    [
+     "1-1",
+     0.1422
+    ],
+    [
+     "1-0",
+     0.1132
+    ],
+    [
+     "2-1",
+     0.0903
+    ]
+   ],
+   "elo": [
+    1531,
+    1483
+   ],
+   "form": [
+    1.2,
+    0.2
+   ],
+   "sharp_odds": {
+    "home": 1.89,
+    "away": 4.35,
+    "draw": 3.66
+   },
+   "sharp_totals": {
+    "over": 2.02,
+    "under": 1.87
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 1.39,
+    "away": 3.21
+   },
+   "ah": {
+    "line": 0.0,
+    "home": 0.6341,
+    "away": 0.3659,
+    "fair_home": 1.58,
+    "fair_away": 2.73
+   }
+  },
+  {
+   "league": "E0",
+   "home": "Sunderland",
+   "away": "Hull",
+   "kickoff": "2027-01-02",
+   "p": {
+    "home": 0.3754,
+    "draw": 0.2755,
+    "away": 0.3491
+   },
+   "xg": {
+    "home": 1.27,
+    "away": 1.23
+   },
+   "fair": {
+    "home": 2.66,
+    "draw": 3.63,
+    "away": 2.86
+   },
+   "ou25": {
+    "over": 0.4646,
+    "under": 0.5354,
+    "fair_over": 2.15,
+    "fair_under": 1.87
+   },
+   "btts": 0.5195,
+   "scores": [
+    [
+     "1-1",
+     0.131
+    ],
+    [
+     "1-0",
+     0.0994
+    ],
+    [
+     "0-1",
+     0.0981
+    ]
+   ],
+   "elo": [
+    1494,
+    1531
+   ],
+   "form": [
+    1.6,
+    1.4
+   ],
+   "sharp_odds": {
+    "home": 2.02,
+    "away": 4.11,
+    "draw": 3.4
+   },
+   "sharp_totals": {
+    "over": 2.3,
+    "under": 1.67
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 1.44,
+    "away": 2.95
+   },
+   "ah": {
+    "line": 0.0,
+    "home": 0.5132,
+    "away": 0.4868,
+    "fair_home": 1.95,
+    "fair_away": 2.05
+   }
+  },
+  {
+   "league": "SC0",
+   "home": "Motherwell",
+   "away": "St Johnstone",
+   "kickoff": "2027-01-02",
+   "p": {
+    "home": 0.4519,
+    "draw": 0.2778,
+    "away": 0.2703
+   },
+   "xg": {
+    "home": 1.71,
+    "away": 0.97
+   },
+   "fair": {
+    "home": 2.21,
+    "draw": 3.6,
+    "away": 3.7
+   },
+   "ou25": {
+    "over": 0.4876,
+    "under": 0.5124,
+    "fair_over": 2.05,
+    "fair_under": 1.95
+   },
+   "btts": 0.5309,
+   "scores": [
+    [
+     "1-1",
+     0.1321
+    ],
+    [
+     "1-0",
+     0.1007
+    ],
+    [
+     "2-1",
+     0.0857
+    ]
+   ],
+   "elo": [
+    1499,
+    1417
+   ],
+   "form": [
+    1.0,
+    0.4
+   ],
+   "sharp_odds": {
+    "home": 2.0,
+    "away": 3.57,
+    "draw": 3.74
+   },
+   "sharp_totals": {
+    "over": 1.82,
+    "under": 2.03
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 1.49,
+    "away": 2.68
+   },
+   "ah": {
+    "line": 0.0,
+    "home": 0.5908,
+    "away": 0.4092,
+    "fair_home": 1.69,
+    "fair_away": 2.44
+   }
+  },
+  {
+   "league": "SC0",
+   "home": "Hearts",
+   "away": "Kilmarnock",
+   "kickoff": "2027-01-02",
+   "p": {
+    "home": 0.7613,
+    "draw": 0.1695,
+    "away": 0.0692
+   },
+   "xg": {
+    "home": 2.23,
+    "away": 0.96
+   },
+   "fair": {
+    "home": 1.31,
+    "draw": 5.9,
+    "away": 14.46
+   },
+   "ou25": {
+    "over": 0.6015,
+    "under": 0.3985,
+    "fair_over": 1.66,
+    "fair_under": 2.51
+   },
+   "btts": 0.4545,
+   "scores": [
+    [
+     "2-0",
+     0.1312
+    ],
+    [
+     "1-0",
+     0.1075
+    ],
+    [
+     "3-0",
+     0.1069
+    ]
+   ],
+   "elo": [
+    1642,
+    1432
+   ],
+   "form": [
+    2.0,
+    1.8
+   ],
+   "sharp_odds": {
+    "home": 1.33,
+    "away": 7.74,
+    "draw": 5.69
+   },
+   "sharp_totals": {
+    "over": 1.36,
+    "under": 3.12
+   },
+   "sharp_handicap": {
+    "line": -0.5,
+    "home": 1.32,
+    "away": 3.39
+   },
+   "ah": {
+    "line": -0.5,
+    "home": 0.7613,
+    "away": 0.2387,
+    "fair_home": 1.31,
+    "fair_away": 4.19
+   }
+  },
+  {
+   "league": "SC0",
+   "home": "Falkirk",
+   "away": "Hibernian",
+   "kickoff": "2027-01-02",
+   "p": {
+    "home": 0.4433,
+    "draw": 0.2821,
+    "away": 0.2746
+   },
+   "xg": {
+    "home": 1.41,
+    "away": 1.26
+   },
+   "fair": {
+    "home": 2.26,
+    "draw": 3.54,
+    "away": 3.64
+   },
+   "ou25": {
+    "over": 0.4474,
+    "under": 0.5526,
+    "fair_over": 2.24,
+    "fair_under": 1.81
+   },
+   "btts": 0.499,
+   "scores": [
+    [
+     "1-1",
+     0.1333
+    ],
+    [
+     "1-0",
+     0.1149
+    ],
+    [
+     "0-0",
+     0.0894
+    ]
+   ],
+   "elo": [
+    1497,
+    1479
+   ],
+   "form": [
+    0.4,
+    1.4
+   ],
+   "sharp_odds": {
+    "home": 3.11,
+    "away": 2.26,
+    "draw": 3.53
+   },
+   "sharp_totals": {
+    "over": 1.78,
+    "under": 2.05
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 2.29,
+    "away": 1.65
+   },
+   "ah": {
+    "line": 0.0,
+    "home": 0.5843,
+    "away": 0.4157,
+    "fair_home": 1.71,
+    "fair_away": 2.41
    }
   },
   {
@@ -1864,68 +1863,68 @@
    "away": "Ipswich",
    "kickoff": "2027-01-02",
    "p": {
-    "home": 0.7995,
-    "draw": 0.1326,
-    "away": 0.0679
+    "home": 0.8086,
+    "draw": 0.1387,
+    "away": 0.0527
    },
    "xg": {
-    "home": 2.31,
-    "away": 0.86
+    "home": 2.32,
+    "away": 0.87
    },
    "fair": {
-    "home": 1.25,
-    "draw": 7.54,
-    "away": 14.74
+    "home": 1.24,
+    "draw": 7.21,
+    "away": 18.97
    },
    "ou25": {
-    "over": 0.6742,
-    "under": 0.3258,
-    "fair_over": 1.48,
-    "fair_under": 3.07
+    "over": 0.6585,
+    "under": 0.3415,
+    "fair_over": 1.52,
+    "fair_under": 2.93
    },
-   "btts": 0.5175,
+   "btts": 0.4702,
    "scores": [
     [
      "2-0",
-     0.1167
-    ],
-    [
-     "2-1",
-     0.0997
+     0.1245
     ],
     [
      "3-0",
-     0.0989
+     0.1105
+    ],
+    [
+     "1-0",
+     0.094
     ]
    ],
    "elo": [
-    1728,
-    1470
+    1734,
+    1453
    ],
    "form": [
-    1.8,
+    2.2,
     0.2
    ],
    "sharp_odds": {
-    "home": 1.19,
-    "away": 13.67,
-    "draw": 7.72
+    "home": 1.18,
+    "away": 15.14,
+    "draw": 8.22
    },
    "sharp_totals": {
-    "over": 1.44,
-    "under": 2.8
+    "over": 1.42,
+    "under": 2.88
    },
    "sharp_handicap": {
     "line": -1.0,
-    "home": 1.25,
-    "away": 4.13
+    "home": 1.22,
+    "away": 4.5
    },
    "ah": {
     "line": -1.0,
-    "home": 0.682,
-    "away": 0.318,
-    "fair_home": 1.47,
-    "fair_away": 3.14
+    "home": 0.7007,
+    "away": 0.2993,
+    "fair_home": 1.43,
+    "fair_away": 3.34
    }
   },
   {
@@ -1934,38 +1933,38 @@
    "away": "Valencia",
    "kickoff": "2027-01-02",
    "p": {
-    "home": 0.3992,
-    "draw": 0.3617,
-    "away": 0.2391
+    "home": 0.4132,
+    "draw": 0.3146,
+    "away": 0.2722
    },
    "xg": {
-    "home": 1.59,
+    "home": 1.56,
     "away": 1.14
    },
    "fair": {
-    "home": 2.5,
-    "draw": 2.76,
-    "away": 4.18
+    "home": 2.42,
+    "draw": 3.18,
+    "away": 3.67
    },
    "ou25": {
-    "over": 0.4223,
-    "under": 0.5777,
-    "fair_over": 2.37,
-    "fair_under": 1.73
+    "over": 0.4343,
+    "under": 0.5657,
+    "fair_over": 2.3,
+    "fair_under": 1.77
    },
-   "btts": 0.5247,
+   "btts": 0.5103,
    "scores": [
     [
      "1-1",
-     0.171
-    ],
-    [
-     "0-0",
-     0.1145
+     0.1487
     ],
     [
      "1-0",
-     0.1083
+     0.1139
+    ],
+    [
+     "0-0",
+     0.0999
     ]
    ],
    "elo": [
@@ -1977,8 +1976,8 @@
     1.6
    ],
    "sharp_odds": {
-    "home": 2.69,
-    "away": 2.78,
+    "home": 2.66,
+    "away": 2.82,
     "draw": 3.34
    },
    "sharp_totals": {
@@ -1987,15 +1986,15 @@
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.92,
-    "away": 1.99
+    "home": 1.9,
+    "away": 2.01
    },
    "ah": {
     "line": 0.0,
-    "home": 0.5801,
-    "away": 0.4199,
-    "fair_home": 1.72,
-    "fair_away": 2.38
+    "home": 0.5705,
+    "away": 0.4295,
+    "fair_home": 1.75,
+    "fair_away": 2.33
    }
   },
   {
@@ -2004,38 +2003,38 @@
    "away": "Marseille",
    "kickoff": "2027-01-02",
    "p": {
-    "home": 0.2598,
-    "draw": 0.206,
-    "away": 0.5342
+    "home": 0.2599,
+    "draw": 0.2045,
+    "away": 0.5356
    },
    "xg": {
     "home": 1.55,
-    "away": 1.7
+    "away": 1.69
    },
    "fair": {
     "home": 3.85,
-    "draw": 4.85,
+    "draw": 4.89,
     "away": 1.87
    },
    "ou25": {
-    "over": 0.6153,
-    "under": 0.3847,
-    "fair_over": 1.63,
-    "fair_under": 2.6
+    "over": 0.5941,
+    "under": 0.4059,
+    "fair_over": 1.68,
+    "fair_under": 2.46
    },
-   "btts": 0.6074,
+   "btts": 0.5912,
    "scores": [
     [
      "1-2",
-     0.1044
-    ],
-    [
-     "1-1",
-     0.0934
+     0.1095
     ],
     [
      "0-1",
-     0.0873
+     0.0982
+    ],
+    [
+     "1-1",
+     0.0939
     ]
    ],
    "elo": [
@@ -2047,9 +2046,9 @@
     2.4
    ],
    "sharp_odds": {
-    "home": 2.67,
-    "away": 2.6,
-    "draw": 3.68
+    "home": 2.74,
+    "away": 2.54,
+    "draw": 3.66
    },
    "sharp_totals": {
     "over": 1.7,
@@ -2057,17 +2056,16 @@
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 1.98,
-    "away": 1.93
+    "home": 2.03,
+    "away": 1.88
    },
    "ah": {
     "line": 0.0,
-    "home": 0.3628,
-    "away": 0.6372,
+    "home": 0.3622,
+    "away": 0.6378,
     "fair_home": 2.76,
     "fair_away": 1.57
-   },
-   "briefing": "Ce choc de Ligue 1 oppose deux prétendants aux places européennes, avec l'ambition pour Brest de confirmer sa solidité à domicile face à des Marseillais en quête de constance. Tactiquement, la clé résistera dans la capacité brestoise à bloquer les transitions rapides de l'OM."
+   }
   },
   {
    "league": "I1",
@@ -2075,38 +2073,38 @@
    "away": "Frosinone",
    "kickoff": "2027-01-02",
    "p": {
-    "home": 0.5864,
-    "draw": 0.2253,
-    "away": 0.1883
+    "home": 0.6497,
+    "draw": 0.1778,
+    "away": 0.1725
    },
    "xg": {
-    "home": 1.85,
-    "away": 1.17
+    "home": 1.91,
+    "away": 1.19
    },
    "fair": {
-    "home": 1.71,
-    "draw": 4.44,
-    "away": 5.31
+    "home": 1.54,
+    "draw": 5.62,
+    "away": 5.8
    },
    "ou25": {
-    "over": 0.6795,
-    "under": 0.3205,
-    "fair_over": 1.47,
-    "fair_under": 3.12
+    "over": 0.6925,
+    "under": 0.3075,
+    "fair_over": 1.44,
+    "fair_under": 3.25
    },
-   "btts": 0.6374,
+   "btts": 0.6083,
    "scores": [
     [
-     "1-1",
-     0.096
-    ],
-    [
      "2-1",
-     0.0817
+     0.0864
     ],
     [
      "2-0",
-     0.0715
+     0.0802
+    ],
+    [
+     "1-1",
+     0.0776
     ]
    ],
    "elo": [
@@ -2129,10 +2127,10 @@
    },
    "ah": {
     "line": -0.5,
-    "home": 0.5864,
-    "away": 0.4136,
-    "fair_home": 1.71,
-    "fair_away": 2.42
+    "home": 0.6497,
+    "away": 0.3503,
+    "fair_home": 1.54,
+    "fair_away": 2.85
    }
   },
   {
@@ -2141,56 +2139,56 @@
    "away": "Aston Villa",
    "kickoff": "2027-01-02",
    "p": {
-    "home": 0.3868,
-    "draw": 0.2773,
-    "away": 0.3359
+    "home": 0.5256,
+    "draw": 0.2411,
+    "away": 0.2333
    },
    "xg": {
-    "home": 1.54,
-    "away": 1.35
+    "home": 1.55,
+    "away": 1.32
    },
    "fair": {
-    "home": 2.59,
-    "draw": 3.61,
-    "away": 2.98
+    "home": 1.9,
+    "draw": 4.15,
+    "away": 4.29
    },
    "ou25": {
-    "over": 0.5446,
-    "under": 0.4554,
-    "fair_over": 1.84,
-    "fair_under": 2.2
+    "over": 0.5592,
+    "under": 0.4408,
+    "fair_over": 1.79,
+    "fair_under": 2.27
    },
-   "btts": 0.5931,
+   "btts": 0.5758,
    "scores": [
     [
      "1-1",
-     0.1295
+     0.1128
     ],
     [
      "2-1",
-     0.0855
+     0.1039
     ],
     [
      "1-0",
-     0.0813
+     0.1
     ]
    ],
    "elo": [
-    1578,
-    1626
+    1591,
+    1606
    ],
    "form": [
-    0.4,
-    2.6
+    0.8,
+    2.0
    ],
    "sharp_odds": {
-    "home": 2.34,
+    "home": 2.33,
     "away": 2.94,
-    "draw": 3.79
+    "draw": 3.81
    },
    "sharp_totals": {
-    "over": 1.66,
-    "under": 2.31
+    "over": 1.61,
+    "under": 2.41
    },
    "sharp_handicap": {
     "line": 0.0,
@@ -2199,11 +2197,12 @@
    },
    "ah": {
     "line": 0.0,
-    "home": 0.5254,
-    "away": 0.4746,
-    "fair_home": 1.9,
-    "fair_away": 2.11
-   }
+    "home": 0.6462,
+    "away": 0.3538,
+    "fair_home": 1.55,
+    "fair_away": 2.83
+   },
+   "briefing": "Bournemouth reçoit Aston Villa avec l'ambition de consolider sa position dans la première moitié de tableau de Premier League. Tactiquement, la clé résidera dans la capacité des Chergies à presser haut pour perturber la relance des Villans."
   },
   {
    "league": "SP1",
@@ -2211,38 +2210,38 @@
    "away": "Osasuna",
    "kickoff": "2027-01-02",
    "p": {
-    "home": 0.4667,
-    "draw": 0.3181,
-    "away": 0.2152
+    "home": 0.4494,
+    "draw": 0.3041,
+    "away": 0.2465
    },
    "xg": {
     "home": 1.72,
     "away": 1.11
    },
    "fair": {
-    "home": 2.14,
-    "draw": 3.14,
-    "away": 4.65
+    "home": 2.23,
+    "draw": 3.29,
+    "away": 4.06
    },
    "ou25": {
-    "over": 0.516,
-    "under": 0.484,
+    "over": 0.5144,
+    "under": 0.4856,
     "fair_over": 1.94,
-    "fair_under": 2.07
+    "fair_under": 2.06
    },
-   "btts": 0.5832,
+   "btts": 0.574,
    "scores": [
     [
      "1-1",
-     0.1498
+     0.1436
     ],
     [
      "1-0",
-     0.0967
+     0.0937
     ],
     [
      "2-1",
-     0.0953
+     0.0905
     ]
    ],
    "elo": [
@@ -2255,8 +2254,8 @@
    ],
    "sharp_odds": {
     "home": 1.65,
-    "away": 5.03,
-    "draw": 4.34
+    "away": 5.05,
+    "draw": 4.35
    },
    "sharp_totals": {
     "over": 1.63,
@@ -2265,16 +2264,15 @@
    "sharp_handicap": {
     "line": 0.0,
     "home": 1.28,
-    "away": 3.9
+    "away": 3.92
    },
    "ah": {
     "line": 0.0,
-    "home": 0.6258,
-    "away": 0.3742,
-    "fair_home": 1.6,
-    "fair_away": 2.67
-   },
-   "briefing": "Ce duel de Liga oppose la Real Sociedad à Osasuna dans la course aux places européennes, un classique basque souvent âpre tactiquement. La clé du match résidera dans la capacité des locaux à fissurer le bloc compact adverse tout en contenant les contras rapides visiteurs."
+    "home": 0.6015,
+    "away": 0.3985,
+    "fair_home": 1.66,
+    "fair_away": 2.51
+   }
   },
   {
    "league": "I1",
@@ -2282,38 +2280,38 @@
    "away": "Milan",
    "kickoff": "2027-01-02",
    "p": {
-    "home": 0.1236,
-    "draw": 0.1514,
-    "away": 0.7249
+    "home": 0.1458,
+    "draw": 0.1502,
+    "away": 0.704
    },
    "xg": {
-    "home": 1.17,
-    "away": 1.77
+    "home": 1.16,
+    "away": 1.8
    },
    "fair": {
-    "home": 8.09,
-    "draw": 6.6,
-    "away": 1.38
+    "home": 6.86,
+    "draw": 6.66,
+    "away": 1.42
    },
    "ou25": {
-    "over": 0.6387,
-    "under": 0.3613,
-    "fair_over": 1.57,
-    "fair_under": 2.77
+    "over": 0.631,
+    "under": 0.369,
+    "fair_over": 1.58,
+    "fair_under": 2.71
    },
-   "btts": 0.5321,
+   "btts": 0.5295,
    "scores": [
     [
      "0-2",
-     0.1107
+     0.1094
     ],
     [
      "1-2",
-     0.1042
+     0.1023
     ],
     [
      "0-1",
-     0.0981
+     0.0979
     ]
    ],
    "elo": [
@@ -2325,96 +2323,25 @@
     2.2
    ],
    "sharp_odds": {
-    "home": 4.84,
-    "away": 1.76,
-    "draw": 3.87
+    "home": 4.72,
+    "away": 1.78,
+    "draw": 3.84
    },
    "sharp_totals": {
     "over": 1.79,
-    "under": 2.1
+    "under": 2.09
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 3.63,
-    "away": 1.32
+    "home": 3.52,
+    "away": 1.33
    },
    "ah": {
     "line": 0.0,
-    "home": 0.1993,
-    "away": 0.8007,
-    "fair_home": 5.02,
-    "fair_away": 1.25
-   },
-   "briefing": "Monza accueille l'AC Milan pour un derby lombard crucial où les Brianzoli cherchent à s'éloigner de la zone rouge, tandis que les Rossoneri visent le podium de Serie A. Tactiquement, le match se jouera sur la capacité de Milan à contourner le bloc bas adverse et à exploiter les transitions rapides."
-  },
-  {
-   "league": "F1",
-   "home": "Toulouse",
-   "away": "Angers",
-   "kickoff": "2027-01-02",
-   "p": {
-    "home": 0.518,
-    "draw": 0.319,
-    "away": 0.1629
-   },
-   "xg": {
-    "home": 1.62,
-    "away": 0.94
-   },
-   "fair": {
-    "home": 1.93,
-    "draw": 3.13,
-    "away": 6.14
-   },
-   "ou25": {
-    "over": 0.488,
-    "under": 0.512,
-    "fair_over": 2.05,
-    "fair_under": 1.95
-   },
-   "btts": 0.5386,
-   "scores": [
-    [
-     "1-1",
-     0.1515
-    ],
-    [
-     "1-0",
-     0.1059
-    ],
-    [
-     "2-0",
-     0.0931
-    ]
-   ],
-   "elo": [
-    1520,
-    1387
-   ],
-   "form": [
-    1.6,
-    0.6
-   ],
-   "sharp_odds": {
-    "home": 1.51,
-    "away": 6.39,
-    "draw": 4.68
-   },
-   "sharp_totals": {
-    "over": 1.64,
-    "under": 2.35
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 1.2,
-    "away": 5.05
-   },
-   "ah": {
-    "line": 0.0,
-    "home": 0.6776,
-    "away": 0.3224,
-    "fair_home": 1.48,
-    "fair_away": 3.1
+    "home": 0.2209,
+    "away": 0.7791,
+    "fair_home": 4.53,
+    "fair_away": 1.28
    }
   },
   {
@@ -2423,38 +2350,38 @@
    "away": "Rennes",
    "kickoff": "2027-01-02",
    "p": {
-    "home": 0.2142,
-    "draw": 0.2224,
-    "away": 0.5635
+    "home": 0.248,
+    "draw": 0.2561,
+    "away": 0.496
    },
    "xg": {
-    "home": 1.34,
-    "away": 1.75
+    "home": 1.41,
+    "away": 1.7
    },
    "fair": {
-    "home": 4.67,
-    "draw": 4.5,
-    "away": 1.77
+    "home": 4.03,
+    "draw": 3.91,
+    "away": 2.02
    },
    "ou25": {
-    "over": 0.5746,
-    "under": 0.4254,
-    "fair_over": 1.74,
-    "fair_under": 2.35
+    "over": 0.5937,
+    "under": 0.4063,
+    "fair_over": 1.68,
+    "fair_under": 2.46
    },
-   "btts": 0.5729,
+   "btts": 0.6111,
    "scores": [
     [
-     "1-2",
-     0.1066
+     "1-1",
+     0.117
     ],
     [
-     "1-1",
-     0.1036
+     "1-2",
+     0.092
     ],
     [
      "0-1",
-     0.1014
+     0.0787
     ]
    ],
    "elo": [
@@ -2466,9 +2393,9 @@
     1.4
    ],
    "sharp_odds": {
-    "home": 3.58,
+    "home": 3.6,
     "away": 2.01,
-    "draw": 3.91
+    "draw": 3.92
    },
    "sharp_totals": {
     "over": 1.62,
@@ -2476,15 +2403,156 @@
    },
    "sharp_handicap": {
     "line": 0.0,
-    "home": 2.7,
+    "home": 2.71,
     "away": 1.51
    },
    "ah": {
     "line": 0.0,
-    "home": 0.3253,
-    "away": 0.6747,
-    "fair_home": 3.07,
-    "fair_away": 1.48
+    "home": 0.376,
+    "away": 0.624,
+    "fair_home": 2.66,
+    "fair_away": 1.6
+   }
+  },
+  {
+   "league": "F1",
+   "home": "Toulouse",
+   "away": "Angers",
+   "kickoff": "2027-01-02",
+   "p": {
+    "home": 0.5247,
+    "draw": 0.271,
+    "away": 0.2043
+   },
+   "xg": {
+    "home": 1.62,
+    "away": 0.94
+   },
+   "fair": {
+    "home": 1.91,
+    "draw": 3.69,
+    "away": 4.89
+   },
+   "ou25": {
+    "over": 0.506,
+    "under": 0.494,
+    "fair_over": 1.98,
+    "fair_under": 2.02
+   },
+   "btts": 0.531,
+   "scores": [
+    [
+     "1-1",
+     0.1286
+    ],
+    [
+     "1-0",
+     0.1068
+    ],
+    [
+     "2-0",
+     0.0936
+    ]
+   ],
+   "elo": [
+    1520,
+    1387
+   ],
+   "form": [
+    1.6,
+    0.6
+   ],
+   "sharp_odds": {
+    "home": 1.5,
+    "away": 6.45,
+    "draw": 4.72
+   },
+   "sharp_totals": {
+    "over": 1.63,
+    "under": 2.36
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 1.19,
+    "away": 5.11
+   },
+   "ah": {
+    "line": 0.0,
+    "home": 0.6602,
+    "away": 0.3398,
+    "fair_home": 1.51,
+    "fair_away": 2.94
+   },
+   "briefing": "Ce match de Ligue 1 oppose Toulouse à Angers dans une confrontation cruciale pour s'éloigner de la zone rouge. Tactiquement, le TFC cherchera à imposer son jeu de possession face à un bloc angevien compact qui comptera sur les transitions rapides pour exploiter les espaces."
+  },
+  {
+   "league": "F1",
+   "home": "Lorient",
+   "away": "Auxerre",
+   "kickoff": "2027-01-02",
+   "p": {
+    "home": 0.517,
+    "draw": 0.2539,
+    "away": 0.2291
+   },
+   "xg": {
+    "home": 1.49,
+    "away": 1.12
+   },
+   "fair": {
+    "home": 1.93,
+    "draw": 3.94,
+    "away": 4.36
+   },
+   "ou25": {
+    "over": 0.5118,
+    "under": 0.4882,
+    "fair_over": 1.95,
+    "fair_under": 2.05
+   },
+   "btts": 0.5367,
+   "scores": [
+    [
+     "1-1",
+     0.1205
+    ],
+    [
+     "1-0",
+     0.1104
+    ],
+    [
+     "2-1",
+     0.0988
+    ]
+   ],
+   "elo": [
+    1533,
+    1450
+   ],
+   "form": [
+    2.0,
+    0.6
+   ],
+   "sharp_odds": {
+    "home": 1.71,
+    "away": 5.33,
+    "draw": 3.84
+   },
+   "sharp_totals": {
+    "over": 2.08,
+    "under": 1.83
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 1.27,
+    "away": 3.99
+   },
+   "ah": {
+    "line": 0.0,
+    "home": 0.6439,
+    "away": 0.3561,
+    "fair_home": 1.55,
+    "fair_away": 2.81
    }
   },
   {
@@ -2493,38 +2561,38 @@
    "away": "Nice",
    "kickoff": "2027-01-02",
    "p": {
-    "home": 0.5804,
-    "draw": 0.2335,
-    "away": 0.186
+    "home": 0.6066,
+    "draw": 0.2032,
+    "away": 0.1902
    },
    "xg": {
-    "home": 1.79,
-    "away": 1.14
+    "home": 1.8,
+    "away": 1.19
    },
    "fair": {
-    "home": 1.72,
-    "draw": 4.28,
-    "away": 5.38
+    "home": 1.65,
+    "draw": 4.92,
+    "away": 5.26
    },
    "ou25": {
-    "over": 0.5739,
-    "under": 0.4261,
-    "fair_over": 1.74,
-    "fair_under": 2.35
+    "over": 0.5995,
+    "under": 0.4005,
+    "fair_over": 1.67,
+    "fair_under": 2.5
    },
-   "btts": 0.5751,
+   "btts": 0.5828,
    "scores": [
     [
-     "1-1",
-     0.1089
-    ],
-    [
      "2-1",
-     0.1079
+     0.114
     ],
     [
      "1-0",
-     0.1019
+     0.1018
+    ],
+    [
+     "1-1",
+     0.0938
     ]
    ],
    "elo": [
@@ -2551,81 +2619,12 @@
    },
    "ah": {
     "line": 0.0,
-    "home": 0.6972,
-    "away": 0.3028,
-    "fair_home": 1.43,
-    "fair_away": 3.3
-   }
-  },
-  {
-   "league": "F1",
-   "home": "Lorient",
-   "away": "Auxerre",
-   "kickoff": "2027-01-02",
-   "p": {
-    "home": 0.5058,
-    "draw": 0.2688,
-    "away": 0.2255
+    "home": 0.7082,
+    "away": 0.2918,
+    "fair_home": 1.41,
+    "fair_away": 3.43
    },
-   "xg": {
-    "home": 1.49,
-    "away": 1.13
-   },
-   "fair": {
-    "home": 1.98,
-    "draw": 3.72,
-    "away": 4.44
-   },
-   "ou25": {
-    "over": 0.4898,
-    "under": 0.5102,
-    "fair_over": 2.04,
-    "fair_under": 1.96
-   },
-   "btts": 0.524,
-   "scores": [
-    [
-     "1-1",
-     0.1278
-    ],
-    [
-     "1-0",
-     0.1133
-    ],
-    [
-     "2-1",
-     0.0955
-    ]
-   ],
-   "elo": [
-    1533,
-    1450
-   ],
-   "form": [
-    2.0,
-    0.6
-   ],
-   "sharp_odds": {
-    "home": 1.72,
-    "away": 5.25,
-    "draw": 3.83
-   },
-   "sharp_totals": {
-    "over": 2.08,
-    "under": 1.83
-   },
-   "sharp_handicap": {
-    "line": 0.0,
-    "home": 1.28,
-    "away": 3.92
-   },
-   "ah": {
-    "line": 0.0,
-    "home": 0.6402,
-    "away": 0.3598,
-    "fair_home": 1.56,
-    "fair_away": 2.78
-   }
+   "briefing": "Ce derby de la Côte d'Azur oppose l'AS Monaco à l'OGC Nice dans la course aux __premières places__ de Ligue 1. Tactiquement, la clé résidera dans la capacité monégasque à imposer son rythme face au bloc défensif niçois, qui concède traditionnellement peu d'espaces."
   },
   {
    "league": "SP1",
@@ -2633,38 +2632,38 @@
    "away": "Barcelona",
    "kickoff": "2027-01-02",
    "p": {
-    "home": 0.1352,
-    "draw": 0.1853,
-    "away": 0.6795
+    "home": 0.1511,
+    "draw": 0.1677,
+    "away": 0.6813
    },
    "xg": {
     "home": 1.17,
-    "away": 2.05
+    "away": 2.04
    },
    "fair": {
-    "home": 7.39,
-    "draw": 5.4,
+    "home": 6.62,
+    "draw": 5.96,
     "away": 1.47
    },
    "ou25": {
-    "over": 0.597,
-    "under": 0.403,
-    "fair_over": 1.68,
-    "fair_under": 2.48
+    "over": 0.6215,
+    "under": 0.3785,
+    "fair_over": 1.61,
+    "fair_under": 2.64
    },
-   "btts": 0.533,
+   "btts": 0.5362,
    "scores": [
     [
      "0-2",
-     0.1114
-    ],
-    [
-     "0-1",
-     0.1067
+     0.1073
     ],
     [
      "1-2",
-     0.1061
+     0.1002
+    ],
+    [
+     "0-1",
+     0.0963
     ]
    ],
    "elo": [
@@ -2676,7 +2675,7 @@
     3.0
    ],
    "sharp_odds": {
-    "home": 15.84,
+    "home": 15.85,
     "away": 1.17,
     "draw": 8.34
    },
@@ -2687,211 +2686,1304 @@
    },
    "ah": {
     "line": 1.25,
-    "home": 0.5118,
-    "away": 0.4882,
-    "fair_home": 1.95,
-    "fair_away": 2.05
+    "home": 0.4975,
+    "away": 0.5025,
+    "fair_home": 2.01,
+    "fair_away": 1.99
+   }
+  },
+  {
+   "league": "SC0",
+   "home": "Rangers",
+   "away": "Celtic",
+   "kickoff": "2027-01-03",
+   "p": {
+    "home": 0.5017,
+    "draw": 0.278,
+    "away": 0.2203
+   },
+   "xg": {
+    "home": 1.64,
+    "away": 1.55
+   },
+   "fair": {
+    "home": 1.99,
+    "draw": 3.6,
+    "away": 4.54
+   },
+   "ou25": {
+    "over": 0.5593,
+    "under": 0.4407,
+    "fair_over": 1.79,
+    "fair_under": 2.27
+   },
+   "btts": 0.5924,
+   "scores": [
+    [
+     "1-1",
+     0.1292
+    ],
+    [
+     "2-1",
+     0.0961
+    ],
+    [
+     "1-0",
+     0.0906
+    ]
+   ],
+   "elo": [
+    1715,
+    1693
+   ],
+   "form": [
+    3.0,
+    2.6
+   ],
+   "sharp_odds": {
+    "home": 1.78,
+    "away": 4.22,
+    "draw": 3.96
+   },
+   "sharp_totals": {
+    "over": 1.56,
+    "under": 2.45
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 1.35,
+    "away": 3.22
+   },
+   "ah": {
+    "line": 0.0,
+    "home": 0.6407,
+    "away": 0.3593,
+    "fair_home": 1.56,
+    "fair_away": 2.78
+   }
+  },
+  {
+   "league": "SP1",
+   "home": "Villarreal",
+   "away": "Sevilla",
+   "kickoff": "2027-01-03",
+   "p": {
+    "home": 0.6314,
+    "draw": 0.1684,
+    "away": 0.2002
+   },
+   "xg": {
+    "home": 1.98,
+    "away": 1.09
+   },
+   "fair": {
+    "home": 1.58,
+    "draw": 5.94,
+    "away": 5.0
+   },
+   "ou25": {
+    "over": 0.605,
+    "under": 0.395,
+    "fair_over": 1.65,
+    "fair_under": 2.53
+   },
+   "btts": 0.5628,
+   "scores": [
+    [
+     "2-1",
+     0.1147
+    ],
+    [
+     "1-0",
+     0.106
+    ],
+    [
+     "2-0",
+     0.0989
+    ]
+   ],
+   "elo": [
+    1594,
+    1516
+   ],
+   "form": [
+    2.4,
+    2.2
+   ],
+   "sharp_odds": {
+    "home": 1.91,
+    "away": 3.89,
+    "draw": 3.98
+   },
+   "sharp_totals": {
+    "over": 1.61,
+    "under": 2.4
+   },
+   "sharp_handicap": {
+    "line": 0.0,
+    "home": 1.44,
+    "away": 2.95
+   },
+   "ah": {
+    "line": 0.0,
+    "home": 0.7156,
+    "away": 0.2844,
+    "fair_home": 1.4,
+    "fair_away": 3.52
+   },
+   "briefing": "Ce choc de Liga oppose deux prétendants aux places européennes cherchant à consolider leur dynamique dans le haut de tableau. Tactiquement, Villarreal cherchera à imposer son emprise au milieu pour alimenter son attaque face à un bloc sévillan potentiellement compact en transition."
+  },
+  {
+   "league": "I1",
+   "home": "Como",
+   "away": "Lecce",
+   "kickoff": "2027-01-03",
+   "p": {
+    "home": 0.7586,
+    "draw": 0.1513,
+    "away": 0.0902
+   },
+   "xg": {
+    "home": 1.73,
+    "away": 0.79
+   },
+   "fair": {
+    "home": 1.32,
+    "draw": 6.61,
+    "away": 11.09
+   },
+   "ou25": {
+    "over": 0.5785,
+    "under": 0.4215,
+    "fair_over": 1.73,
+    "fair_under": 2.37
+   },
+   "btts": 0.4687,
+   "scores": [
+    [
+     "2-0",
+     0.1341
+    ],
+    [
+     "1-0",
+     0.1286
+    ],
+    [
+     "2-1",
+     0.1086
+    ]
+   ],
+   "elo": [
+    1639,
+    1400
+   ],
+   "form": [
+    2.0,
+    0.6
+   ],
+   "ah": {
+    "line": 0.0,
+    "home": 0.8342,
+    "away": 0.1658,
+    "fair_home": 1.2,
+    "fair_away": 6.03
+   }
+  },
+  {
+   "league": "E0",
+   "home": "Chelsea",
+   "away": "Newcastle",
+   "kickoff": "2027-01-03",
+   "p": {
+    "home": 0.4975,
+    "draw": 0.2461,
+    "away": 0.2564
+   },
+   "xg": {
+    "home": 1.76,
+    "away": 1.41
+   },
+   "fair": {
+    "home": 2.01,
+    "draw": 4.06,
+    "away": 3.9
+   },
+   "ou25": {
+    "over": 0.585,
+    "under": 0.415,
+    "fair_over": 1.71,
+    "fair_under": 2.41
+   },
+   "btts": 0.5978,
+   "scores": [
+    [
+     "1-1",
+     0.1134
+    ],
+    [
+     "2-1",
+     0.0921
+    ],
+    [
+     "1-0",
+     0.0819
+    ]
+   ],
+   "elo": [
+    1580,
+    1574
+   ],
+   "form": [
+    2.0,
+    1.4
+   ],
+   "ah": {
+    "line": 0.0,
+    "home": 0.6206,
+    "away": 0.3794,
+    "fair_home": 1.61,
+    "fair_away": 2.64
+   }
+  },
+  {
+   "league": "F1",
+   "home": "Le Mans",
+   "away": "Lyon",
+   "kickoff": "2027-01-03",
+   "p": {
+    "home": 0.2408,
+    "draw": 0.2511,
+    "away": 0.5081
+   },
+   "xg": {
+    "home": 1.33,
+    "away": 1.6
+   },
+   "fair": {
+    "home": 4.15,
+    "draw": 3.98,
+    "away": 1.97
+   },
+   "ou25": {
+    "over": 0.5345,
+    "under": 0.4655,
+    "fair_over": 1.87,
+    "fair_under": 2.15
+   },
+   "btts": 0.5614,
+   "scores": [
+    [
+     "1-1",
+     0.1184
+    ],
+    [
+     "0-1",
+     0.1054
+    ],
+    [
+     "1-2",
+     0.1022
+    ]
+   ],
+   "elo": [
+    1474,
+    1564
+   ],
+   "form": [
+    1.6,
+    1.2
+   ],
+   "ah": {
+    "line": 0.0,
+    "home": 0.3664,
+    "away": 0.6336,
+    "fair_home": 2.73,
+    "fair_away": 1.58
+   }
+  },
+  {
+   "league": "I1",
+   "home": "Udinese",
+   "away": "Atalanta",
+   "kickoff": "2027-01-03",
+   "p": {
+    "home": 0.294,
+    "draw": 0.2358,
+    "away": 0.4702
+   },
+   "xg": {
+    "home": 1.15,
+    "away": 1.59
+   },
+   "fair": {
+    "home": 3.4,
+    "draw": 4.24,
+    "away": 2.13
+   },
+   "ou25": {
+    "over": 0.5587,
+    "under": 0.4413,
+    "fair_over": 1.79,
+    "fair_under": 2.27
+   },
+   "btts": 0.5753,
+   "scores": [
+    [
+     "1-1",
+     0.1102
+    ],
+    [
+     "1-2",
+     0.0919
+    ],
+    [
+     "0-1",
+     0.0891
+    ]
+   ],
+   "elo": [
+    1439,
+    1555
+   ],
+   "form": [
+    1.4,
+    1.8
+   ],
+   "ah": {
+    "line": 0.0,
+    "home": 0.4119,
+    "away": 0.5881,
+    "fair_home": 2.43,
+    "fair_away": 1.7
+   }
+  },
+  {
+   "league": "SC0",
+   "home": "St Mirren",
+   "away": "Aberdeen",
+   "kickoff": "2027-01-03",
+   "p": {
+    "home": 0.469,
+    "draw": 0.2788,
+    "away": 0.2522
+   },
+   "xg": {
+    "home": 1.27,
+    "away": 1.09
+   },
+   "fair": {
+    "home": 2.13,
+    "draw": 3.59,
+    "away": 3.97
+   },
+   "ou25": {
+    "over": 0.4592,
+    "under": 0.5408,
+    "fair_over": 2.18,
+    "fair_under": 1.85
+   },
+   "btts": 0.5078,
+   "scores": [
+    [
+     "1-1",
+     0.1322
+    ],
+    [
+     "1-0",
+     0.1181
+    ],
+    [
+     "2-1",
+     0.0922
+    ]
+   ],
+   "elo": [
+    1404,
+    1436
+   ],
+   "form": [
+    0.8,
+    1.0
+   ],
+   "ah": {
+    "line": 0.0,
+    "home": 0.6084,
+    "away": 0.3916,
+    "fair_home": 1.64,
+    "fair_away": 2.55
+   }
+  },
+  {
+   "league": "SP1",
+   "home": "Real Madrid",
+   "away": "Getafe",
+   "kickoff": "2027-01-03",
+   "p": {
+    "home": 0.8771,
+    "draw": 0.0829,
+    "away": 0.0399
+   },
+   "xg": {
+    "home": 1.91,
+    "away": 0.69
+   },
+   "fair": {
+    "home": 1.14,
+    "draw": 12.06,
+    "away": 25.04
+   },
+   "ou25": {
+    "over": 0.6724,
+    "under": 0.3276,
+    "fair_over": 1.49,
+    "fair_under": 3.05
+   },
+   "btts": 0.3961,
+   "scores": [
+    [
+     "2-0",
+     0.1376
+    ],
+    [
+     "3-0",
+     0.1269
+    ],
+    [
+     "1-0",
+     0.1037
+    ]
+   ],
+   "elo": [
+    1718,
+    1429
+   ],
+   "form": [
+    2.0,
+    0.8
+   ],
+   "ah": {
+    "line": 0.0,
+    "home": 0.9186,
+    "away": 0.0814,
+    "fair_home": 1.09,
+    "fair_away": 12.28
+   }
+  },
+  {
+   "league": "P1",
+   "home": "Moreirense",
+   "away": "Academico Viseu",
+   "kickoff": "2027-01-03",
+   "p": {
+    "home": 0.3909,
+    "draw": 0.2976,
+    "away": 0.3115
+   },
+   "xg": {
+    "home": 1.22,
+    "away": 1.31
+   },
+   "fair": {
+    "home": 2.56,
+    "draw": 3.36,
+    "away": 3.21
+   },
+   "ou25": {
+    "over": 0.4416,
+    "under": 0.5584,
+    "fair_over": 2.26,
+    "fair_under": 1.79
+   },
+   "btts": 0.5105,
+   "scores": [
+    [
+     "1-1",
+     0.1412
+    ],
+    [
+     "1-0",
+     0.1121
+    ],
+    [
+     "0-0",
+     0.0923
+    ]
+   ],
+   "elo": [
+    1455,
+    1502
+   ],
+   "form": [
+    0.4,
+    0.2
+   ],
+   "ah": {
+    "line": 0.0,
+    "home": 0.5397,
+    "away": 0.4603,
+    "fair_home": 1.85,
+    "fair_away": 2.17
+   }
+  },
+  {
+   "league": "F1",
+   "home": "Lille",
+   "away": "Strasbourg",
+   "kickoff": "2027-01-03",
+   "p": {
+    "home": 0.4628,
+    "draw": 0.2203,
+    "away": 0.3168
+   },
+   "xg": {
+    "home": 1.64,
+    "away": 1.09
+   },
+   "fair": {
+    "home": 2.16,
+    "draw": 4.54,
+    "away": 3.16
+   },
+   "ou25": {
+    "over": 0.5345,
+    "under": 0.4655,
+    "fair_over": 1.87,
+    "fair_under": 2.15
+   },
+   "btts": 0.546,
+   "scores": [
+    [
+     "1-1",
+     0.1042
+    ],
+    [
+     "1-0",
+     0.0967
+    ],
+    [
+     "2-1",
+     0.0912
+    ]
+   ],
+   "elo": [
+    1565,
+    1486
+   ],
+   "form": [
+    0.8,
+    0.6
+   ],
+   "ah": {
+    "line": 0.0,
+    "home": 0.573,
+    "away": 0.427,
+    "fair_home": 1.75,
+    "fair_away": 2.34
+   }
+  },
+  {
+   "league": "F1",
+   "home": "Paris FC",
+   "away": "Le Havre",
+   "kickoff": "2027-01-03",
+   "p": {
+    "home": 0.665,
+    "draw": 0.1966,
+    "away": 0.1383
+   },
+   "xg": {
+    "home": 1.74,
+    "away": 1.01
+   },
+   "fair": {
+    "home": 1.5,
+    "draw": 5.09,
+    "away": 7.23
+   },
+   "ou25": {
+    "over": 0.5862,
+    "under": 0.4138,
+    "fair_over": 1.71,
+    "fair_under": 2.42
+   },
+   "btts": 0.5112,
+   "scores": [
+    [
+     "2-0",
+     0.1101
+    ],
+    [
+     "1-0",
+     0.1003
+    ],
+    [
+     "2-1",
+     0.0938
+    ]
+   ],
+   "elo": [
+    1555,
+    1399
+   ],
+   "form": [
+    1.4,
+    1.2
+   ],
+   "ah": {
+    "line": 0.0,
+    "home": 0.7634,
+    "away": 0.2366,
+    "fair_home": 1.31,
+    "fair_away": 4.23
+   }
+  },
+  {
+   "league": "E0",
+   "home": "Man City",
+   "away": "Tottenham",
+   "kickoff": "2027-01-03",
+   "p": {
+    "home": 0.7777,
+    "draw": 0.1263,
+    "away": 0.096
+   },
+   "xg": {
+    "home": 2.15,
+    "away": 1.03
+   },
+   "fair": {
+    "home": 1.29,
+    "draw": 7.92,
+    "away": 10.42
+   },
+   "ou25": {
+    "over": 0.6187,
+    "under": 0.3813,
+    "fair_over": 1.62,
+    "fair_under": 2.62
+   },
+   "btts": 0.4936,
+   "scores": [
+    [
+     "2-0",
+     0.1307
+    ],
+    [
+     "1-0",
+     0.1203
+    ],
+    [
+     "2-1",
+     0.1133
+    ]
+   ],
+   "elo": [
+    1695,
+    1532
+   ],
+   "form": [
+    1.8,
+    1.0
+   ],
+   "ah": {
+    "line": 0.0,
+    "home": 0.8409,
+    "away": 0.1591,
+    "fair_home": 1.19,
+    "fair_away": 6.28
+   }
+  },
+  {
+   "league": "I1",
+   "home": "Parma",
+   "away": "Napoli",
+   "kickoff": "2027-01-03",
+   "p": {
+    "home": 0.1732,
+    "draw": 0.2317,
+    "away": 0.5951
+   },
+   "xg": {
+    "home": 0.89,
+    "away": 1.45
+   },
+   "fair": {
+    "home": 5.77,
+    "draw": 4.32,
+    "away": 1.68
+   },
+   "ou25": {
+    "over": 0.5034,
+    "under": 0.4966,
+    "fair_over": 1.99,
+    "fair_under": 2.01
+   },
+   "btts": 0.4906,
+   "scores": [
+    [
+     "0-1",
+     0.1234
+    ],
+    [
+     "0-2",
+     0.11
+    ],
+    [
+     "1-1",
+     0.1095
+    ]
+   ],
+   "elo": [
+    1406,
+    1581
+   ],
+   "form": [
+    0.6,
+    1.2
+   ],
+   "ah": {
+    "line": 0.0,
+    "home": 0.2891,
+    "away": 0.7109,
+    "fair_home": 3.46,
+    "fair_away": 1.41
+   }
+  },
+  {
+   "league": "SP1",
+   "home": "Malaga",
+   "away": "Elche",
+   "kickoff": "2027-01-03",
+   "p": {
+    "home": 0.2316,
+    "draw": 0.4268,
+    "away": 0.3416
+   },
+   "xg": {
+    "home": 1.43,
+    "away": 1.27
+   },
+   "fair": {
+    "home": 4.32,
+    "draw": 2.34,
+    "away": 2.93
+   },
+   "ou25": {
+    "over": 0.4148,
+    "under": 0.5852,
+    "fair_over": 2.41,
+    "fair_under": 1.71
+   },
+   "btts": 0.5538,
+   "scores": [
+    [
+     "1-1",
+     0.2025
+    ],
+    [
+     "0-0",
+     0.1293
+    ],
+    [
+     "0-1",
+     0.0896
+    ]
+   ],
+   "elo": [
+    1315,
+    1425
+   ],
+   "form": [
+    0.0,
+    0.4
+   ],
+   "ah": {
+    "line": 0.0,
+    "home": 0.445,
+    "away": 0.555,
+    "fair_home": 2.25,
+    "fair_away": 1.8
+   }
+  },
+  {
+   "league": "SP1",
+   "home": "Santander",
+   "away": "Ath Bilbao",
+   "kickoff": "2027-01-03",
+   "p": {
+    "home": 0.3177,
+    "draw": 0.2671,
+    "away": 0.4152
+   },
+   "xg": {
+    "home": 1.42,
+    "away": 1.47
+   },
+   "fair": {
+    "home": 3.15,
+    "draw": 3.74,
+    "away": 2.41
+   },
+   "ou25": {
+    "over": 0.5397,
+    "under": 0.4603,
+    "fair_over": 1.85,
+    "fair_under": 2.17
+   },
+   "btts": 0.582,
+   "scores": [
+    [
+     "1-1",
+     0.1253
+    ],
+    [
+     "1-2",
+     0.0885
+    ],
+    [
+     "0-1",
+     0.0867
+    ]
+   ],
+   "elo": [
+    1470,
+    1532
+   ],
+   "form": [
+    1.4,
+    1.6
+   ],
+   "ah": {
+    "line": 0.0,
+    "home": 0.4513,
+    "away": 0.5487,
+    "fair_home": 2.22,
+    "fair_away": 1.82
+   }
+  },
+  {
+   "league": "F1",
+   "home": "Lens",
+   "away": "Paris FC",
+   "kickoff": "2027-01-03",
+   "p": {
+    "home": 0.5159,
+    "draw": 0.2296,
+    "away": 0.2544
+   },
+   "xg": {
+    "home": 1.69,
+    "away": 1.12
+   },
+   "fair": {
+    "home": 1.94,
+    "draw": 4.35,
+    "away": 3.93
+   },
+   "ou25": {
+    "over": 0.5558,
+    "under": 0.4442,
+    "fair_over": 1.8,
+    "fair_under": 2.25
+   },
+   "btts": 0.5656,
+   "scores": [
+    [
+     "1-1",
+     0.1078
+    ],
+    [
+     "2-1",
+     0.0998
+    ],
+    [
+     "1-0",
+     0.0986
+    ]
+   ],
+   "elo": [
+    1578,
+    1555
+   ],
+   "form": [
+    1.4,
+    1.4
+   ],
+   "ah": {
+    "line": 0.0,
+    "home": 0.6307,
+    "away": 0.3693,
+    "fair_home": 1.59,
+    "fair_away": 2.71
+   }
+  },
+  {
+   "league": "I1",
+   "home": "Bologna",
+   "away": "Juventus",
+   "kickoff": "2027-01-03",
+   "p": {
+    "home": 0.3376,
+    "draw": 0.2432,
+    "away": 0.4192
+   },
+   "xg": {
+    "home": 1.18,
+    "away": 1.26
+   },
+   "fair": {
+    "home": 2.96,
+    "draw": 4.11,
+    "away": 2.39
+   },
+   "ou25": {
+    "over": 0.5089,
+    "under": 0.4911,
+    "fair_over": 1.97,
+    "fair_under": 2.04
+   },
+   "btts": 0.5416,
+   "scores": [
+    [
+     "1-1",
+     0.115
+    ],
+    [
+     "0-1",
+     0.1002
+    ],
+    [
+     "1-2",
+     0.0902
+    ]
+   ],
+   "elo": [
+    1561,
+    1600
+   ],
+   "form": [
+    1.6,
+    1.8
+   ],
+   "ah": {
+    "line": 0.0,
+    "home": 0.4592,
+    "away": 0.5408,
+    "fair_home": 2.18,
+    "fair_away": 1.85
+   }
+  },
+  {
+   "league": "SP1",
+   "home": "Celta",
+   "away": "La Coruna",
+   "kickoff": "2027-01-03",
+   "p": {
+    "home": 0.3892,
+    "draw": 0.3693,
+    "away": 0.2414
+   },
+   "xg": {
+    "home": 1.51,
+    "away": 1.08
+   },
+   "fair": {
+    "home": 2.57,
+    "draw": 2.71,
+    "away": 4.14
+   },
+   "ou25": {
+    "over": 0.425,
+    "under": 0.575,
+    "fair_over": 2.35,
+    "fair_under": 1.74
+   },
+   "btts": 0.5309,
+   "scores": [
+    [
+     "1-1",
+     0.1753
+    ],
+    [
+     "0-0",
+     0.1136
+    ],
+    [
+     "1-0",
+     0.1018
+    ]
+   ],
+   "elo": [
+    1465,
+    1425
+   ],
+   "form": [
+    0.2,
+    0.8
+   ],
+   "ah": {
+    "line": 0.0,
+    "home": 0.5739,
+    "away": 0.4261,
+    "fair_home": 1.74,
+    "fair_away": 2.35
+   }
+  },
+  {
+   "league": "P1",
+   "home": "Guimaraes",
+   "away": "Rio Ave",
+   "kickoff": "2027-01-03",
+   "p": {
+    "home": 0.4713,
+    "draw": 0.2932,
+    "away": 0.2355
+   },
+   "xg": {
+    "home": 1.61,
+    "away": 1.0
+   },
+   "fair": {
+    "home": 2.12,
+    "draw": 3.41,
+    "away": 4.25
+   },
+   "ou25": {
+    "over": 0.4333,
+    "under": 0.5667,
+    "fair_over": 2.31,
+    "fair_under": 1.76
+   },
+   "btts": 0.4881,
+   "scores": [
+    [
+     "1-1",
+     0.1382
+    ],
+    [
+     "1-0",
+     0.1235
+    ],
+    [
+     "0-0",
+     0.0968
+    ]
+   ],
+   "elo": [
+    1477,
+    1413
+   ],
+   "form": [
+    1.2,
+    1.0
+   ],
+   "ah": {
+    "line": 0.0,
+    "home": 0.6179,
+    "away": 0.3821,
+    "fair_home": 1.62,
+    "fair_away": 2.62
    }
   }
  ],
  "bets": [
   {
-   "league": "F1",
-   "home": "Brest",
-   "away": "Marseille",
-   "kickoff": "2027-01-02",
-   "market": "1X2",
-   "selection": "away",
-   "line": null,
-   "label": "2 (extérieur)",
-   "price": 2.6,
-   "p_model": 0.5342,
-   "p_fair": 0.4222,
-   "p_sharp": 0.3742,
-   "edge": 0.0977,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 7.05,
-   "kelly_full": 0.0611,
-   "bet_id": "df40819a7cb6c2",
-   "created_at": "2026-12-30T22:50:53+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "SP1",
-   "home": "Sociedad",
-   "away": "Osasuna",
-   "kickoff": "2027-01-02",
-   "market": "1X2",
-   "selection": "draw",
-   "line": null,
-   "label": "X (nul)",
-   "price": 4.34,
-   "p_model": 0.3181,
-   "p_fair": 0.2484,
-   "p_sharp": 0.2185,
-   "edge": 0.0781,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 2.7,
-   "kelly_full": 0.0234,
-   "bet_id": "934446abdc7b7e",
-   "created_at": "2026-12-30T22:50:53+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
    "league": "E0",
-   "home": "Nott'm Forest",
-   "away": "Fulham",
-   "kickoff": "2027-01-02",
-   "market": "1X2",
-   "selection": "away",
-   "line": null,
-   "label": "2 (extérieur)",
-   "price": 4.36,
-   "p_model": 0.3121,
-   "p_fair": 0.2469,
-   "p_sharp": 0.219,
-   "edge": 0.0767,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 2.63,
-   "kelly_full": 0.0228,
-   "bet_id": "ddfed4fff13930",
-   "created_at": "2026-12-30T22:50:53+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "I1",
-   "home": "Fiorentina",
-   "away": "Lazio",
-   "kickoff": "2027-01-02",
-   "market": "1X2",
-   "selection": "away",
-   "line": null,
-   "label": "2 (extérieur)",
-   "price": 2.03,
-   "p_model": 0.6325,
-   "p_fair": 0.5272,
-   "p_sharp": 0.482,
-   "edge": 0.0701,
-   "book": "pinnacle",
-   "n_books": 0,
-   "multi_book": false,
-   "stake_scale": 0.5,
-   "stake": 7.88,
-   "kelly_full": 0.0682,
-   "bet_id": "3a8b73cf308b5d",
-   "created_at": "2026-12-30T22:50:53+00:00",
-   "status": "open",
-   "pnl": 0.0
-  },
-  {
-   "league": "SC0",
-   "home": "Falkirk",
-   "away": "Hibernian",
+   "home": "Bournemouth",
+   "away": "Aston Villa",
    "kickoff": "2027-01-02",
    "market": "1X2",
    "selection": "home",
    "line": null,
    "label": "1 (domicile)",
-   "price": 3.23,
-   "p_model": 0.418,
-   "p_fair": 0.3309,
-   "p_sharp": 0.2935,
-   "edge": 0.0687,
+   "price": 2.33,
+   "p_model": 0.5256,
+   "p_fair": 0.4506,
+   "p_sharp": 0.4185,
+   "edge": 0.0499,
    "book": "pinnacle",
    "n_books": 0,
    "multi_book": false,
    "stake_scale": 0.5,
-   "stake": 3.56,
-   "kelly_full": 0.0309,
-   "bet_id": "7778306432901d",
-   "created_at": "2026-12-30T22:50:53+00:00",
+   "stake": 4.17,
+   "kelly_full": 0.0375,
+   "bet_id": "1c53cff5490d8b",
+   "created_at": "2026-12-31T13:19:06+00:00",
    "status": "open",
    "pnl": 0.0
   },
   {
-   "league": "I1",
-   "home": "Monza",
-   "away": "Milan",
+   "league": "E1",
+   "home": "Birmingham",
+   "away": "Portsmouth",
+   "kickoff": "2027-01-01",
+   "market": "1X2",
+   "selection": "away",
+   "line": null,
+   "label": "2 (extérieur)",
+   "price": 4.58,
+   "p_model": 0.2931,
+   "p_fair": 0.2292,
+   "p_sharp": 0.2018,
+   "edge": 0.0497,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 1.54,
+   "kelly_full": 0.0139,
+   "bet_id": "186127e4cde676",
+   "created_at": "2026-12-31T13:19:06+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "SP1",
+   "home": "Villarreal",
+   "away": "Sevilla",
+   "kickoff": "2027-01-03",
+   "market": "1X2",
+   "selection": "home",
+   "line": null,
+   "label": "1 (domicile)",
+   "price": 1.909,
+   "p_model": 0.6314,
+   "p_fair": 0.5487,
+   "p_sharp": 0.5132,
+   "edge": 0.0475,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 5.8,
+   "kelly_full": 0.0522,
+   "bet_id": "a45fb7cf8a6456",
+   "created_at": "2026-12-31T13:19:06+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "F1",
+   "home": "Toulouse",
+   "away": "Angers",
    "kickoff": "2027-01-02",
    "market": "1X2",
    "selection": "away",
    "line": null,
    "label": "2 (extérieur)",
-   "price": 1.758,
-   "p_model": 0.7249,
-   "p_fair": 0.608,
-   "p_sharp": 0.5579,
-   "edge": 0.0686,
+   "price": 6.45,
+   "p_model": 0.2043,
+   "p_fair": 0.162,
+   "p_sharp": 0.1439,
+   "edge": 0.0449,
    "book": "pinnacle",
    "n_books": 0,
    "multi_book": false,
    "stake_scale": 0.5,
-   "stake": 10.49,
-   "kelly_full": 0.0908,
-   "bet_id": "7737ed2946de82",
-   "created_at": "2026-12-30T22:50:53+00:00",
+   "stake": 0.92,
+   "kelly_full": 0.0082,
+   "bet_id": "1cb683d915ab18",
+   "created_at": "2026-12-31T13:19:06+00:00",
    "status": "open",
    "pnl": 0.0
   },
   {
-   "league": "E0",
-   "home": "Liverpool",
-   "away": "Coventry",
+   "league": "F1",
+   "home": "Monaco",
+   "away": "Nice",
    "kickoff": "2027-01-02",
+   "market": "1X2",
+   "selection": "home",
+   "line": null,
+   "label": "1 (domicile)",
+   "price": 1.971,
+   "p_model": 0.6066,
+   "p_fair": 0.5297,
+   "p_sharp": 0.4967,
+   "edge": 0.0439,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 5.04,
+   "kelly_full": 0.0454,
+   "bet_id": "2b497377952560",
+   "created_at": "2026-12-31T13:19:06+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "E1",
+   "home": "Middlesbrough",
+   "away": "Preston",
+   "kickoff": "2027-01-01",
    "market": "1X2",
    "selection": "draw",
    "line": null,
    "label": "X (nul)",
-   "price": 6.81,
-   "p_model": 0.217,
-   "p_fair": 0.1563,
-   "p_sharp": 0.1303,
-   "edge": 0.0644,
+   "price": 6.06,
+   "p_model": 0.2389,
+   "p_fair": 0.1721,
+   "p_sharp": 0.1435,
+   "edge": 0.0432,
    "book": "pinnacle",
    "n_books": 0,
    "multi_book": false,
    "stake_scale": 0.5,
-   "stake": 1.28,
-   "kelly_full": 0.0111,
-   "bet_id": "d95c29c95c2e4d",
-   "created_at": "2026-12-30T22:50:53+00:00",
+   "stake": 0.94,
+   "kelly_full": 0.0085,
+   "bet_id": "3fb517780ea116",
+   "created_at": "2026-12-31T13:19:06+00:00",
    "status": "open",
    "pnl": 0.0
   },
   {
-   "league": "E0",
-   "home": "Sunderland",
-   "away": "Hull",
-   "kickoff": "2027-01-02",
-   "market": "OU25",
-   "selection": "over",
-   "line": 2.5,
-   "label": "Plus de 2,5 buts",
-   "price": 2.31,
-   "p_model": 0.5595,
-   "p_fair": 0.4585,
-   "p_sharp": 0.4151,
-   "edge": 0.0591,
+   "league": "E1",
+   "home": "Southampton",
+   "away": "Cardiff",
+   "kickoff": "2027-01-01",
+   "market": "1X2",
+   "selection": "home",
+   "line": null,
+   "label": "1 (domicile)",
+   "price": 1.971,
+   "p_model": 0.6094,
+   "p_fair": 0.5269,
+   "p_sharp": 0.4915,
+   "edge": 0.0385,
    "book": "pinnacle",
    "n_books": 0,
    "multi_book": false,
    "stake_scale": 0.5,
-   "stake": 5.21,
-   "kelly_full": 0.0451,
-   "bet_id": "7c64179bebb582",
-   "created_at": "2026-12-30T22:50:53+00:00",
+   "stake": 4.41,
+   "kelly_full": 0.0397,
+   "bet_id": "c74c836d487794",
+   "created_at": "2026-12-31T13:19:06+00:00",
+   "status": "open",
+   "pnl": 0.0
+  },
+  {
+   "league": "I1",
+   "home": "Roma",
+   "away": "Frosinone",
+   "kickoff": "2027-01-02",
+   "market": "OU3",
+   "selection": "under",
+   "line": 3.0,
+   "label": "Moins de 3 buts",
+   "price": 3.82,
+   "p_model": 0.3075,
+   "p_fair": 0.2708,
+   "p_sharp": 0.2308,
+   "edge": 0.0345,
+   "book": "pinnacle",
+   "n_books": 0,
+   "multi_book": false,
+   "stake_scale": 0.5,
+   "stake": 1.35,
+   "kelly_full": 0.0122,
+   "bet_id": "7e318cd13efc11",
+   "created_at": "2026-12-31T13:19:06+00:00",
    "status": "open",
    "pnl": 0.0
   }
