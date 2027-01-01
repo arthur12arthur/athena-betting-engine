@@ -1,15 +1,15 @@
 {
  "stats": {
-  "n": 616,
-  "hit_rate": 0.5049,
-  "logloss": 1.01155,
-  "brier": 0.60542,
+  "n": 617,
+  "hit_rate": 0.5041,
+  "logloss": 1.01175,
+  "brier": 0.60559,
   "n_total": 687,
   "by_league": [
    {
     "league": "E1",
-    "n": 119,
-    "hit_rate": 0.395
+    "n": 120,
+    "hit_rate": 0.3917
    },
    {
     "league": "E0",
@@ -69,16 +69,16 @@
   ]
  },
  "stats_30d": {
-  "n": 400,
-  "hit_rate": 0.4825,
-  "logloss": 1.00698,
-  "brier": 0.60336,
+  "n": 401,
+  "hit_rate": 0.4813,
+  "logloss": 1.00729,
+  "brier": 0.60363,
   "n_total": 687,
   "by_league": [
    {
     "league": "E1",
-    "n": 72,
-    "hit_rate": 0.3472
+    "n": 73,
+    "hit_rate": 0.3425
    },
    {
     "league": "E0",
@@ -138,6 +138,27 @@
   ]
  },
  "recent": [
+  {
+   "pred_id": "9f2d6b1dc7abdd",
+   "league": "E1",
+   "kickoff": "2027-01-01",
+   "home": "Burnley",
+   "away": "Sheffield United",
+   "p": {
+    "home": 0.3224,
+    "draw": 0.2294,
+    "away": 0.4482
+   },
+   "xg": {
+    "home": 1.49,
+    "away": 1.15
+   },
+   "created_at": "2026-12-29T01:11:57+00:00",
+   "result": "4-2",
+   "outcome": "home",
+   "hit": false,
+   "settled_at": "2027-01-01T22:48:18+00:00"
+  },
   {
    "pred_id": "d02a2974bb5c46",
    "league": "P1",
@@ -2636,34 +2657,13 @@
    "outcome": "draw",
    "hit": false,
    "settled_at": "2026-12-20T10:57:09+00:00"
-  },
-  {
-   "pred_id": "6fa290ceb57e88",
-   "league": "SP1",
-   "kickoff": "2026-12-19",
-   "home": "Barcelona",
-   "away": "Sociedad",
-   "p": {
-    "home": 0.9019,
-    "draw": 0.0635,
-    "away": 0.0346
-   },
-   "xg": {
-    "home": 2.75,
-    "away": 0.98
-   },
-   "created_at": "2026-12-16T01:23:41+00:00",
-   "result": "3-0",
-   "outcome": "home",
-   "hit": true,
-   "settled_at": "2026-12-21T23:41:34+00:00"
   }
  ],
  "by_league": [
   {
    "league": "E1",
-   "n": 119,
-   "hit_rate": 0.395
+   "n": 120,
+   "hit_rate": 0.3917
   },
   {
    "league": "E0",
